@@ -1,8 +1,7 @@
 using gamabelmvc.Configuration;
 using gamabelmvc.Data;
 using gamabelmvc.Services;
-using gamabelmvc.Services.Api2;
-using gamabelmvc.Services.MobileApi;
+using gamabelmvc.Services.PRS.Api;
 using gamabelmvc.Services.Raporlama;
 using gamabelmvc.Services.StokSayim;
 using gamabelmvc.Middleware;
@@ -18,7 +17,6 @@ using Microsoft.AspNetCore.RateLimiting;
 using Microsoft.AspNetCore.WebUtilities;
 using Microsoft.Extensions.Diagnostics.HealthChecks;
 using Microsoft.IdentityModel.Tokens;
-using MySqlConnector;
 using Pomelo.EntityFrameworkCore.MySql.Infrastructure;
 using System.Net;
 using System.Threading.RateLimiting;
@@ -37,10 +35,13 @@ builder.Services.Configure<ForwardedHeadersOptions>(options =>
 {
     options.ForwardedHeaders = ForwardedHeaders.XForwardedFor | ForwardedHeaders.XForwardedProto;
     options.ForwardLimit = 1;
-    foreach (var trustedProxy in builder.Configuration.GetSection("MobileApi:TrustedProxies").Get<string[]>() ?? [])
+    var trustedProxies = builder.Configuration.GetSection("PrsApi:TrustedProxies").Get<string[]>()
+        ?? builder.Configuration.GetSection("MobileApi:TrustedProxies").Get<string[]>()
+        ?? [];
+    foreach (var trustedProxy in trustedProxies)
     {
         if (!IPAddress.TryParse(trustedProxy, out var address))
-            throw new InvalidOperationException("MobileApi:TrustedProxies must contain valid IP addresses.");
+            throw new InvalidOperationException("PrsApi:TrustedProxies must contain valid IP addresses.");
 
         options.KnownProxies.Add(address);
     }
@@ -52,18 +53,19 @@ var stockCountServerVersion = ServerVersion.Parse(
 builder.Services.AddDbContext<StokSayimDbContext>(options =>
     options.UseMySql(stockCountConnectionString, stockCountServerVersion));
 builder.Services.AddHealthChecks()
-    .AddCheck<MobileApiHealthCheck>("mobile-api-readiness", tags: new[] { "mobile-api" });
+    .AddCheck<PrsApiHealthCheck>("prs-api-readiness", tags: new[] { "prs-api" });
 builder.Services.AddScoped<ISayimService, SayimService>();
 builder.Services.AddScoped<ISistemStokExcelService, SistemStokExcelService>();
-builder.Services.AddScoped<IMobileAuthService, MobileAuthService>();
-builder.Services.AddScoped<IMobileInventoryService, MobileInventoryService>();
-builder.Services.AddScoped<IMobileUserDirectoryService, MobileUserDirectoryService>();
-builder.Services.AddScoped<IBirimDirectoryService, BirimDirectoryService>();
-builder.Services.AddScoped<IPersonelDirectoryService, PersonelDirectoryService>();
+builder.Services.AddScoped<IStokSayimRaporExcelService, StokSayimRaporExcelService>();
+builder.Services.AddScoped<IPrsApiAuthService, PrsApiAuthService>();
+builder.Services.AddScoped<IPrsApiStockCountService, PrsApiStockCountService>();
+builder.Services.AddScoped<IPrsApiUserDirectoryService, PrsApiUserDirectoryService>();
+builder.Services.AddScoped<IPrsApiBirimDirectoryService, PrsApiBirimDirectoryService>();
+builder.Services.AddScoped<IPrsApiPersonelDirectoryService, PrsApiPersonelDirectoryService>();
 builder.Services.AddRateLimiter(options =>
 {
     options.RejectionStatusCode = StatusCodes.Status429TooManyRequests;
-    options.AddPolicy("MobileLogin", context =>
+    options.AddPolicy("PrsApiLogin", context =>
         RateLimitPartition.GetFixedWindowLimiter(
             context.Connection.RemoteIpAddress?.ToString() ?? "unknown",
             _ => new FixedWindowRateLimiterOptions
@@ -155,13 +157,13 @@ builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationSc
     })
     .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =>
     {
-        var signingKey = MobileJwtSettings.GetSigningKey(builder.Configuration);
+        var signingKey = PrsApiJwtSettings.GetOptionalSigningKey(builder.Configuration);
         options.TokenValidationParameters = new TokenValidationParameters
         {
             ValidateIssuer = true,
-            ValidIssuer = MobileJwtSettings.Issuer,
+            ValidIssuer = PrsApiJwtSettings.Issuer,
             ValidateAudience = true,
-            ValidAudience = MobileJwtSettings.Audience,
+            ValidAudience = PrsApiJwtSettings.Audience,
             ValidateLifetime = true,
             ValidateIssuerSigningKey = true,
             IssuerSigningKey = signingKey,
@@ -294,39 +296,6 @@ builder.Services.AddHttpClient<IWhatsAppMessageSender, InfobipWhatsAppMessageSen
 
 var app = builder.Build();
 
-// Seed test user in Development mode
-if (app.Environment.IsDevelopment())
-{
-    try
-    {
-        using var scope = app.Services.CreateScope();
-        var config = scope.ServiceProvider.GetRequiredService<IConfiguration>();
-        var cs = config.GetConnectionString("MyConnection");
-        
-        await using var conn = new MySqlConnection(cs);
-        await conn.OpenAsync();
-        
-        // Delete existing test user if present
-        var deleteCmd = new MySqlCommand("DELETE FROM admin_kullanicilar WHERE kullanici_adi = 'test'", conn);
-        await deleteCmd.ExecuteNonQueryAsync();
-        
-        // Add aktif_mi column if it doesn't exist
-        try {
-            var alterCmd = new MySqlCommand("ALTER TABLE admin_kullanicilar ADD COLUMN aktif_mi BOOLEAN DEFAULT TRUE", conn);
-            await alterCmd.ExecuteNonQueryAsync();
-        } catch { /* Column might already exist */ }
-        
-        // Insert test user as admin with aktif_mi=true
-        var cmd = new MySqlCommand(
-            "INSERT INTO admin_kullanicilar (kullanici_adi, sifre, birim, rol, aktif_mi) VALUES ('test', 'test', 'AÇIK PAZAR', 'admin', TRUE)",
-            conn);
-        await cmd.ExecuteNonQueryAsync();
-        
-        await conn.CloseAsync();
-    }
-    catch { /* Silently skip if error */ }
-}
-
 // Configure the HTTP request pipeline.
 app.UseForwardedHeaders();
 if (!app.Environment.IsDevelopment())
@@ -336,8 +305,8 @@ if (!app.Environment.IsDevelopment())
     app.UseHsts();
 }
 
-app.UseMiddleware<MobileApiExceptionMiddleware>();
-app.UseMiddleware<MobileApiConfigurationMiddleware>();
+app.UseMiddleware<PrsApiExceptionMiddleware>();
+app.UseMiddleware<PrsApiConfigurationMiddleware>();
 app.UseHttpsRedirection();
 app.UseStaticFiles();
 app.UseRouting();
@@ -364,9 +333,9 @@ app.UseAuthorization();
 
 app.MapStaticAssets();
 app.MapControllers();
-app.MapHealthChecks("/api/health", new HealthCheckOptions
+app.MapHealthChecks("/api/prs/health", new HealthCheckOptions
 {
-    Predicate = check => check.Tags.Contains("mobile-api"),
+    Predicate = check => check.Tags.Contains("prs-api"),
     ResponseWriter = async (context, report) =>
     {
         context.Response.ContentType = "application/json";

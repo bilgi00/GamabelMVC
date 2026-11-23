@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gamabelmvc", "gamabelmvc.cs
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tools", "tools", "{BFAB4D52-D8AF-4AEA-A07D-ABF7FCC9700B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gamabelmvc.PrsApi.Tests", "gamabelmvc.PrsApi.Tests\gamabelmvc.PrsApi.Tests.csproj", "{12C2B325-B327-4295-AD59-15339B2406F2}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -17,6 +19,10 @@ Global
 		{C0EC055E-A30B-AC5B-4D85-18DEAA42BA31}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C0EC055E-A30B-AC5B-4D85-18DEAA42BA31}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C0EC055E-A30B-AC5B-4D85-18DEAA42BA31}.Release|Any CPU.Build.0 = Release|Any CPU
+		{12C2B325-B327-4295-AD59-15339B2406F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12C2B325-B327-4295-AD59-15339B2406F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12C2B325-B327-4295-AD59-15339B2406F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12C2B325-B327-4295-AD59-15339B2406F2}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

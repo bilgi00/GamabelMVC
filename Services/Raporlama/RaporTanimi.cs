@@ -31,7 +31,7 @@ public static class RaporKaydi
 {
     /// <summary>EK MESAİ ÇİZELGESİ — 10 kolon; dikey kullanılabilir alana sığmaz, yalnızca yatay şablon üretilir.</summary>
     public static readonly RaporTanimi Mesai =
-        new("Mesai", "Mesai", new[] { "Mesai" }, "PrsMenuMesai", null, RaporYonu.Yatay, new[] { RaporYonu.Yatay });
+        new("Mesai", "Mesai", new[] { "Mesai" }, "PrsAdmin", null, RaporYonu.Yatay, new[] { RaporYonu.Yatay });
 
     /// <summary>PUANTAJ TAKVİMİ — 36 kolon (AdSoyad, Birim, 30 gün, X/İ/H/Hakediş); yalnızca yatay şablon üretilir.</summary>
     public static readonly RaporTanimi Puantaj =

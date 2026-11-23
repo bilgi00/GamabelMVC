@@ -7,7 +7,7 @@ using gamabelmvc.Services.Raporlama;
 
 namespace gamabelmvc.Controllers.PRS;
 
-[Authorize(Policy = "PrsMenuMesai")]
+[Authorize(Policy = "PrsAdmin")]
 public class MesaiController : Controller
 {
     private readonly string _connectionString;

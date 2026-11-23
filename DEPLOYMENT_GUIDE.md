@@ -302,8 +302,9 @@ mysql -u root -p gamabel_mvc < backup_20260525.sql
 
 ## 🌐 Üretim Deployment
 
-Mobil stok sayım API'sinin rota ve JSON sözleşmesi, JWT anahtarı ve gerekli
-veritabanı migrasyonu için [MOBILE_API.md](./MOBILE_API.md) dosyasına bakın.
+Birleşik PRS API'sinin rota ve JSON sözleşmesi ile JWT yapılandırması için
+[PRS_API.md](./PRS_API.md) dosyasına bakın. Salt-okunur API kurulumu veritabanı
+migrasyonu çalıştırmaz.
 
 ### Linux Server (Önerilir)
 
@@ -383,7 +384,7 @@ sudo systemctl restart gamabelmvc
 sudo systemctl status gamabelmvc
 
 # API hazır olma kontrolü ve servis logları
-curl -i https://gamabel.xyz/api/health
+curl -i https://gamabel.xyz/api/prs/health
 sudo journalctl -u gamabelmvc --since "15 minutes ago" --no-pager
 ```
 
@@ -511,7 +512,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends curl \
 
 # Health check
 HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=1 \
-    CMD curl -f http://localhost:5010/api/health || exit 1
+    CMD curl -f http://localhost:5010/api/prs/health || exit 1
 
 EXPOSE 5010
 ENTRYPOINT ["dotnet", "gamabelmvc.dll"]
@@ -617,7 +618,7 @@ builder.Services.AddLogging(logging =>
 
 ### Health Check Endpoint
 
-Mobil API için gerçek hazır olma kontrolü `GET /api/health` adresindedir.
+PRS API için hazır olma kontrolü `GET /api/prs/health` adresindedir.
 `200 {"status":"healthy"}` yanıtı JWT anahtarının biçimini, DB erişimini ve
 bekleyen EF migration'larını kontrol eder; `503 {"status":"unhealthy"}`
 ayarlardan en az birinin hazır olmadığını bildirir. Yanıt ayrıntı veya sır
@@ -673,11 +674,11 @@ Linux/systemd kurulumunda:
 
    ```bash
    sudo systemctl restart gamabelmvc
-   curl -i https://gamabel.xyz/api/health
+   curl -i https://gamabel.xyz/api/prs/health
    sudo journalctl -u gamabelmvc --since "15 minutes ago" --no-pager
    ```
 
-`/api/health` yalnızca JWT ayarı, veritabanı bağlantısı ve EF migration'ları
+`/api/prs/health` yalnızca JWT ayarı, veritabanı bağlantısı ve EF migration'ları
 sağlıklıysa `200 {"status":"healthy"}` döndürür. Anahtar düzeltildikten sonra
 health hâlâ `503` ise DB bağlantısını ve bekleyen migration'ları servis
 loglarından inceleyin. Anahtar geçerliyken tokensız `/api/counts` için beklenen

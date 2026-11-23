@@ -98,6 +98,18 @@ if (rol != "admin" && !string.IsNullOrEmpty(kullaniciBirim))
     birim = kullaniciBirim;  // Kendi bölümünü zorla seç
 ```
 
+#### ⏱️ **MesaiController** (Ek Mesai ve Mesai Ödemesi)
+
+| Aksiyonlar | Admin | birim_amiri | İzin |
+|---|---|---|---|
+| `Index`, `MesaiOdemesi`, veri/rapor uçları | ✅ | ❌ | Yalnızca Admin |
+
+Controller `PrsAdmin` policy'si ile korunur; böylece doğrudan URL ve AJAX
+istekleri de yalnızca `admin` rolüne açılır. Navigasyondaki **Ek Mesai
+Çizelgesi** ve **Mesai Ödeme** bağlantıları ile ana sayfadaki mesai özeti de
+yalnızca Admin'e gösterilir. Ayrı `HizliMesaiGirisiController` yetkisi
+değiştirilmemiştir.
+
 #### 📆 **HizliMesaiGirisiController** (Hızlı Mesai Girişi)
 
 | Aksiyon | Admin | birim_amiri | İzin |

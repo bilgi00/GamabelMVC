@@ -39,13 +39,15 @@ Yeni action'a uygun olan mevcut policy'yi kullanin; policy adlari buyuk/kucuk ha
 | `PrsMenuPersonel` | PRS personel menu izni veya admin |
 | `PrsMenuPuantaj` | PRS puantaj menu izni veya admin |
 | `PrsMenuRapor` | PRS rapor menu izni veya admin |
-| `PrsMenuMesai` | PRS `admin` veya `birim_amiri` rolu ya da `menu_mesai` izni |
+| `PrsMenuMesai` | PRS `admin` veya `birim_amiri` rolu ya da `menu_mesai` izni; mevcut kullanim `HizliMesaiGirisiController` |
 | `PrsMenuTatil` | PRS tatil menu izni veya admin |
 | `PrsMenuOdeme` | PRS odeme menu izni veya admin; kullanmadan once ilgili controller'in mevcut rol kurallariyla tutarliligini denetleyin |
 | `PrsMenuYetkilendirme` | PRS yetkilendirme menu izni veya admin |
 | `PrsMenuDokumantasyon` | PRS dokumantasyon menu izni veya admin |
 
 Policy listesinde olmayan yeni bir izin gerekiyorsa ad hoc string/Session kontrolu eklemeyin. Once `Program.cs` icinde policy ve gerekirse `AppAuthorizationHandler` gereksinimi tanimlayin; ardindan controller/action'a uygulayin.
+
+`MesaiController` (Mesai çizelgesi, MesaiOdemesi ve rapor/export uçları) `PrsAdmin` kullanır. `PrsMenuMesai`, ayrı olan hızlı mesai girişi için korunmuştur.
 
 ## Yeni Sayfa Ekleme
 

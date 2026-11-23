@@ -12,6 +12,7 @@ namespace gamabelmvc.Controllers.STS;
 public class StokSayimController(
     ISayimService sayimService,
     ISistemStokExcelService sistemStokExcelService,
+    IStokSayimRaporExcelService stokSayimRaporExcelService,
     IRaporServisi raporServisi) : Controller
 {
     private static readonly RaporTanimi StokSayimRaporu = RaporKaydi.StokSayim;
@@ -206,6 +207,31 @@ public class StokSayimController(
             ? File(cikti.Icerik, "application/pdf", dosyaAdi)
             : File(cikti.Icerik, "application/pdf");
     }
+
+            // EXCEL DIŞA AKTAR — Stok sayım raporu .xlsx olarak indirilir.
+            // Excel .frx'ten üretilmez; düzen C#'ta yaşar (FASTREPORT_A4_STANDART.md Bölüm 12).
+            // Yetki/kapsam Rapor ile aynıdır: StsAdmin politikası.
+            [HttpGet]
+            [ResponseCache(NoStore = true, Location = ResponseCacheLocation.None)]
+            public async Task<IActionResult> RaporExcel(int id, CancellationToken cancellationToken = default)
+            {
+                if (id <= 0)
+                    return NotFound();
+
+                var model = await sayimService.GetSayimRaporuAsync(id, cancellationToken);
+                if (model == null)
+                    return NotFound();
+
+                var excel = stokSayimRaporExcelService.Olustur(model, KullaniciAdi);
+                Response.Headers["Cache-Control"] = "no-store, no-cache, must-revalidate";
+                Response.Headers["Pragma"] = "no-cache";
+
+                var dosyaAdi = $"stok-sayim-{id}-{DateTime.Now:yyyyMMdd}.xlsx";
+                return File(
+                    excel,
+                    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    dosyaAdi);
+            }
 
     [HttpGet]
     public IActionResult SistemStokSablonu()

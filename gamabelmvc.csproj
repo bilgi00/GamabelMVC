@@ -13,6 +13,14 @@
     <DisableGitInfo>true</DisableGitInfo>
     <EnableGitInfo>false</EnableGitInfo>
 
+        <!--
+              Web SDK varsayılan olarak **\*.json dosyalarını Content kabul edip çıktıya kopyalar.
+              Proje kökündeki artefakt klasörleri bu globa takılırsa, kopyalanan dosyalar sonraki
+              derlemede yeniden içeri alınır ve bin/obj ağacı her derlemede bir seviye daha derine
+              büyür (sonuç: MSB3030 - dosya bulunamadı / yol çok uzun).
+            -->
+            <DefaultItemExcludes>$(DefaultItemExcludes);publish\**;tools\**;.codex-build-verify\**;backups\**;temp\**;gamabelmvc.PrsApi.Tests\**</DefaultItemExcludes>
+
   </PropertyGroup>
 
   <ItemGroup>
@@ -37,7 +45,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Compile Remove="**/obj/**/*.cs;**/obj-validation/**/*.cs" />
+    <Compile Remove="**/obj/**/*.cs;**/obj-validation/**/*.cs;gamabelmvc.PrsApi.Tests/**/*.cs" />
     <None Update="Reports\**\*.frx" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>
 

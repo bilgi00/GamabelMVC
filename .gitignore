@@ -7,6 +7,9 @@ build/
 .emp/
 backup/
 
+# Derleme doğrulama / araç çıktıları (repoya girmemeli)
+.codex-build-verify/
+
 # IDE / düzenleyici
 .vs/
 .idea/
@@ -47,3 +50,6 @@ GamabelMVC_GAMABEL_BACKUPS/
 .nuget-fastreport
 *.nuget-fastreport
 _GAMABEL_BACKUPS/
+
+# Derleme günlükleri
+build.log

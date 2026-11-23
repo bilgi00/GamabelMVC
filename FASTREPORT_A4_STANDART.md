@@ -329,7 +329,7 @@ public sealed class RaporServisi : IRaporServisi
 
 ## 6. Controller Şablonu (H3, H9, H10)
 
-> Aşağıdaki örnek akış şablonudur; GamabelMVC'ye doğrudan kopyalanacak controller değildir. Projede ödeme talimatı için `PrsAdmin`, mesai için `PrsMenuMesai`, puantaj için `PrsMenuPuantaj` politikaları kullanılır. İlgili modülün gerçek policy'sini ve mevcut servis/veri hazırlama yolunu koruyun. Kayıt kapsamı (ör. birim/personel) rol kontrolünden ayrı doğrulanmalıdır. Bu örnekteki `AppDbContext` veya EF Core erişimi zorunlu değildir ve bu projede doğrulanmış varsayım olarak kullanılmamalıdır.
+> Aşağıdaki örnek akış şablonudur; GamabelMVC'ye doğrudan kopyalanacak controller değildir. Projede ödeme talimatı ve MesaiController için `PrsAdmin`, hızlı mesai girişi için `PrsMenuMesai`, puantaj için `PrsMenuPuantaj` politikaları kullanılır. İlgili modülün gerçek policy'sini ve mevcut servis/veri hazırlama yolunu koruyun. Kayıt kapsamı (ör. birim/personel) rol kontrolünden ayrı doğrulanmalıdır. Bu örnekteki `AppDbContext` veya EF Core erişimi zorunlu değildir ve bu projede doğrulanmış varsayım olarak kullanılmamalıdır.
 
 ```csharp
 [Authorize(Policy = "ModulunMevcutPolicyAdi")]
@@ -1084,7 +1084,7 @@ DI kaydı (`Program.cs`): `builder.Services.AddScoped<IRaporServisi, RaporServis
 ```csharp
 // EK MESAİ ÇİZELGESİ — 10 kolon; dikey alana sığmaz, yalnızca yatay şablon.
 public static readonly RaporTanimi Mesai =
-    new("Mesai", "Mesai", new[] { "Mesai" }, "PrsMenuMesai", null, RaporYonu.Yatay, new[] { RaporYonu.Yatay });
+    new("Mesai", "Mesai", new[] { "Mesai" }, "PrsAdmin", null, RaporYonu.Yatay, new[] { RaporYonu.Yatay });
 
 // PUANTAJ TAKVİMİ — 36 kolon (AdSoyad, Birim, 30 gün, X/İ/H/Hakediş); yalnızca yatay şablon.
 public static readonly RaporTanimi Puantaj =
@@ -1101,11 +1101,12 @@ public static readonly RaporTanimi StokSayim =
 |---|---|---|---|---|---|---|---|
 | Mesai | `GET /Mesai/Rapor` | `GET /Mesai/RaporPdf` | `GET /Mesai/RaporHtml` | `GET /Mesai/RaporExcel` (C#) | `Reports/Mesai/Mesai.Yatay.frx` | `FastReportPreview`, `FastReportPdf`, `FastReportExcel` | `Reports/Mesai.frx`, `Reports/Mesai/EkMesaiCizelgesi.frx`, `Reports/Mesai/EkMesaiPersonelBazli.frx`, `Views/PRS/Mesai/FastReportPreview.cshtml` |
 | Puantaj | `GET /Puantaj/Rapor` | `GET /Puantaj/RaporPdf` | — | — | `Reports/Puantaj/Puantaj.Yatay.frx` | `Preview`, `Pdf`, `Excel`, `Cikti` | `Reports/Puantaj/Puantaj.frx`, `Views/PRS/Puantaj/Preview.cshtml`, `Views/PRS/Puantaj/Cikti.cshtml` |
-| Stok Sayım | `GET /StokSayim/Rapor/{id}` | `GET /StokSayim/RaporPdf/{id}` | — | — | `Reports/StokSayim/StokSayim.Yatay.frx` | Eski Razor tablo raporu | `Views/STS/StokSayim/Rapor.cshtml` |
+| Stok Sayım | `GET /StokSayim/Rapor/{id}` | `GET /StokSayim/RaporPdf/{id}` | — | `GET /StokSayim/RaporExcel/{id}` (C#, ClosedXML) | `Reports/StokSayim/StokSayim.Yatay.frx` | Eski Razor tablo raporu | `Views/STS/StokSayim/Rapor.cshtml` |
 
 Her iki şablon: A4 yatay (297×210), `DoublePass="true"`,
 `<Total>` genel toplamlar, `DataHeaderBand RepeatOnEveryPage="true"`, `Sayfa [Page#] / [TotalPages#]`,
-kolon toplamı tam **1047.06 px**. Excel çıktısı standart uyarınca üretilmez (Bölüm 12).
+kolon toplamı tam **1047.06 px**. Stok Sayım Excel çıktısı `.frx`'ten üretilmez; kolonlar
+`Services/StokSayim/StokSayimRaporExcelService.cs` içinde `.frx` ile birebir eşlenir (Bölüm 12).
 
 > **v3.1 (12 Eki 2026):** `Puantaj.Yatay.frx` ve `Mesai.Yatay.frx` **1.1.0**'a yükseltildi —
 > rapor başlığı `PageHeaderBand` içine alındı (**her sayfada tekrar eder**), imza bloğu

@@ -1,19 +1,19 @@
 {
   "openapi": "3.0.3",
   "info": {
-    "title": "Gamabel Mobile Inventory API",
+    "title": "Gamabel PRS API",
     "version": "1.0.0",
-    "description": "Mobile inventory endpoints plus the API2 read-only personnel directory."
+    "description": "Unified read-only PRS API. Login reads an existing account and issues a bearer token."
   },
   "servers": [
     {
-      "url": "/api"
+      "url": "/api/prs"
     }
   ],
   "paths": {
     "/auth/login": {
       "post": {
-        "operationId": "mobileLogin",
+        "operationId": "prsApiLogin",
         "summary": "Authenticate and issue a bearer token",
         "security": [],
         "requestBody": {
@@ -21,7 +21,7 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/MobileLoginRequest"
+                "$ref": "#/components/schemas/PrsApiLoginRequest"
               }
             }
           }
@@ -32,7 +32,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/MobileLoginResponse"
+                  "$ref": "#/components/schemas/PrsApiLoginResponse"
                 }
               }
             }
@@ -54,13 +54,13 @@
     },
     "/health": {
       "get": {
-        "operationId": "getMobileApiHealth",
-        "summary": "Check mobile API readiness",
+        "operationId": "getPrsApiHealth",
+        "summary": "Check PRS API readiness",
         "description": "Returns healthy only when the JWT signing key is valid, the database is reachable, and no EF Core migrations are pending. It does not expose diagnostic details.",
         "security": [],
         "responses": {
           "200": {
-            "description": "The mobile API is ready",
+            "description": "The PRS API is ready",
             "content": {
               "application/json": {
                 "schema": {
@@ -106,7 +106,7 @@
     },
     "/counts": {
       "get": {
-        "operationId": "getCounts",
+        "operationId": "getPrsApiCounts",
         "summary": "List stock-count sessions",
         "responses": {
           "200": {
@@ -116,7 +116,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/MobileCount"
+                    "$ref": "#/components/schemas/PrsApiCount"
                   }
                 }
               }
@@ -133,7 +133,7 @@
     },
     "/users": {
       "get": {
-        "operationId": "getMobileUsers",
+        "operationId": "getPrsApiUsers",
         "summary": "List users (Admin only)",
         "description": "Returns only Id, KullaniciAdi, AdSoyad, and AktifMi from stok_sayim_kullanicilari. Password and hash fields are never selected or returned.",
         "responses": {
@@ -144,7 +144,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/MobileDirectoryUser"
+                    "$ref": "#/components/schemas/PrsApiDirectoryUser"
                   }
                 }
               }
@@ -164,14 +164,9 @@
     },
     "/personeller": {
       "get": {
-        "operationId": "getApi2Personeller",
-        "summary": "List active personnel (Admin only)",
-        "description": "Returns only per_no, ad, soyad, per_statu, and birim_adi from active rows in the personeller table. This endpoint is read-only.",
-        "servers": [
-          {
-            "url": "/api2"
-          }
-        ],
+        "operationId": "getPrsApiPersoneller",
+        "summary": "Read active personnel (Admin only)",
+        "description": "Read-only list of active personnel fields.",
         "responses": {
           "200": {
             "description": "Active personnel",
@@ -180,7 +175,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/Api2Personel"
+                    "$ref": "#/components/schemas/PrsApiPersonel"
                   }
                 }
               }
@@ -203,7 +198,7 @@
             }
           },
           "503": {
-            "description": "API2 is not configured",
+            "description": "PRS API is not configured",
             "content": {
               "application/problem+json": {
                 "schema": {
@@ -217,7 +212,7 @@
     },
     "/products": {
       "get": {
-        "operationId": "getProducts",
+        "operationId": "getPrsApiProducts",
         "summary": "List active products",
         "responses": {
           "200": {
@@ -227,7 +222,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/MobileProduct"
+                    "$ref": "#/components/schemas/PrsApiProduct"
                   }
                 }
               }
@@ -238,51 +233,6 @@
           },
           "503": {
             "$ref": "#/components/responses/ServiceUnavailable"
-          }
-        }
-      },
-      "post": {
-        "operationId": "createProduct",
-        "summary": "Add a product to the catalog",
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/MobileCreateProductRequest"
-              }
-            }
-          }
-        },
-        "responses": {
-          "201": {
-            "description": "Product created",
-            "headers": {
-              "Location": {
-                "schema": {
-                  "type": "string"
-                }
-              }
-            },
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/MobileProduct"
-                }
-              }
-            }
-          },
-          "400": {
-            "$ref": "#/components/responses/BadRequest"
-          },
-          "401": {
-            "$ref": "#/components/responses/Unauthorized"
-          },
-          "503": {
-            "$ref": "#/components/responses/ServiceUnavailable"
-          },
-          "409": {
-            "$ref": "#/components/responses/Conflict"
           }
         }
       }
@@ -294,7 +244,7 @@
         }
       ],
       "get": {
-        "operationId": "getSystemStock",
+        "operationId": "getPrsApiSystemStock",
         "summary": "Get system stock for a count",
         "responses": {
           "200": {
@@ -304,7 +254,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/MobileSystemStock"
+                    "$ref": "#/components/schemas/PrsApiSystemStock"
                   }
                 }
               }
@@ -313,11 +263,11 @@
           "401": {
             "$ref": "#/components/responses/Unauthorized"
           },
-          "503": {
-            "$ref": "#/components/responses/ServiceUnavailable"
-          },
           "404": {
             "$ref": "#/components/responses/NotFound"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
           }
         }
       }
@@ -329,7 +279,7 @@
         }
       ],
       "get": {
-        "operationId": "getMovements",
+        "operationId": "getPrsApiMovements",
         "summary": "List non-cancelled count movements",
         "responses": {
           "200": {
@@ -339,7 +289,7 @@
                 "schema": {
                   "type": "array",
                   "items": {
-                    "$ref": "#/components/schemas/MobileMovement"
+                    "$ref": "#/components/schemas/PrsApiMovement"
                   }
                 }
               }
@@ -348,69 +298,52 @@
           "401": {
             "$ref": "#/components/responses/Unauthorized"
           },
-          "503": {
-            "$ref": "#/components/responses/ServiceUnavailable"
-          },
           "404": {
             "$ref": "#/components/responses/NotFound"
+          },
+          "503": {
+            "$ref": "#/components/responses/ServiceUnavailable"
           }
         }
-      },
-      "post": {
-        "operationId": "createMovement",
-        "summary": "Record an idempotent count movement",
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/MobileCreateMovementRequest"
-              }
-            }
-          }
-        },
+      }
+    },
+    "/birimler": {
+      "get": {
+        "operationId": "getPrsApiBirimler",
+        "summary": "Read units (Admin only)",
+        "description": "Read-only list of unit identifiers and names.",
         "responses": {
           "200": {
-            "description": "An identical UUID and payload was already recorded",
+            "description": "Units",
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/MobileMovement"
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/PrsApiBirim"
+                  }
                 }
               }
             }
-          },
-          "201": {
-            "description": "Movement created",
-            "headers": {
-              "Location": {
-                "schema": {
-                  "type": "string"
-                }
-              }
-            },
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/MobileMovement"
-                }
-              }
-            }
-          },
-          "400": {
-            "$ref": "#/components/responses/BadRequest"
           },
           "401": {
             "$ref": "#/components/responses/Unauthorized"
           },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "500": {
+            "description": "The unit list could not be loaded",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
           "503": {
             "$ref": "#/components/responses/ServiceUnavailable"
-          },
-          "404": {
-            "$ref": "#/components/responses/NotFound"
-          },
-          "409": {
-            "$ref": "#/components/responses/Conflict"
           }
         }
       }
@@ -478,7 +411,7 @@
         }
       },
       "ServiceUnavailable": {
-        "description": "The mobile API is not configured",
+        "description": "The PRS API is not configured",
         "content": {
           "application/problem+json": {
             "schema": {
@@ -496,20 +429,52 @@
             }
           }
         }
-      },
-      "Conflict": {
-        "description": "Product or movement conflicts with existing data",
-        "content": {
-          "application/problem+json": {
-            "schema": {
-              "$ref": "#/components/schemas/ProblemDetails"
-            }
-          }
-        }
       }
     },
     "schemas": {
-      "MobileLoginRequest": {
+      "ProblemDetails": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "nullable": true
+          },
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "status": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "detail": {
+            "type": "string",
+            "nullable": true
+          },
+          "instance": {
+            "type": "string",
+            "nullable": true
+          }
+        }
+      },
+      "PrsApiBirim": {
+        "type": "object",
+        "required": [
+          "id",
+          "birimAdi"
+        ],
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "birimAdi": {
+            "type": "string"
+          }
+        }
+      },
+      "PrsApiLoginRequest": {
         "type": "object",
         "required": [
           "username",
@@ -527,7 +492,7 @@
           }
         }
       },
-      "MobileLoginResponse": {
+      "PrsApiLoginResponse": {
         "type": "object",
         "required": [
           "accessToken",
@@ -548,11 +513,11 @@
             "format": "date-time"
           },
           "user": {
-            "$ref": "#/components/schemas/MobileUser"
+            "$ref": "#/components/schemas/PrsApiUser"
           }
         }
       },
-      "MobileUser": {
+      "PrsApiUser": {
         "type": "object",
         "required": [
           "id",
@@ -576,7 +541,7 @@
           }
         }
       },
-      "MobileDirectoryUser": {
+      "PrsApiDirectoryUser": {
         "type": "object",
         "required": [
           "id",
@@ -600,7 +565,7 @@
           }
         }
       },
-      "Api2Personel": {
+      "PrsApiPersonel": {
         "type": "object",
         "required": [
           "perNo",
@@ -627,7 +592,7 @@
           }
         }
       },
-      "MobileCount": {
+      "PrsApiCount": {
         "type": "object",
         "required": [
           "id",
@@ -661,7 +626,7 @@
           }
         }
       },
-      "MobileProduct": {
+      "PrsApiProduct": {
         "type": "object",
         "required": [
           "id",
@@ -693,34 +658,7 @@
           }
         }
       },
-      "MobileCreateProductRequest": {
-        "type": "object",
-        "required": [
-          "name"
-        ],
-        "properties": {
-          "name": {
-            "type": "string",
-            "maxLength": 200
-          },
-          "barcode": {
-            "type": "string",
-            "maxLength": 50,
-            "nullable": true
-          },
-          "unit": {
-            "type": "string",
-            "maxLength": 20,
-            "nullable": true
-          },
-          "company": {
-            "type": "string",
-            "maxLength": 255,
-            "nullable": true
-          }
-        }
-      },
-      "MobileSystemStock": {
+      "PrsApiSystemStock": {
         "type": "object",
         "required": [
           "id",
@@ -786,7 +724,7 @@
           }
         }
       },
-      "MobileMovement": {
+      "PrsApiMovement": {
         "type": "object",
         "required": [
           "id",
@@ -839,66 +777,6 @@
           },
           "isNewProduct": {
             "type": "boolean"
-          }
-        }
-      },
-      "MobileCreateMovementRequest": {
-        "type": "object",
-        "required": [
-          "uuid",
-          "barcode",
-          "productName",
-          "quantity"
-        ],
-        "properties": {
-          "uuid": {
-            "type": "string",
-            "format": "uuid",
-            "maxLength": 36
-          },
-          "barcode": {
-            "type": "string",
-            "maxLength": 100
-          },
-          "productName": {
-            "type": "string",
-            "maxLength": 300
-          },
-          "quantity": {
-            "type": "number",
-            "format": "double",
-            "minimum": 0.001
-          },
-          "comment": {
-            "type": "string",
-            "maxLength": 2000,
-            "nullable": true
-          }
-        }
-      },
-      "ProblemDetails": {
-        "type": "object",
-        "properties": {
-          "type": {
-            "type": "string",
-            "nullable": true
-          },
-          "title": {
-            "type": "string",
-            "nullable": true
-          },
-          "status": {
-            "type": "integer",
-            "format": "int32",
-            "nullable": true
-          },
-          "detail": {
-            "type": "string",
-            "nullable": true
-          },
-          "instance": {
-            "type": "string",
-            "nullable": true
           }
         }
       }

@@ -1,0 +1,46 @@
+@apiRoot = http://localhost:5010/api/prs
+@token = replace-with-access-token
+@adminToken = replace-with-admin-access-token
+
+### Readiness: checks key configuration, connectivity, and migration state
+GET {{apiRoot}}/health
+
+### Login using credentials from the local process environment
+POST {{apiRoot}}/auth/login
+Content-Type: application/json
+
+{
+  "username": "{{$processEnv PRS_API_USERNAME}}",
+  "password": "{{$processEnv PRS_API_PASSWORD}}"
+}
+
+### Missing token must be rejected before database access
+GET {{apiRoot}}/counts
+
+### Read safe user-directory fields (Admin only)
+GET {{apiRoot}}/users
+Authorization: Bearer {{adminToken}}
+
+### Read active personnel (Admin only)
+GET {{apiRoot}}/personeller
+Authorization: Bearer {{adminToken}}
+
+### Read units (Admin only)
+GET {{apiRoot}}/birimler
+Authorization: Bearer {{adminToken}}
+
+### Read stock-count sessions
+GET {{apiRoot}}/counts
+Authorization: Bearer {{token}}
+
+### Read active products
+GET {{apiRoot}}/products
+Authorization: Bearer {{token}}
+
+### Read a count's system stock
+GET {{apiRoot}}/counts/1/system-stock
+Authorization: Bearer {{token}}
+
+### Read a count's movements
+GET {{apiRoot}}/counts/1/movements
+Authorization: Bearer {{token}}

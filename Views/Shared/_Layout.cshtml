@@ -190,7 +190,7 @@
                         var canAccessPersonel = isAdmin || isBirimAmiri || Context.Session.GetString("Menu_Personel") == "1";
                         var canAccessPuantaj = isAdmin || isBirimAmiri || Context.Session.GetString("Menu_Puantaj") == "1";
                         var canAccessRapor = isAdmin || isBirimAmiri || Context.Session.GetString("Menu_Rapor") == "1";
-                        var canAccessMesai = isAdmin || isBirimAmiri || Context.Session.GetString("Menu_Mesai") == "1";
+                        var canAccessMesai = isAdmin;
                         var canAccessTatiller = isAdmin || isBirimAmiri || Context.Session.GetString("Menu_Tatiller") == "1";
                         var canAccessOdemeTalimat = isAdmin || isBirimAmiri || Context.Session.GetString("Menu_OdemeTalimat") == "1";
                         var canAccessFirmaYonetimi = isAdmin || Context.Session.GetString("Menu_FirmaYonetimi") == "1";
@@ -277,7 +277,7 @@
                                             {
                                                 <li><a class="dropdown-item" href="/Kullanici/Liste2">📋 Personel Listesi</a></li>
                                             }
-                                                @if (canAccessMesai)
+                                                @if (canAccessRapor)
                                                {
                                                 <li><a class="dropdown-item" href="/Rapor/Index">📈 Rapor</a></li>
                                             }
@@ -289,15 +289,19 @@
                                             
                                                 <li><a class="dropdown-item" href="/Puantaj/Index">📊 Puantaj</a></li>
                                             
-                                            @if (canAccessRapor)
-                                         
+                                            @if (canAccessMesai || canAccessRapor)
                                             {
                                                 <li><hr class="dropdown-divider"></li>
                                                 <li class="menu-group-title">⏰ Ek Mesai</li>
-                                                <li><a class="dropdown-item" href="/Mesai/Index">📊 Ek Mesai Çizelgesi</a></li>
-                                               
-                                                <li><a class="dropdown-item" href="/HizliMesaiGirisi/Index">⚡ Hızlı Mesai Girişi</a></li>
-                                             <li><a class="dropdown-item" href="/Mesai/MesaiOdemesi">💰 Mesai Ödeme</a></li>
+                                                @if (canAccessMesai)
+                                                {
+                                                    <li><a class="dropdown-item" href="/Mesai/Index">📊 Ek Mesai Çizelgesi</a></li>
+                                                    <li><a class="dropdown-item" href="/Mesai/MesaiOdemesi">💰 Mesai Ödeme</a></li>
+                                                }
+                                                @if (canAccessRapor)
+                                                {
+                                                    <li><a class="dropdown-item" href="/HizliMesaiGirisi/Index">⚡ Hızlı Mesai Girişi</a></li>
+                                                }
                                             }
                                         </ul>
                                     </li>

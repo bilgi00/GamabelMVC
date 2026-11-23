@@ -231,7 +231,7 @@ public class HomeController : Controller
             Yil = secilenTarih.Year,
             Ay = secilenTarih.Month,
             IzinListesiGoster = isAdminOrManager || HttpContext.Session.GetString("Menu_Puantaj") == "1",
-            MesaiListesiGoster = isAdminOrManager || HttpContext.Session.GetString("Menu_Mesai") == "1"
+            MesaiListesiGoster = isAdmin
         };
 
         if (!model.IzinListesiGoster && !model.MesaiListesiGoster)
