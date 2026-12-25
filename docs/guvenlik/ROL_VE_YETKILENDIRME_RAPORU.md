@@ -44,9 +44,9 @@ Uygulama **iki bağımsız sistem** olarak çalışmaktadır:
 
 | Kontrol | Dosya | Açıklama |
 |---------|-------|---------|
-| **Login** | [AccountController.cs](AccountController.cs#L38-L60) | Rol session'a yazılıyor: `HttpContext.Session.SetString("Rol", reader.IsDBNull(2) ? "birim_amiri" : reader.GetString(2));` |
-| **KullaniciController.Index** | [KullaniciController.cs](Controllers/PRS/KullaniciController.cs#L20-L24) | `if (HttpContext.Session.GetString("Rol") != "admin") return RedirectToAction("Liste2");` |
-| **KullaniciController.PersonelByBirim** | [KullaniciController.cs](Controllers/PRS/KullaniciController.cs#L88-L92) | Admin değilse sadece kendi birimi: `if (rol != "admin" && !string.IsNullOrEmpty(kullaniciBirim)) birim = kullaniciBirim;` |
+| **Login** | [AccountController.cs](../../Controllers/AccountController.cs#L38-L60) | Rol session'a yazılıyor: `HttpContext.Session.SetString("Rol", reader.IsDBNull(2) ? "birim_amiri" : reader.GetString(2));` |
+| **KullaniciController.Index** | [KullaniciController.cs](../../Controllers/PRS/KullaniciController.cs#L20-L24) | `if (HttpContext.Session.GetString("Rol") != "admin") return RedirectToAction("Liste2");` |
+| **KullaniciController.PersonelByBirim** | [KullaniciController.cs](../../Controllers/PRS/KullaniciController.cs#L88-L92) | Admin değilse sadece kendi birimi: `if (rol != "admin" && !string.IsNullOrEmpty(kullaniciBirim)) birim = kullaniciBirim;` |
 
 ### 1.3 PRS Modülü - Kontroller ve Aksiyonlar
 
@@ -221,8 +221,8 @@ if (rol != "DepoSorumlusu" && rol != "Admin")
 
 | Kontrol | Dosya | Açıklama |
 |---------|-------|---------|
-| **STS Login** | [AccountController.cs](AccountController.cs#L94-L150) | Rol session'a yazılıyor: `HttpContext.Session.SetString("Rol", reader["Rol"]?.ToString() ?? "SubePersoneli");` |
-| **Şifre Hash Kontrolü** | [AccountController.cs](AccountController.cs#L136-L143) | BCrypt + düz metin geçiş: `if (sifreHash.StartsWith("$2")) { sifreDogru = BCrypt.Net.BCrypt.Verify(...); }` |
+| **STS Login** | [AccountController.cs](../../Controllers/AccountController.cs#L94-L150) | Rol session'a yazılıyor: `HttpContext.Session.SetString("Rol", reader["Rol"]?.ToString() ?? "SubePersoneli");` |
+| **Şifre Hash Kontrolü** | [AccountController.cs](../../Controllers/AccountController.cs#L136-L143) | BCrypt + düz metin geçiş: `if (sifreHash.StartsWith("$2")) { sifreDogru = BCrypt.Net.BCrypt.Verify(...); }` |
 
 ### 2.3 STS Modülü - Kontroller ve Aksiyonlar
 
@@ -497,30 +497,30 @@ public async Task<IActionResult> Index()
 ## 7️⃣ DOSYA HARİTASI
 
 ### PRS Modülü Dosyaları
-- [Controllers/AccountController.cs](Controllers/AccountController.cs) - Login/Logout
-- [Controllers/PRS/KullaniciController.cs](Controllers/PRS/KullaniciController.cs) - Kullanıcı Yönetimi
-- [Controllers/PRS/PuantajController.cs](Controllers/PRS/PuantajController.cs) - İzin Yönetimi
-- [Controllers/PRS/RaporController.cs](Controllers/PRS/RaporController.cs) - Raporlar
-- [Controllers/PRS/MesaiController.cs](Controllers/PRS/MesaiController.cs) - Mesai İzleme
-- [Controllers/PRS/HizliMesaiGirisiController.cs](Controllers/PRS/HizliMesaiGirisiController.cs) - Hızlı Giriş
-- [Controllers/PRS/ResmiTatilController.cs](Controllers/PRS/ResmiTatilController.cs) - Resmi Tatiller
+- [Controllers/AccountController.cs](../../Controllers/AccountController.cs) - Login/Logout
+- [Controllers/PRS/KullaniciController.cs](../../Controllers/PRS/KullaniciController.cs) - Kullanıcı Yönetimi
+- [Controllers/PRS/PuantajController.cs](../../Controllers/PRS/PuantajController.cs) - İzin Yönetimi
+- [Controllers/PRS/PuantajController.cs](../../Controllers/PRS/PuantajController.cs) - Puantaj raporları
+- [Controllers/PRS/MesaiController.cs](../../Controllers/PRS/MesaiController.cs) - Mesai İzleme
+- [Controllers/PRS/HizliMesaiGirisiController.cs](../../Controllers/PRS/HizliMesaiGirisiController.cs) - Hızlı Giriş
+- [Controllers/PRS/ResmiTatilController.cs](../../Controllers/PRS/ResmiTatilController.cs) - Resmi Tatiller
 
 ### STS Modülü Dosyaları
-- [Controllers/AccountController.cs](Controllers/AccountController.cs) - STS Login
-- [Controllers/STS/SevkiyatController.cs](Controllers/STS/SevkiyatController.cs) - Sevkiyat Yönetimi
-- [Controllers/STS/EksikController.cs](Controllers/STS/EksikController.cs) - Eksik Kayıtları
-- [Controllers/STS/SiparisController.cs](Controllers/STS/SiparisController.cs) - Fabrika Siparişleri
-- [Controllers/STS/RaporStsController.cs](Controllers/STS/RaporStsController.cs) - ⚠️ Rol Kontrolü Eksik
-- [Controllers/AdminController.cs](Controllers/AdminController.cs) - Sistem Yönetimi
+- [Controllers/AccountController.cs](../../Controllers/AccountController.cs) - STS Login
+- [Controllers/STS/SevkiyatController.cs](../../Controllers/STS/SevkiyatController.cs) - Sevkiyat Yönetimi
+- [Controllers/STS/EksikController.cs](../../Controllers/STS/EksikController.cs) - Eksik Kayıtları
+- [Controllers/STS/SiparisController.cs](../../Controllers/STS/SiparisController.cs) - Fabrika Siparişleri
+- [Controllers/STS/RaporStsController.cs](../../Controllers/STS/RaporStsController.cs) - ⚠️ Rol Kontrolü Eksik
+- [Controllers/AdminController.cs](../../Controllers/AdminController.cs) - Sistem Yönetimi
 
 ### Veritabanı Dosyaları
-- [sql/sqltasarim_sts.sql](sql/sqltasarim_sts.sql) - STS Şema
-- [sql/sqltasarim.sql](sql/sqltasarim.sql) - PRS Şema
-- [sql/insert_test_user.sql](sql/insert_test_user.sql) - Test Verileri
+- [sql/sqltasarim_sts.sql](../../sql/sqltasarim_sts.sql) - STS Şema
+- [sql/sqltasarim.sql](../../sql/sqltasarim.sql) - PRS Şema
+- [sql/insert_test_user.sql](../../sql/insert_test_user.sql) - Test Verileri
 
 ### Dokümantasyon
-- [FILTER_FEATURE_DOCUMENTATION.md](FILTER_FEATURE_DOCUMENTATION.md) - Filtre Özelliği
-- [Program.cs](Program.cs) - Uygulama Başlatma
+- [FILTER_FEATURE_DOCUMENTATION.md](../is-akislari/FILTER_FEATURE_DOCUMENTATION.md) - Filtre Özelliği
+- [Program.cs](../../Program.cs) - Uygulama Başlatma
 
 ---
 

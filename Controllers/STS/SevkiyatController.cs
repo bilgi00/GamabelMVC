@@ -415,6 +415,7 @@ public class SevkiyatController : Controller
             using (var conn = await _dbFactory.CreateConnectionAsync())
             {
                 await EnsureSiparisLinkColumnAsync(conn);
+                await EnsureSevkiyatLogTableAsync(conn);
 
                 // Tüm bölümleri al
                 var subeQuery = "SELECT DISTINCT Ad FROM stk_Sube WHERE AktifMi = true ORDER BY Ad";
@@ -452,7 +453,12 @@ public class SevkiyatController : Controller
                 var query = @"
                     SELECT sv.*, e.Id as EksikId, u.Ad as UrunAdi, s.Ad as SubeAdi, fs.Id as FabrikaSiparisId,
                            CASE WHEN sv.Durum = 'Yolda' AND TIMESTAMPDIFF(HOUR, sv.SevkTarihi, NOW()) > 48 THEN 1 ELSE 0 END as GecikmeUyarisi,
-                           u.Firma, u.Grup
+                           u.Firma, u.Grup,
+                           (SELECT sl.KullaniciAdi
+                            FROM stk_SevkiyatLog sl
+                            WHERE sl.SevkiyatId = sv.Id AND sl.Islem = 'SevkEt'
+                            ORDER BY sl.IslemTarihi DESC, sl.Id DESC
+                            LIMIT 1) AS SevkiyatiOnaylayan
                     FROM stk_Sevkiyat sv
                     JOIN stk_EksikKaydi e ON sv.EksikKaydiId = e.Id
                     JOIN stk_Urun u ON e.UrunId = u.Id
@@ -509,6 +515,7 @@ public class SevkiyatController : Controller
                                 Durum = reader.GetString("Durum"),
                                 SevkTarihi = Convert.ToDateTime(reader["SevkTarihi"]),
                                 SubeOnayTarihi = reader["SubeOnayTarihi"] == DBNull.Value ? (DateTime?)null : Convert.ToDateTime(reader["SubeOnayTarihi"]),
+                                SevkiyatiOnaylayan = reader["SevkiyatiOnaylayan"] == DBNull.Value ? null : reader["SevkiyatiOnaylayan"]?.ToString(),
                                 FabrikayaAktarildi = reader["FabrikaSiparisId"] != DBNull.Value,
                                 GecikmeUyarisi = reader["GecikmeUyarisi"] != DBNull.Value && Convert.ToInt32(reader["GecikmeUyarisi"]) == 1,
                                 TeslimSuresiGun = reader["SubeOnayTarihi"] == DBNull.Value
@@ -541,18 +548,23 @@ public class SevkiyatController : Controller
     [HttpPost]
     public async Task<IActionResult> SevkEt(int eksikKaydiId)
     {
+        var kullaniciId = HttpContext.Session.GetInt32("KullaniciId") ?? 0;
+        var kullaniciAdi = HttpContext.Session.GetString("KullaniciAdi");
+        if (kullaniciId <= 0 || string.IsNullOrWhiteSpace(kullaniciAdi))
+            return Unauthorized("Sevkiyat işlemini yapan kullanıcı belirlenemedi. Lütfen yeniden giriş yapın.");
+
         try
         {
-            var kullaniciId = HttpContext.Session.GetInt32("KullaniciId") ?? 0;
-
             using (var conn = await _dbFactory.CreateConnectionAsync())
             {
                 await EnsureBildirimTableAsync(conn);
+                await EnsureSevkiyatLogTableAsync(conn);
 
                 // Eksik kaydının detaylarını al
                 var queryExsik = "SELECT Miktar, SubeId FROM stk_EksikKaydi WHERE Id = @Id";
                 decimal miktar = 0;
                 int subeId = 0;
+                var eksikKaydiBulundu = false;
                 using (var cmd = new MySqlCommand(queryExsik, conn))
                 {
                     cmd.Parameters.AddWithValue("@Id", eksikKaydiId);
@@ -560,55 +572,55 @@ public class SevkiyatController : Controller
                     {
                         if (await reader.ReadAsync())
                         {
+                            eksikKaydiBulundu = true;
                             miktar = Convert.ToDecimal(reader["Miktar"]);
                             subeId = Convert.ToInt32(reader["SubeId"]);
                         }
                     }
                 }
+                if (!eksikKaydiBulundu)
+                    return NotFound("Eksik kaydı bulunamadı.");
+
+                await using var transaction = await conn.BeginTransactionAsync();
 
                 // Sevkiyat kaydı oluştur
                 var insertQuery = @"
                     INSERT INTO stk_Sevkiyat (EksikKaydiId, SevkMiktari, SevkTarihi, SevkedenKullaniciId, Durum)
                     VALUES (@EksikKaydiId, @SevkMiktari, NOW(), @SevkedenKullaniciId, 'Yolda')";
 
-                using (var cmd = new MySqlCommand(insertQuery, conn))
+                long sevkiyatId;
+                using (var cmd = new MySqlCommand(insertQuery, conn, transaction))
                 {
                     cmd.Parameters.AddWithValue("@EksikKaydiId", eksikKaydiId);
                     cmd.Parameters.AddWithValue("@SevkMiktari", miktar);
                     cmd.Parameters.AddWithValue("@SevkedenKullaniciId", kullaniciId);
                     await cmd.ExecuteNonQueryAsync();
+                    sevkiyatId = cmd.LastInsertedId;
+                }
 
-                    // Sevkiyat kaydı oluşturulduktan sonra log tablosuna da kayıt ekle
-                    var sevkiyatId = cmd.LastInsertedId;
-                    var kullaniciAdi = HttpContext.Session.GetString("KullaniciAdi") ?? "";
+                var insertLogQuery = @"
+                    INSERT INTO stk_SevkiyatLog (SevkiyatId, EksikKaydiId, KullaniciId, KullaniciAdi, Islem, IslemTarihi)
+                    VALUES (@SevkiyatId, @EksikKaydiId, @KullaniciId, @KullaniciAdi, 'SevkEt', NOW())";
 
-                    // Log tablosunun varlığını garantiye al
-                    await EnsureSevkiyatLogTableAsync(conn);
-
-                    var insertLogQuery = @"
-                        INSERT INTO stk_SevkiyatLog (SevkiyatId, EksikKaydiId, KullaniciId, KullaniciAdi, Islem, IslemTarihi)
-                        VALUES (@SevkiyatId, @EksikKaydiId, @KullaniciId, @KullaniciAdi, 'SevkEt', NOW())";
-
-                    using (var logCmd = new MySqlCommand(insertLogQuery, conn))
-                    {
-                        logCmd.Parameters.AddWithValue("@SevkiyatId", sevkiyatId);
-                        logCmd.Parameters.AddWithValue("@EksikKaydiId", eksikKaydiId);
-                        logCmd.Parameters.AddWithValue("@KullaniciId", kullaniciId);
-                        logCmd.Parameters.AddWithValue("@KullaniciAdi", kullaniciAdi);
-                        await logCmd.ExecuteNonQueryAsync();
-                    }
+                using (var logCmd = new MySqlCommand(insertLogQuery, conn, transaction))
+                {
+                    logCmd.Parameters.AddWithValue("@SevkiyatId", sevkiyatId);
+                    logCmd.Parameters.AddWithValue("@EksikKaydiId", eksikKaydiId);
+                    logCmd.Parameters.AddWithValue("@KullaniciId", kullaniciId);
+                    logCmd.Parameters.AddWithValue("@KullaniciAdi", kullaniciAdi);
+                    await logCmd.ExecuteNonQueryAsync();
                 }
 
                 // Eksik kaydının durumunu güncelle
                 var updateQuery = "UPDATE stk_EksikKaydi SET Durum = 'SevkEdildi' WHERE Id = @Id";
-                using (var cmd = new MySqlCommand(updateQuery, conn))
+                using (var cmd = new MySqlCommand(updateQuery, conn, transaction))
                 {
                     cmd.Parameters.AddWithValue("@Id", eksikKaydiId);
                     await cmd.ExecuteNonQueryAsync();
                 }
 
                 using (var bildirimCmd = new MySqlCommand(@"INSERT INTO stk_Bildirim (HedefRol, HedefSubeId, Baslik, Mesaj, Link, OkunduMu)
-                                                            VALUES ('SubePersoneli', @HedefSubeId, @Baslik, @Mesaj, @Link, false)", conn))
+                                                            VALUES ('SubePersoneli', @HedefSubeId, @Baslik, @Mesaj, @Link, false)", conn, transaction))
                 {
                     bildirimCmd.Parameters.AddWithValue("@HedefSubeId", subeId);
                     bildirimCmd.Parameters.AddWithValue("@Baslik", "Sevkiyat Yapıldı");
@@ -616,6 +628,8 @@ public class SevkiyatController : Controller
                     bildirimCmd.Parameters.AddWithValue("@Link", "/Sevkiyat/SubeOnay");
                     await bildirimCmd.ExecuteNonQueryAsync();
                 }
+
+                await transaction.CommitAsync();
             }
 
             // Son filtreleri Session'dan al ve aynı sayfada kal

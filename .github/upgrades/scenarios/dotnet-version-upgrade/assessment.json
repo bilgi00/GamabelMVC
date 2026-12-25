@@ -1,0 +1,1471 @@
+{
+  "assessmentRevision": "d31b5501-66ff-4f6f-9638-36984095736b",
+  "settings": {
+    "components": {
+      "code": true,
+      "binaries": false
+    },
+    "targetId": "net10.0",
+    "targetDisplayName": ".NETCoreApp,Version=v10.0"
+  },
+  "analysisStartTime": "2026-12-09T12:13:17.2224204Z",
+  "analysisEndTime": "2026-12-09T12:13:26.4374641Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 2,
+      "issues": 7,
+      "incidents": 48,
+      "effort": 48
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 12,
+        "Optional": 1,
+        "Potential": 35,
+        "Information": 0
+      },
+      "category": {
+        "NuGet": 9,
+        "Project": 2,
+        "Api": 37
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "gamabelmvc.csproj",
+      "startingProject": true,
+      "issues": 5,
+      "storyPoints": 46,
+      "properties": {
+        "appName": "gamabelmvc",
+        "projectKind": "AspNetCore",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 223,
+        "numberOfCodeFiles": 185,
+        "linesTotal": 44773,
+        "linesOfCode": 38845,
+        "totalApiScanned": 36342,
+        "minLinesOfCodeToChange": 37,
+        "maxLinesOfCodeToChange": 37
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "47319924-dec8-45a0-8a9b-f82346197403",
+          "ruleId": "NuGet.0002",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNetCore.Authentication.JwtBearer, 9.0.0\n\n\u00D6neri:\n\nRemove Microsoft.AspNetCore.Authentication.JwtBearer, and replace with new package Microsoft.AspNetCore.Authentication.JwtBearer 10.0.16",
+              "protected": "Microsoft.AspNetCore.Authentication.JwtBearer, 9.0.0\n\n\u00D6neri:\n\nRemove Microsoft.AspNetCore.Authentication.JwtBearer, and replace with new package Microsoft.AspNetCore.Authentication.JwtBearer 10.0.16"
+            },
+            "kind": "File",
+            "path": "gamabelmvc.csproj",
+            "snippet": "Microsoft.AspNetCore.Authentication.JwtBearer, 9.0.0\n\n\u00D6neri:\n\nRemove Microsoft.AspNetCore.Authentication.JwtBearer, and replace with new package Microsoft.AspNetCore.Authentication.JwtBearer 10.0.16",
+            "protectedSnippet": "Microsoft.AspNetCore.Authentication.JwtBearer, 9.0.0\n\n\u00D6neri:\n\nRemove Microsoft.AspNetCore.Authentication.JwtBearer, and replace with new package Microsoft.AspNetCore.Authentication.JwtBearer 10.0.16",
+            "label": "Microsoft.AspNetCore.Authentication.JwtBearer 9.0.0",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageVersion": "9.0.0",
+              "PackageNewVersion": "10.0.16",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "c24f5f46-24fd-4b05-9e73-8daade450e81",
+          "ruleId": "NuGet.0002",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore, 9.0.0\n\n\u00D6neri:\n\nRemove Microsoft.EntityFrameworkCore, and replace with new package Microsoft.EntityFrameworkCore 9.0.23\n\nHeld at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+              "protected": "Microsoft.EntityFrameworkCore, 9.0.0\n\n\u00D6neri:\n\nRemove Microsoft.EntityFrameworkCore, and replace with new package Microsoft.EntityFrameworkCore 9.0.23\n\nHeld at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10."
+            },
+            "kind": "File",
+            "path": "gamabelmvc.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore, 9.0.0\n\n\u00D6neri:\n\nRemove Microsoft.EntityFrameworkCore, and replace with new package Microsoft.EntityFrameworkCore 9.0.23\n\nHeld at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore, 9.0.0\n\n\u00D6neri:\n\nRemove Microsoft.EntityFrameworkCore, and replace with new package Microsoft.EntityFrameworkCore 9.0.23\n\nHeld at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+            "label": "Microsoft.EntityFrameworkCore 9.0.0",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore",
+              "PackageVersion": "9.0.0",
+              "PackageNewVersion": "9.0.23",
+              "PackageReplacements": null,
+              "PackageNote": "Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+              "PackageFamilyHold": "Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10."
+            }
+          }
+        },
+        {
+          "incidentId": "8bba9e00-4fbc-4cb1-9504-c88fb086458d",
+          "ruleId": "NuGet.0002",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore.Design, 9.0.0\n\n\u00D6neri:\n\nRemove Microsoft.EntityFrameworkCore.Design, and replace with new package Microsoft.EntityFrameworkCore.Design 9.0.23\n\nHeld at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+              "protected": "Microsoft.EntityFrameworkCore.Design, 9.0.0\n\n\u00D6neri:\n\nRemove Microsoft.EntityFrameworkCore.Design, and replace with new package Microsoft.EntityFrameworkCore.Design 9.0.23\n\nHeld at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10."
+            },
+            "kind": "File",
+            "path": "gamabelmvc.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore.Design, 9.0.0\n\n\u00D6neri:\n\nRemove Microsoft.EntityFrameworkCore.Design, and replace with new package Microsoft.EntityFrameworkCore.Design 9.0.23\n\nHeld at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore.Design, 9.0.0\n\n\u00D6neri:\n\nRemove Microsoft.EntityFrameworkCore.Design, and replace with new package Microsoft.EntityFrameworkCore.Design 9.0.23\n\nHeld at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+            "label": "Microsoft.EntityFrameworkCore.Design 9.0.0",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore.Design",
+              "PackageVersion": "9.0.0",
+              "PackageNewVersion": "9.0.23",
+              "PackageReplacements": null,
+              "PackageNote": "Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+              "PackageFamilyHold": "Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10."
+            }
+          }
+        },
+        {
+          "incidentId": "63b89af8-58ae-4ea5-a375-c85cf9e7437e",
+          "ruleId": "NuGet.0002",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore.Relational, 9.0.0\n\n\u00D6neri:\n\nRemove Microsoft.EntityFrameworkCore.Relational, and replace with new package Microsoft.EntityFrameworkCore.Relational 9.0.23\n\nHeld at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+              "protected": "Microsoft.EntityFrameworkCore.Relational, 9.0.0\n\n\u00D6neri:\n\nRemove Microsoft.EntityFrameworkCore.Relational, and replace with new package Microsoft.EntityFrameworkCore.Relational 9.0.23\n\nHeld at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10."
+            },
+            "kind": "File",
+            "path": "gamabelmvc.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore.Relational, 9.0.0\n\n\u00D6neri:\n\nRemove Microsoft.EntityFrameworkCore.Relational, and replace with new package Microsoft.EntityFrameworkCore.Relational 9.0.23\n\nHeld at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore.Relational, 9.0.0\n\n\u00D6neri:\n\nRemove Microsoft.EntityFrameworkCore.Relational, and replace with new package Microsoft.EntityFrameworkCore.Relational 9.0.23\n\nHeld at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+            "label": "Microsoft.EntityFrameworkCore.Relational 9.0.0",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore.Relational",
+              "PackageVersion": "9.0.0",
+              "PackageNewVersion": "9.0.23",
+              "PackageReplacements": null,
+              "PackageNote": "Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+              "PackageFamilyHold": "Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10."
+            }
+          }
+        },
+        {
+          "incidentId": "790678c8-73ca-41d9-9258-511a02cedb04",
+          "ruleId": "NuGet.0002",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Pomelo.EntityFrameworkCore.MySql, 9.0.0\n\n\u00D6neri:\n\nPomelo.EntityFrameworkCore.MySql, 9.0.0\n\nHeld at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+              "protected": "Pomelo.EntityFrameworkCore.MySql, 9.0.0\n\n\u00D6neri:\n\nPomelo.EntityFrameworkCore.MySql, 9.0.0\n\nHeld at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10."
+            },
+            "kind": "File",
+            "path": "gamabelmvc.csproj",
+            "snippet": "Pomelo.EntityFrameworkCore.MySql, 9.0.0\n\n\u00D6neri:\n\nPomelo.EntityFrameworkCore.MySql, 9.0.0\n\nHeld at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+            "protectedSnippet": "Pomelo.EntityFrameworkCore.MySql, 9.0.0\n\n\u00D6neri:\n\nPomelo.EntityFrameworkCore.MySql, 9.0.0\n\nHeld at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+            "label": "Pomelo.EntityFrameworkCore.MySql 9.0.0",
+            "properties": {
+              "PackageId": "Pomelo.EntityFrameworkCore.MySql",
+              "PackageVersion": "9.0.0",
+              "PackageNewVersion": "9.0.0",
+              "PackageReplacements": null,
+              "PackageNote": "Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+              "PackageFamilyHold": "Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10."
+            }
+          }
+        },
+        {
+          "incidentId": "8054a4d7-be22-4d84-880b-d3047f668156",
+          "ruleId": "NuGet.0002",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Formats.Asn1, 8.0.1\n\n\u00D6neri:\n\nRemove System.Formats.Asn1, and replace with new package System.Formats.Asn1 10.0.16",
+              "protected": "System.Formats.Asn1, 8.0.1\n\n\u00D6neri:\n\nRemove System.Formats.Asn1, and replace with new package System.Formats.Asn1 10.0.16"
+            },
+            "kind": "File",
+            "path": "gamabelmvc.csproj",
+            "snippet": "System.Formats.Asn1, 8.0.1\n\n\u00D6neri:\n\nRemove System.Formats.Asn1, and replace with new package System.Formats.Asn1 10.0.16",
+            "protectedSnippet": "System.Formats.Asn1, 8.0.1\n\n\u00D6neri:\n\nRemove System.Formats.Asn1, and replace with new package System.Formats.Asn1 10.0.16",
+            "label": "System.Formats.Asn1 8.0.1",
+            "properties": {
+              "PackageId": "System.Formats.Asn1",
+              "PackageVersion": "8.0.1",
+              "PackageNewVersion": "10.0.16",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "20f7f16e-68ce-47c6-b3f1-a5944f62e7b3",
+          "ruleId": "NuGet.0002",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Security.Cryptography.Pkcs, 8.0.2\n\n\u00D6neri:\n\nRemove System.Security.Cryptography.Pkcs, and replace with new package System.Security.Cryptography.Pkcs 10.0.16",
+              "protected": "System.Security.Cryptography.Pkcs, 8.0.2\n\n\u00D6neri:\n\nRemove System.Security.Cryptography.Pkcs, and replace with new package System.Security.Cryptography.Pkcs 10.0.16"
+            },
+            "kind": "File",
+            "path": "gamabelmvc.csproj",
+            "snippet": "System.Security.Cryptography.Pkcs, 8.0.2\n\n\u00D6neri:\n\nRemove System.Security.Cryptography.Pkcs, and replace with new package System.Security.Cryptography.Pkcs 10.0.16",
+            "protectedSnippet": "System.Security.Cryptography.Pkcs, 8.0.2\n\n\u00D6neri:\n\nRemove System.Security.Cryptography.Pkcs, and replace with new package System.Security.Cryptography.Pkcs 10.0.16",
+            "label": "System.Security.Cryptography.Pkcs 8.0.2",
+            "properties": {
+              "PackageId": "System.Security.Cryptography.Pkcs",
+              "PackageVersion": "8.0.2",
+              "PackageNewVersion": "10.0.16",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "5c05d528-0862-4b6d-9e3d-f658740f76fe",
+          "ruleId": "NuGet.0002",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Text.Json, 9.0.0\n\n\u00D6neri:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.16",
+              "protected": "System.Text.Json, 9.0.0\n\n\u00D6neri:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.16"
+            },
+            "kind": "File",
+            "path": "gamabelmvc.csproj",
+            "snippet": "System.Text.Json, 9.0.0\n\n\u00D6neri:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.16",
+            "protectedSnippet": "System.Text.Json, 9.0.0\n\n\u00D6neri:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.16",
+            "label": "System.Text.Json 9.0.0",
+            "properties": {
+              "PackageId": "System.Text.Json",
+              "PackageVersion": "9.0.0",
+              "PackageNewVersion": "10.0.16",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "382742f1-3758-47cf-8d95-1a55997876e8",
+          "ruleId": "Project.0002",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Ge\u00E7erli hedef \u00E7er\u00E7eve: net9.0\n\u00D6nerilen hedef \u00E7er\u00E7eve: net10.0",
+              "protected": "Ge\u00E7erli hedef \u00E7er\u00E7eve: net9.0\n\u00D6nerilen hedef \u00E7er\u00E7eve: net10.0"
+            },
+            "kind": "File",
+            "path": "gamabelmvc.csproj",
+            "snippet": "Ge\u00E7erli hedef \u00E7er\u00E7eve: net9.0\n\u00D6nerilen hedef \u00E7er\u00E7eve: net10.0",
+            "protectedSnippet": "Ge\u00E7erli hedef \u00E7er\u00E7eve: net9.0\n\u00D6nerilen hedef \u00E7er\u00E7eve: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        },
+        {
+          "incidentId": "5dbd830c-281e-4cec-905a-15f97ebbf60e",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var accessToken = new JwtSecurityTokenHandler().WriteToken(token);",
+              "protected": "T:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler"
+            },
+            "kind": "File",
+            "path": "Services\\PRS\\Api\\PrsApiAuthService.cs",
+            "snippet": "var accessToken = new JwtSecurityTokenHandler().WriteToken(token);",
+            "protectedSnippet": "T:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler",
+            "label": "T:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler",
+            "properties": {
+              "CharCount": "3491"
+            },
+            "line": 76,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "84966f06-d4cd-4248-bf97-d5f0c2747323",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var accessToken = new JwtSecurityTokenHandler().WriteToken(token);",
+              "protected": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.#ctor"
+            },
+            "kind": "File",
+            "path": "Services\\PRS\\Api\\PrsApiAuthService.cs",
+            "snippet": "var accessToken = new JwtSecurityTokenHandler().WriteToken(token);",
+            "protectedSnippet": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.#ctor",
+            "label": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.#ctor",
+            "properties": {
+              "CharCount": "3491"
+            },
+            "line": 76,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "c764d53c-1d47-4384-9a78-150c9b464186",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var accessToken = new JwtSecurityTokenHandler().WriteToken(token);",
+              "protected": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(Microsoft.IdentityModel.Tokens.SecurityToken)"
+            },
+            "kind": "File",
+            "path": "Services\\PRS\\Api\\PrsApiAuthService.cs",
+            "snippet": "var accessToken = new JwtSecurityTokenHandler().WriteToken(token);",
+            "protectedSnippet": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(Microsoft.IdentityModel.Tokens.SecurityToken)",
+            "label": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(Microsoft.IdentityModel.Tokens.SecurityToken)",
+            "properties": {
+              "CharCount": "3491"
+            },
+            "line": 76,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "704ab2b2-027d-48b6-b0be-fd3c20747264",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var token = new JwtSecurityToken(\r\n            issuer: PrsApiJwtSettings.Issuer,\r\n            audience: PrsApiJwtSettings.Audience,\r\n            claims: claims,\r\n            notBefore: now.UtcDateTime,\r\n            expires: expiresAt.UtcDateTime,\r\n            signingCredentials: credentials);",
+              "protected": "T:System.IdentityModel.Tokens.Jwt.JwtSecurityToken"
+            },
+            "kind": "File",
+            "path": "Services\\PRS\\Api\\PrsApiAuthService.cs",
+            "snippet": "var token = new JwtSecurityToken(\r\n            issuer: PrsApiJwtSettings.Issuer,\r\n            audience: PrsApiJwtSettings.Audience,\r\n            claims: claims,\r\n            notBefore: now.UtcDateTime,\r\n            expires: expiresAt.UtcDateTime,\r\n            signingCredentials: credentials);",
+            "protectedSnippet": "T:System.IdentityModel.Tokens.Jwt.JwtSecurityToken",
+            "label": "T:System.IdentityModel.Tokens.Jwt.JwtSecurityToken",
+            "properties": {
+              "CharCount": "3491"
+            },
+            "line": 69,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "963bb9c2-9135-4865-999b-8e80be6dfdb7",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var token = new JwtSecurityToken(\r\n            issuer: PrsApiJwtSettings.Issuer,\r\n            audience: PrsApiJwtSettings.Audience,\r\n            claims: claims,\r\n            notBefore: now.UtcDateTime,\r\n            expires: expiresAt.UtcDateTime,\r\n            signingCredentials: credentials);",
+              "protected": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityToken.#ctor(System.String,System.String,System.Collections.Generic.IEnumerable{System.Security.Claims.Claim},System.Nullable{System.DateTime},System.Nullable{System.DateTime},Microsoft.IdentityModel.Tokens.SigningCredentials)"
+            },
+            "kind": "File",
+            "path": "Services\\PRS\\Api\\PrsApiAuthService.cs",
+            "snippet": "var token = new JwtSecurityToken(\r\n            issuer: PrsApiJwtSettings.Issuer,\r\n            audience: PrsApiJwtSettings.Audience,\r\n            claims: claims,\r\n            notBefore: now.UtcDateTime,\r\n            expires: expiresAt.UtcDateTime,\r\n            signingCredentials: credentials);",
+            "protectedSnippet": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityToken.#ctor(System.String,System.String,System.Collections.Generic.IEnumerable{System.Security.Claims.Claim},System.Nullable{System.DateTime},System.Nullable{System.DateTime},Microsoft.IdentityModel.Tokens.SigningCredentials)",
+            "label": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityToken.#ctor(System.String,System.String,System.Collections.Generic.IEnumerable{System.Security.Claims.Claim},System.Nullable{System.DateTime},System.Nullable{System.DateTime},Microsoft.IdentityModel.Tokens.SigningCredentials)",
+            "properties": {
+              "CharCount": "3491"
+            },
+            "line": 69,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "b33dca27-5596-4536-ad5f-91180febb0a9",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var claims = new[]\r\n        {\r\n            new Claim(JwtRegisteredClaimNames.Sub, userId.ToString(CultureInfo.InvariantCulture)),\r\n            new Claim(ClaimTypes.NameIdentifier, userId.ToString(CultureInfo.InvariantCulture)),\r\n            new Claim(ClaimTypes.Name, storedUsername),\r\n            new Claim(ClaimTypes.Role, role),\r\n            new Claim(\u0022full_name\u0022, fullName),\r\n            new Claim(\u0022branch_id\u0022, branchId.ToString(CultureInfo.InvariantCulture))\r\n        };",
+              "protected": "T:System.IdentityModel.Tokens.Jwt.JwtRegisteredClaimNames"
+            },
+            "kind": "File",
+            "path": "Services\\PRS\\Api\\PrsApiAuthService.cs",
+            "snippet": "var claims = new[]\r\n        {\r\n            new Claim(JwtRegisteredClaimNames.Sub, userId.ToString(CultureInfo.InvariantCulture)),\r\n            new Claim(ClaimTypes.NameIdentifier, userId.ToString(CultureInfo.InvariantCulture)),\r\n            new Claim(ClaimTypes.Name, storedUsername),\r\n            new Claim(ClaimTypes.Role, role),\r\n            new Claim(\u0022full_name\u0022, fullName),\r\n            new Claim(\u0022branch_id\u0022, branchId.ToString(CultureInfo.InvariantCulture))\r\n        };",
+            "protectedSnippet": "T:System.IdentityModel.Tokens.Jwt.JwtRegisteredClaimNames",
+            "label": "T:System.IdentityModel.Tokens.Jwt.JwtRegisteredClaimNames",
+            "properties": {
+              "CharCount": "3491"
+            },
+            "line": 57,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "bd12736e-aec7-4088-9225-753e2a2c16fe",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var claims = new[]\r\n        {\r\n            new Claim(JwtRegisteredClaimNames.Sub, userId.ToString(CultureInfo.InvariantCulture)),\r\n            new Claim(ClaimTypes.NameIdentifier, userId.ToString(CultureInfo.InvariantCulture)),\r\n            new Claim(ClaimTypes.Name, storedUsername),\r\n            new Claim(ClaimTypes.Role, role),\r\n            new Claim(\u0022full_name\u0022, fullName),\r\n            new Claim(\u0022branch_id\u0022, branchId.ToString(CultureInfo.InvariantCulture))\r\n        };",
+              "protected": "F:System.IdentityModel.Tokens.Jwt.JwtRegisteredClaimNames.Sub"
+            },
+            "kind": "File",
+            "path": "Services\\PRS\\Api\\PrsApiAuthService.cs",
+            "snippet": "var claims = new[]\r\n        {\r\n            new Claim(JwtRegisteredClaimNames.Sub, userId.ToString(CultureInfo.InvariantCulture)),\r\n            new Claim(ClaimTypes.NameIdentifier, userId.ToString(CultureInfo.InvariantCulture)),\r\n            new Claim(ClaimTypes.Name, storedUsername),\r\n            new Claim(ClaimTypes.Role, role),\r\n            new Claim(\u0022full_name\u0022, fullName),\r\n            new Claim(\u0022branch_id\u0022, branchId.ToString(CultureInfo.InvariantCulture))\r\n        };",
+            "protectedSnippet": "F:System.IdentityModel.Tokens.Jwt.JwtRegisteredClaimNames.Sub",
+            "label": "F:System.IdentityModel.Tokens.Jwt.JwtRegisteredClaimNames.Sub",
+            "properties": {
+              "CharCount": "3491"
+            },
+            "line": 57,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "10066297-36c8-48fb-a914-f84230feccba",
+          "ruleId": "Api.0003",
+          "description": "Breaking change - Streaming HTTP responses enabled by default in browser HTTP clients ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var responseBody = await response.Content.ReadAsStringAsync(cancellationToken);",
+              "protected": "T:System.Net.Http.HttpContent"
+            },
+            "kind": "File",
+            "path": "Services\\InfobipWhatsAppMessageSender.cs",
+            "snippet": "var responseBody = await response.Content.ReadAsStringAsync(cancellationToken);",
+            "protectedSnippet": "T:System.Net.Http.HttpContent",
+            "label": "T:System.Net.Http.HttpContent",
+            "properties": {
+              "CharCount": "3090"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/default-http-streaming.md",
+                "isCustom": false
+              }
+            ],
+            "line": 58,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "1892718c-314a-4f80-98ea-b4d86df46846",
+          "ruleId": "Api.0003",
+          "description": "Breaking change - Streaming HTTP responses enabled by default in browser HTTP clients ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "request.Content = JsonContent.Create(new\r\n        {\r\n            messages = new[]\r\n            {\r\n                new\r\n                {\r\n                    from = sender,\r\n                    to = recipient,\r\n                    content = new\r\n                    {\r\n                        templateName,\r\n                        templateData = new\r\n                        {\r\n                            body = new { placeholders = new[] { message } }\r\n                        },\r\n                        language = templateLanguage\r\n                    }\r\n                }\r\n            }\r\n        });",
+              "protected": "T:System.Net.Http.HttpContent"
+            },
+            "kind": "File",
+            "path": "Services\\InfobipWhatsAppMessageSender.cs",
+            "snippet": "request.Content = JsonContent.Create(new\r\n        {\r\n            messages = new[]\r\n            {\r\n                new\r\n                {\r\n                    from = sender,\r\n                    to = recipient,\r\n                    content = new\r\n                    {\r\n                        templateName,\r\n                        templateData = new\r\n                        {\r\n                            body = new { placeholders = new[] { message } }\r\n                        },\r\n                        language = templateLanguage\r\n                    }\r\n                }\r\n            }\r\n        });",
+            "protectedSnippet": "T:System.Net.Http.HttpContent",
+            "label": "T:System.Net.Http.HttpContent",
+            "properties": {
+              "CharCount": "3090"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/default-http-streaming.md",
+                "isCustom": false
+              }
+            ],
+            "line": 36,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "f846fda6-ee57-49cd-8490-eca1940289f3",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (!Uri.TryCreate(baseUrl, UriKind.Absolute, out var baseUri)\r\n            || !Uri.TryCreate(baseUri, \u0022whatsapp/1/message/template\u0022, out var endpoint))\r\n            throw new InvalidOperationException(\u0022Infobip BaseUrl yap\u0131land\u0131rmas\u0131 ge\u00E7ersiz.\u0022);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "Services\\InfobipWhatsAppMessageSender.cs",
+            "snippet": "if (!Uri.TryCreate(baseUrl, UriKind.Absolute, out var baseUri)\r\n            || !Uri.TryCreate(baseUri, \u0022whatsapp/1/message/template\u0022, out var endpoint))\r\n            throw new InvalidOperationException(\u0022Infobip BaseUrl yap\u0131land\u0131rmas\u0131 ge\u00E7ersiz.\u0022);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "properties": {
+              "CharCount": "3090"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 30,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "79407e10-b835-4798-9d30-cc0574db3e70",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (!Uri.TryCreate(baseUrl, UriKind.Absolute, out var baseUri)\r\n            || !Uri.TryCreate(baseUri, \u0022whatsapp/1/message/template\u0022, out var endpoint))\r\n            throw new InvalidOperationException(\u0022Infobip BaseUrl yap\u0131land\u0131rmas\u0131 ge\u00E7ersiz.\u0022);",
+              "protected": "M:System.Uri.TryCreate(System.Uri,System.String,System.Uri@)"
+            },
+            "kind": "File",
+            "path": "Services\\InfobipWhatsAppMessageSender.cs",
+            "snippet": "if (!Uri.TryCreate(baseUrl, UriKind.Absolute, out var baseUri)\r\n            || !Uri.TryCreate(baseUri, \u0022whatsapp/1/message/template\u0022, out var endpoint))\r\n            throw new InvalidOperationException(\u0022Infobip BaseUrl yap\u0131land\u0131rmas\u0131 ge\u00E7ersiz.\u0022);",
+            "protectedSnippet": "M:System.Uri.TryCreate(System.Uri,System.String,System.Uri@)",
+            "label": "M:System.Uri.TryCreate(System.Uri,System.String,System.Uri@)",
+            "properties": {
+              "CharCount": "3090"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 30,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "89c8eb32-168c-40f8-98fb-3c5d503ae0ec",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (!Uri.TryCreate(baseUrl, UriKind.Absolute, out var baseUri)\r\n            || !Uri.TryCreate(baseUri, \u0022whatsapp/1/message/template\u0022, out var endpoint))\r\n            throw new InvalidOperationException(\u0022Infobip BaseUrl yap\u0131land\u0131rmas\u0131 ge\u00E7ersiz.\u0022);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "Services\\InfobipWhatsAppMessageSender.cs",
+            "snippet": "if (!Uri.TryCreate(baseUrl, UriKind.Absolute, out var baseUri)\r\n            || !Uri.TryCreate(baseUri, \u0022whatsapp/1/message/template\u0022, out var endpoint))\r\n            throw new InvalidOperationException(\u0022Infobip BaseUrl yap\u0131land\u0131rmas\u0131 ge\u00E7ersiz.\u0022);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "properties": {
+              "CharCount": "3090"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 30,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "42e7b4b2-5a47-4183-8d8b-f0230041a38e",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (!Uri.TryCreate(baseUrl, UriKind.Absolute, out var baseUri)\r\n            || !Uri.TryCreate(baseUri, \u0022whatsapp/1/message/template\u0022, out var endpoint))\r\n            throw new InvalidOperationException(\u0022Infobip BaseUrl yap\u0131land\u0131rmas\u0131 ge\u00E7ersiz.\u0022);",
+              "protected": "M:System.Uri.TryCreate(System.String,System.UriKind,System.Uri@)"
+            },
+            "kind": "File",
+            "path": "Services\\InfobipWhatsAppMessageSender.cs",
+            "snippet": "if (!Uri.TryCreate(baseUrl, UriKind.Absolute, out var baseUri)\r\n            || !Uri.TryCreate(baseUri, \u0022whatsapp/1/message/template\u0022, out var endpoint))\r\n            throw new InvalidOperationException(\u0022Infobip BaseUrl yap\u0131land\u0131rmas\u0131 ge\u00E7ersiz.\u0022);",
+            "protectedSnippet": "M:System.Uri.TryCreate(System.String,System.UriKind,System.Uri@)",
+            "label": "M:System.Uri.TryCreate(System.String,System.UriKind,System.Uri@)",
+            "properties": {
+              "CharCount": "3090"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 30,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "dfcb8d23-3fd4-49d2-8dd9-6340954bb149",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewBag.RaporQuery = $\u0022yil={yil}\u0026ay={ay}\u0026birim={Uri.EscapeDataString(birim ?? \u0022all\u0022)}\u0022\r\n            \u002B $\u0022\u0026statu={Uri.EscapeDataString(statu ?? \u0022__TUMU__\u0022)}\u0026arama={Uri.EscapeDataString(arama ?? \u0022\u0022)}\u0022;",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "Controllers\\PRS\\PuantajController.cs",
+            "snippet": "ViewBag.RaporQuery = $\u0022yil={yil}\u0026ay={ay}\u0026birim={Uri.EscapeDataString(birim ?? \u0022all\u0022)}\u0022\r\n            \u002B $\u0022\u0026statu={Uri.EscapeDataString(statu ?? \u0022__TUMU__\u0022)}\u0026arama={Uri.EscapeDataString(arama ?? \u0022\u0022)}\u0022;",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "properties": {
+              "CharCount": "23915"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 344,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "d72b8d8b-cd9e-4a71-9a4b-de9f0049d39b",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewBag.RaporQuery = $\u0022yil={yil}\u0026ay={ay}\u0026birim={Uri.EscapeDataString(birim ?? \u0022all\u0022)}\u0022\r\n            \u002B $\u0022\u0026statu={Uri.EscapeDataString(statu ?? \u0022__TUMU__\u0022)}\u0026arama={Uri.EscapeDataString(arama ?? \u0022\u0022)}\u0022;",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "Controllers\\PRS\\PuantajController.cs",
+            "snippet": "ViewBag.RaporQuery = $\u0022yil={yil}\u0026ay={ay}\u0026birim={Uri.EscapeDataString(birim ?? \u0022all\u0022)}\u0022\r\n            \u002B $\u0022\u0026statu={Uri.EscapeDataString(statu ?? \u0022__TUMU__\u0022)}\u0026arama={Uri.EscapeDataString(arama ?? \u0022\u0022)}\u0022;",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "properties": {
+              "CharCount": "23915"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 344,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "ddff212d-9e45-4d5e-84e2-41ae571cea10",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewBag.RaporQuery = $\u0022yil={yil}\u0026ay={ay}\u0026birim={Uri.EscapeDataString(birim ?? \u0022all\u0022)}\u0022\r\n            \u002B $\u0022\u0026statu={Uri.EscapeDataString(statu ?? \u0022__TUMU__\u0022)}\u0026arama={Uri.EscapeDataString(arama ?? \u0022\u0022)}\u0022;",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "Controllers\\PRS\\PuantajController.cs",
+            "snippet": "ViewBag.RaporQuery = $\u0022yil={yil}\u0026ay={ay}\u0026birim={Uri.EscapeDataString(birim ?? \u0022all\u0022)}\u0022\r\n            \u002B $\u0022\u0026statu={Uri.EscapeDataString(statu ?? \u0022__TUMU__\u0022)}\u0026arama={Uri.EscapeDataString(arama ?? \u0022\u0022)}\u0022;",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "properties": {
+              "CharCount": "23915"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 344,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "ede6cddd-e0db-4655-83dd-f8b85b963595",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var personelKisaltma = personelNo.Length \u003E 0 ? $\u0022-{Uri.EscapeDataString(personelNo)}\u0022 : \u0022\u0022;",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "Controllers\\PRS\\MesaiController.cs",
+            "snippet": "var personelKisaltma = personelNo.Length \u003E 0 ? $\u0022-{Uri.EscapeDataString(personelNo)}\u0022 : \u0022\u0022;",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "properties": {
+              "CharCount": "40795"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 592,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "1d4425e1-a06a-425d-9497-4a2a1f3f78c0",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var personelEk = string.IsNullOrWhiteSpace(personel) ? \u0022\u0022 : $\u0022-{Uri.EscapeDataString(personel)}\u0022;",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "Controllers\\PRS\\MesaiController.cs",
+            "snippet": "var personelEk = string.IsNullOrWhiteSpace(personel) ? \u0022\u0022 : $\u0022-{Uri.EscapeDataString(personel)}\u0022;",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "properties": {
+              "CharCount": "40795"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 425,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "53ccc5b7-e097-4bc2-bcb3-ad2a305a6aa4",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewBag.RaporQuery = $\u0022yil={yil}\u0026ay={ay}\u0026birim={Uri.EscapeDataString(birim)}\u0022 \u002B\r\n            (string.IsNullOrWhiteSpace(personel) ? \u0022\u0022 : $\u0022\u0026personel={Uri.EscapeDataString(personel)}\u0022);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "Controllers\\PRS\\MesaiController.cs",
+            "snippet": "ViewBag.RaporQuery = $\u0022yil={yil}\u0026ay={ay}\u0026birim={Uri.EscapeDataString(birim)}\u0022 \u002B\r\n            (string.IsNullOrWhiteSpace(personel) ? \u0022\u0022 : $\u0022\u0026personel={Uri.EscapeDataString(personel)}\u0022);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "properties": {
+              "CharCount": "40795"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 385,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "7c9a0c47-f6ba-43f8-a04e-1b290476d05e",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewBag.RaporQuery = $\u0022yil={yil}\u0026ay={ay}\u0026birim={Uri.EscapeDataString(birim)}\u0022 \u002B\r\n            (string.IsNullOrWhiteSpace(personel) ? \u0022\u0022 : $\u0022\u0026personel={Uri.EscapeDataString(personel)}\u0022);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "Controllers\\PRS\\MesaiController.cs",
+            "snippet": "ViewBag.RaporQuery = $\u0022yil={yil}\u0026ay={ay}\u0026birim={Uri.EscapeDataString(birim)}\u0022 \u002B\r\n            (string.IsNullOrWhiteSpace(personel) ? \u0022\u0022 : $\u0022\u0026personel={Uri.EscapeDataString(personel)}\u0022);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "properties": {
+              "CharCount": "40795"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 385,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "07827520-3cba-4ae9-b7d4-47b942828c1c",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: Exception diagnostics are suppressed when IExceptionHandler.TryHandleAsync returns true ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "app.UseExceptionHandler(\u0022/Home/Error\u0022);",
+              "protected": "M:Microsoft.AspNetCore.Builder.ExceptionHandlerExtensions.UseExceptionHandler(Microsoft.AspNetCore.Builder.IApplicationBuilder,System.String)"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "app.UseExceptionHandler(\u0022/Home/Error\u0022);",
+            "protectedSnippet": "M:Microsoft.AspNetCore.Builder.ExceptionHandlerExtensions.UseExceptionHandler(Microsoft.AspNetCore.Builder.IApplicationBuilder,System.String)",
+            "label": "M:Microsoft.AspNetCore.Builder.ExceptionHandlerExtensions.UseExceptionHandler(Microsoft.AspNetCore.Builder.IApplicationBuilder,System.String)",
+            "properties": {
+              "CharCount": "15880"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/aspnet-core/10/exception-handler-diagnostics-suppressed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 302,
+            "column": 4
+          }
+        },
+        {
+          "incidentId": "b4e93015-4920-485e-9f76-c48b3881ea80",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: Forwarded Headers Middleware ignores X-Forwarded-* headers from unknown proxies ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "app.UseForwardedHeaders();",
+              "protected": "M:Microsoft.AspNetCore.Builder.ForwardedHeadersExtensions.UseForwardedHeaders(Microsoft.AspNetCore.Builder.IApplicationBuilder)"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "app.UseForwardedHeaders();",
+            "protectedSnippet": "M:Microsoft.AspNetCore.Builder.ForwardedHeadersExtensions.UseForwardedHeaders(Microsoft.AspNetCore.Builder.IApplicationBuilder)",
+            "label": "M:Microsoft.AspNetCore.Builder.ForwardedHeadersExtensions.UseForwardedHeaders(Microsoft.AspNetCore.Builder.IApplicationBuilder)",
+            "properties": {
+              "CharCount": "15880"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/aspnet-core/8.0/forwarded-headers-unknown-proxies.md",
+                "isCustom": false
+              }
+            ],
+            "line": 299,
+            "column": 0
+          }
+        },
+        {
+          "incidentId": "650ae66e-4fbc-4221-91a5-fa413951afcd",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };",
+              "protected": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents.OnForbidden"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents.OnForbidden",
+            "label": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents.OnForbidden",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "15880"
+            },
+            "line": 171,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "56be3709-1986-49dc-a65c-cdff9f05a69c",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "context.HandleResponse();",
+              "protected": "M:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerChallengeContext.HandleResponse"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "context.HandleResponse();",
+            "protectedSnippet": "M:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerChallengeContext.HandleResponse",
+            "label": "M:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerChallengeContext.HandleResponse",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "15880"
+            },
+            "line": 175,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "c5e164d4-71cf-4bb8-8413-8d0f344039ea",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };",
+              "protected": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents.OnChallenge"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents.OnChallenge",
+            "label": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents.OnChallenge",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "15880"
+            },
+            "line": 171,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "c621bd99-4e40-46de-a933-9c7b3c2f1412",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };",
+              "protected": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents",
+            "label": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "15880"
+            },
+            "line": 171,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "a26a5920-2014-44d8-bdda-ec02507101b7",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };",
+              "protected": "M:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents.#ctor"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };",
+            "protectedSnippet": "M:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents.#ctor",
+            "label": "M:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents.#ctor",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "15880"
+            },
+            "line": 171,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "8a63cf91-1b76-45e0-82c1-f0c6b5792bb7",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };",
+              "protected": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents",
+            "label": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "15880"
+            },
+            "line": 171,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "adf6479f-9358-4e81-964d-d6f1a7d76018",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };",
+              "protected": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.Events"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.Events",
+            "label": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.Events",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "15880"
+            },
+            "line": 171,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "1570b40f-1f8a-4726-8805-5ab74c04a7d2",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.TokenValidationParameters = new TokenValidationParameters\r\n        {\r\n            ValidateIssuer = true,\r\n            ValidIssuer = PrsApiJwtSettings.Issuer,\r\n            ValidateAudience = true,\r\n            ValidAudience = PrsApiJwtSettings.Audience,\r\n            ValidateLifetime = true,\r\n            ValidateIssuerSigningKey = true,\r\n            IssuerSigningKey = signingKey,\r\n            ClockSkew = TimeSpan.FromSeconds(30)\r\n        };",
+              "protected": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.TokenValidationParameters"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "options.TokenValidationParameters = new TokenValidationParameters\r\n        {\r\n            ValidateIssuer = true,\r\n            ValidIssuer = PrsApiJwtSettings.Issuer,\r\n            ValidateAudience = true,\r\n            ValidAudience = PrsApiJwtSettings.Audience,\r\n            ValidateLifetime = true,\r\n            ValidateIssuerSigningKey = true,\r\n            IssuerSigningKey = signingKey,\r\n            ClockSkew = TimeSpan.FromSeconds(30)\r\n        };",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.TokenValidationParameters",
+            "label": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.TokenValidationParameters",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "15880"
+            },
+            "line": 160,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "8dc2912a-a884-4b92-9e62-bcbeaa424e4c",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)\r\n    .AddCookie(options =\u003E\r\n    {\r\n        options.Cookie.Name = \u0022.Gamabel.Auth\u0022;\r\n        options.Cookie.HttpOnly = true;\r\n        options.Cookie.SecurePolicy = CookieSecurePolicy.Always;\r\n        options.Cookie.SameSite = SameSiteMode.Lax;\r\n        options.ExpireTimeSpan = TimeSpan.FromMinutes(15);\r\n        options.SlidingExpiration = true;\r\n        options.LoginPath = \u0022/Account/Login\u0022;\r\n        options.AccessDeniedPath = \u0022/Account/AccessDenied\u0022;\r\n        options.Events.OnValidatePrincipal = context =\u003E\r\n        {\r\n            var issuedAt = context.Principal?.FindFirst(\u0022auth_time\u0022)?.Value;\r\n            if (!long.TryParse(issuedAt, out var issuedAtUnix)\r\n                || DateTimeOffset.UtcNow - DateTimeOffset.FromUnixTimeSeconds(issuedAtUnix) \u003E TimeSpan.FromHours(8))\r\n            {\r\n                context.RejectPrincipal();\r\n                return context.HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);\r\n            }\r\n\r\n            return Task.CompletedTask;\r\n        };\r\n        options.Events.OnRedirectToLogin = context =\u003E\r\n        {\r\n            var isStsRequest = context.HttpContext.Session.GetString(\u0022ActiveModule\u0022) == \u0022STS\u0022\r\n                || new[] { \u0022Eksik\u0022, \u0022Sevkiyat\u0022, \u0022Siparis\u0022, \u0022RaporSts\u0022, \u0022Admin\u0022 }\r\n                    .Contains(context.Request.Path.Value?.Split(\u0027/\u0027, StringSplitOptions.RemoveEmptyEntries).FirstOrDefault(), StringComparer.OrdinalIgnoreCase);\r\n\r\n            if (context.Request.Headers.XRequestedWith == \u0022XMLHttpRequest\u0022)\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                return Task.CompletedTask;\r\n            }\r\n\r\n            var loginPath = isStsRequest ? \u0022/Account/StsLogin\u0022 : options.LoginPath.Value ?? \u0022/Account/Login\u0022;\r\n            context.Response.Redirect(QueryHelpers.AddQueryString(loginPath, \u0022ReturnUrl\u0022, context.Request.Path \u002B context.Request.QueryString));\r\n            return Task.CompletedTask;\r\n        };\r\n        options.Events.OnRedirectToAccessDenied = context =\u003E\r\n        {\r\n            var request = context.Request;\r\n            var isPageNavigation =\r\n                (HttpMethods.IsGet(request.Method) || HttpMethods.IsHead(request.Method)) \u0026\u0026\r\n                request.Headers.Accept.ToString().Contains(\u0022text/html\u0022, StringComparison.OrdinalIgnoreCase) \u0026\u0026\r\n                request.Headers.XRequestedWith != \u0022XMLHttpRequest\u0022;\r\n\r\n            if (isPageNavigation)\r\n                context.Response.Redirect(\u0022/Home/Index\u0022);\r\n            else\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n\r\n            return Task.CompletedTask;\r\n        };\r\n    })\r\n    .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =\u003E\r\n    {\r\n        var signingKey = PrsApiJwtSettings.GetOptionalSigningKey(builder.Configuration);\r\n        options.TokenValidationParameters = new TokenValidationParameters\r\n        {\r\n            ValidateIssuer = true,\r\n            ValidIssuer = PrsApiJwtSettings.Issuer,\r\n            ValidateAudience = true,\r\n            ValidAudience = PrsApiJwtSettings.Audience,\r\n            ValidateLifetime = true,\r\n            ValidateIssuerSigningKey = true,\r\n            IssuerSigningKey = signingKey,\r\n            ClockSkew = TimeSpan.FromSeconds(30)\r\n        };\r\n        options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };\r\n    });",
+              "protected": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)\r\n    .AddCookie(options =\u003E\r\n    {\r\n        options.Cookie.Name = \u0022.Gamabel.Auth\u0022;\r\n        options.Cookie.HttpOnly = true;\r\n        options.Cookie.SecurePolicy = CookieSecurePolicy.Always;\r\n        options.Cookie.SameSite = SameSiteMode.Lax;\r\n        options.ExpireTimeSpan = TimeSpan.FromMinutes(15);\r\n        options.SlidingExpiration = true;\r\n        options.LoginPath = \u0022/Account/Login\u0022;\r\n        options.AccessDeniedPath = \u0022/Account/AccessDenied\u0022;\r\n        options.Events.OnValidatePrincipal = context =\u003E\r\n        {\r\n            var issuedAt = context.Principal?.FindFirst(\u0022auth_time\u0022)?.Value;\r\n            if (!long.TryParse(issuedAt, out var issuedAtUnix)\r\n                || DateTimeOffset.UtcNow - DateTimeOffset.FromUnixTimeSeconds(issuedAtUnix) \u003E TimeSpan.FromHours(8))\r\n            {\r\n                context.RejectPrincipal();\r\n                return context.HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);\r\n            }\r\n\r\n            return Task.CompletedTask;\r\n        };\r\n        options.Events.OnRedirectToLogin = context =\u003E\r\n        {\r\n            var isStsRequest = context.HttpContext.Session.GetString(\u0022ActiveModule\u0022) == \u0022STS\u0022\r\n                || new[] { \u0022Eksik\u0022, \u0022Sevkiyat\u0022, \u0022Siparis\u0022, \u0022RaporSts\u0022, \u0022Admin\u0022 }\r\n                    .Contains(context.Request.Path.Value?.Split(\u0027/\u0027, StringSplitOptions.RemoveEmptyEntries).FirstOrDefault(), StringComparer.OrdinalIgnoreCase);\r\n\r\n            if (context.Request.Headers.XRequestedWith == \u0022XMLHttpRequest\u0022)\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                return Task.CompletedTask;\r\n            }\r\n\r\n            var loginPath = isStsRequest ? \u0022/Account/StsLogin\u0022 : options.LoginPath.Value ?? \u0022/Account/Login\u0022;\r\n            context.Response.Redirect(QueryHelpers.AddQueryString(loginPath, \u0022ReturnUrl\u0022, context.Request.Path \u002B context.Request.QueryString));\r\n            return Task.CompletedTask;\r\n        };\r\n        options.Events.OnRedirectToAccessDenied = context =\u003E\r\n        {\r\n            var request = context.Request;\r\n            var isPageNavigation =\r\n                (HttpMethods.IsGet(request.Method) || HttpMethods.IsHead(request.Method)) \u0026\u0026\r\n                request.Headers.Accept.ToString().Contains(\u0022text/html\u0022, StringComparison.OrdinalIgnoreCase) \u0026\u0026\r\n                request.Headers.XRequestedWith != \u0022XMLHttpRequest\u0022;\r\n\r\n            if (isPageNavigation)\r\n                context.Response.Redirect(\u0022/Home/Index\u0022);\r\n            else\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n\r\n            return Task.CompletedTask;\r\n        };\r\n    })\r\n    .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =\u003E\r\n    {\r\n        var signingKey = PrsApiJwtSettings.GetOptionalSigningKey(builder.Configuration);\r\n        options.TokenValidationParameters = new TokenValidationParameters\r\n        {\r\n            ValidateIssuer = true,\r\n            ValidIssuer = PrsApiJwtSettings.Issuer,\r\n            ValidateAudience = true,\r\n            ValidAudience = PrsApiJwtSettings.Audience,\r\n            ValidateLifetime = true,\r\n            ValidateIssuerSigningKey = true,\r\n            IssuerSigningKey = signingKey,\r\n            ClockSkew = TimeSpan.FromSeconds(30)\r\n        };\r\n        options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };\r\n    });",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults",
+            "label": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "15880"
+            },
+            "line": 102,
+            "column": 0
+          }
+        },
+        {
+          "incidentId": "8be55bc4-c30e-45ea-bd0b-552279e7a39e",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)\r\n    .AddCookie(options =\u003E\r\n    {\r\n        options.Cookie.Name = \u0022.Gamabel.Auth\u0022;\r\n        options.Cookie.HttpOnly = true;\r\n        options.Cookie.SecurePolicy = CookieSecurePolicy.Always;\r\n        options.Cookie.SameSite = SameSiteMode.Lax;\r\n        options.ExpireTimeSpan = TimeSpan.FromMinutes(15);\r\n        options.SlidingExpiration = true;\r\n        options.LoginPath = \u0022/Account/Login\u0022;\r\n        options.AccessDeniedPath = \u0022/Account/AccessDenied\u0022;\r\n        options.Events.OnValidatePrincipal = context =\u003E\r\n        {\r\n            var issuedAt = context.Principal?.FindFirst(\u0022auth_time\u0022)?.Value;\r\n            if (!long.TryParse(issuedAt, out var issuedAtUnix)\r\n                || DateTimeOffset.UtcNow - DateTimeOffset.FromUnixTimeSeconds(issuedAtUnix) \u003E TimeSpan.FromHours(8))\r\n            {\r\n                context.RejectPrincipal();\r\n                return context.HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);\r\n            }\r\n\r\n            return Task.CompletedTask;\r\n        };\r\n        options.Events.OnRedirectToLogin = context =\u003E\r\n        {\r\n            var isStsRequest = context.HttpContext.Session.GetString(\u0022ActiveModule\u0022) == \u0022STS\u0022\r\n                || new[] { \u0022Eksik\u0022, \u0022Sevkiyat\u0022, \u0022Siparis\u0022, \u0022RaporSts\u0022, \u0022Admin\u0022 }\r\n                    .Contains(context.Request.Path.Value?.Split(\u0027/\u0027, StringSplitOptions.RemoveEmptyEntries).FirstOrDefault(), StringComparer.OrdinalIgnoreCase);\r\n\r\n            if (context.Request.Headers.XRequestedWith == \u0022XMLHttpRequest\u0022)\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                return Task.CompletedTask;\r\n            }\r\n\r\n            var loginPath = isStsRequest ? \u0022/Account/StsLogin\u0022 : options.LoginPath.Value ?? \u0022/Account/Login\u0022;\r\n            context.Response.Redirect(QueryHelpers.AddQueryString(loginPath, \u0022ReturnUrl\u0022, context.Request.Path \u002B context.Request.QueryString));\r\n            return Task.CompletedTask;\r\n        };\r\n        options.Events.OnRedirectToAccessDenied = context =\u003E\r\n        {\r\n            var request = context.Request;\r\n            var isPageNavigation =\r\n                (HttpMethods.IsGet(request.Method) || HttpMethods.IsHead(request.Method)) \u0026\u0026\r\n                request.Headers.Accept.ToString().Contains(\u0022text/html\u0022, StringComparison.OrdinalIgnoreCase) \u0026\u0026\r\n                request.Headers.XRequestedWith != \u0022XMLHttpRequest\u0022;\r\n\r\n            if (isPageNavigation)\r\n                context.Response.Redirect(\u0022/Home/Index\u0022);\r\n            else\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n\r\n            return Task.CompletedTask;\r\n        };\r\n    })\r\n    .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =\u003E\r\n    {\r\n        var signingKey = PrsApiJwtSettings.GetOptionalSigningKey(builder.Configuration);\r\n        options.TokenValidationParameters = new TokenValidationParameters\r\n        {\r\n            ValidateIssuer = true,\r\n            ValidIssuer = PrsApiJwtSettings.Issuer,\r\n            ValidateAudience = true,\r\n            ValidAudience = PrsApiJwtSettings.Audience,\r\n            ValidateLifetime = true,\r\n            ValidateIssuerSigningKey = true,\r\n            IssuerSigningKey = signingKey,\r\n            ClockSkew = TimeSpan.FromSeconds(30)\r\n        };\r\n        options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };\r\n    });",
+              "protected": "F:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)\r\n    .AddCookie(options =\u003E\r\n    {\r\n        options.Cookie.Name = \u0022.Gamabel.Auth\u0022;\r\n        options.Cookie.HttpOnly = true;\r\n        options.Cookie.SecurePolicy = CookieSecurePolicy.Always;\r\n        options.Cookie.SameSite = SameSiteMode.Lax;\r\n        options.ExpireTimeSpan = TimeSpan.FromMinutes(15);\r\n        options.SlidingExpiration = true;\r\n        options.LoginPath = \u0022/Account/Login\u0022;\r\n        options.AccessDeniedPath = \u0022/Account/AccessDenied\u0022;\r\n        options.Events.OnValidatePrincipal = context =\u003E\r\n        {\r\n            var issuedAt = context.Principal?.FindFirst(\u0022auth_time\u0022)?.Value;\r\n            if (!long.TryParse(issuedAt, out var issuedAtUnix)\r\n                || DateTimeOffset.UtcNow - DateTimeOffset.FromUnixTimeSeconds(issuedAtUnix) \u003E TimeSpan.FromHours(8))\r\n            {\r\n                context.RejectPrincipal();\r\n                return context.HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);\r\n            }\r\n\r\n            return Task.CompletedTask;\r\n        };\r\n        options.Events.OnRedirectToLogin = context =\u003E\r\n        {\r\n            var isStsRequest = context.HttpContext.Session.GetString(\u0022ActiveModule\u0022) == \u0022STS\u0022\r\n                || new[] { \u0022Eksik\u0022, \u0022Sevkiyat\u0022, \u0022Siparis\u0022, \u0022RaporSts\u0022, \u0022Admin\u0022 }\r\n                    .Contains(context.Request.Path.Value?.Split(\u0027/\u0027, StringSplitOptions.RemoveEmptyEntries).FirstOrDefault(), StringComparer.OrdinalIgnoreCase);\r\n\r\n            if (context.Request.Headers.XRequestedWith == \u0022XMLHttpRequest\u0022)\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                return Task.CompletedTask;\r\n            }\r\n\r\n            var loginPath = isStsRequest ? \u0022/Account/StsLogin\u0022 : options.LoginPath.Value ?? \u0022/Account/Login\u0022;\r\n            context.Response.Redirect(QueryHelpers.AddQueryString(loginPath, \u0022ReturnUrl\u0022, context.Request.Path \u002B context.Request.QueryString));\r\n            return Task.CompletedTask;\r\n        };\r\n        options.Events.OnRedirectToAccessDenied = context =\u003E\r\n        {\r\n            var request = context.Request;\r\n            var isPageNavigation =\r\n                (HttpMethods.IsGet(request.Method) || HttpMethods.IsHead(request.Method)) \u0026\u0026\r\n                request.Headers.Accept.ToString().Contains(\u0022text/html\u0022, StringComparison.OrdinalIgnoreCase) \u0026\u0026\r\n                request.Headers.XRequestedWith != \u0022XMLHttpRequest\u0022;\r\n\r\n            if (isPageNavigation)\r\n                context.Response.Redirect(\u0022/Home/Index\u0022);\r\n            else\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n\r\n            return Task.CompletedTask;\r\n        };\r\n    })\r\n    .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =\u003E\r\n    {\r\n        var signingKey = PrsApiJwtSettings.GetOptionalSigningKey(builder.Configuration);\r\n        options.TokenValidationParameters = new TokenValidationParameters\r\n        {\r\n            ValidateIssuer = true,\r\n            ValidIssuer = PrsApiJwtSettings.Issuer,\r\n            ValidateAudience = true,\r\n            ValidAudience = PrsApiJwtSettings.Audience,\r\n            ValidateLifetime = true,\r\n            ValidateIssuerSigningKey = true,\r\n            IssuerSigningKey = signingKey,\r\n            ClockSkew = TimeSpan.FromSeconds(30)\r\n        };\r\n        options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };\r\n    });",
+            "protectedSnippet": "F:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme",
+            "label": "F:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "15880"
+            },
+            "line": 102,
+            "column": 0
+          }
+        },
+        {
+          "incidentId": "71e84c99-3200-45a4-a30f-a2faef07d993",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)\r\n    .AddCookie(options =\u003E\r\n    {\r\n        options.Cookie.Name = \u0022.Gamabel.Auth\u0022;\r\n        options.Cookie.HttpOnly = true;\r\n        options.Cookie.SecurePolicy = CookieSecurePolicy.Always;\r\n        options.Cookie.SameSite = SameSiteMode.Lax;\r\n        options.ExpireTimeSpan = TimeSpan.FromMinutes(15);\r\n        options.SlidingExpiration = true;\r\n        options.LoginPath = \u0022/Account/Login\u0022;\r\n        options.AccessDeniedPath = \u0022/Account/AccessDenied\u0022;\r\n        options.Events.OnValidatePrincipal = context =\u003E\r\n        {\r\n            var issuedAt = context.Principal?.FindFirst(\u0022auth_time\u0022)?.Value;\r\n            if (!long.TryParse(issuedAt, out var issuedAtUnix)\r\n                || DateTimeOffset.UtcNow - DateTimeOffset.FromUnixTimeSeconds(issuedAtUnix) \u003E TimeSpan.FromHours(8))\r\n            {\r\n                context.RejectPrincipal();\r\n                return context.HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);\r\n            }\r\n\r\n            return Task.CompletedTask;\r\n        };\r\n        options.Events.OnRedirectToLogin = context =\u003E\r\n        {\r\n            var isStsRequest = context.HttpContext.Session.GetString(\u0022ActiveModule\u0022) == \u0022STS\u0022\r\n                || new[] { \u0022Eksik\u0022, \u0022Sevkiyat\u0022, \u0022Siparis\u0022, \u0022RaporSts\u0022, \u0022Admin\u0022 }\r\n                    .Contains(context.Request.Path.Value?.Split(\u0027/\u0027, StringSplitOptions.RemoveEmptyEntries).FirstOrDefault(), StringComparer.OrdinalIgnoreCase);\r\n\r\n            if (context.Request.Headers.XRequestedWith == \u0022XMLHttpRequest\u0022)\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                return Task.CompletedTask;\r\n            }\r\n\r\n            var loginPath = isStsRequest ? \u0022/Account/StsLogin\u0022 : options.LoginPath.Value ?? \u0022/Account/Login\u0022;\r\n            context.Response.Redirect(QueryHelpers.AddQueryString(loginPath, \u0022ReturnUrl\u0022, context.Request.Path \u002B context.Request.QueryString));\r\n            return Task.CompletedTask;\r\n        };\r\n        options.Events.OnRedirectToAccessDenied = context =\u003E\r\n        {\r\n            var request = context.Request;\r\n            var isPageNavigation =\r\n                (HttpMethods.IsGet(request.Method) || HttpMethods.IsHead(request.Method)) \u0026\u0026\r\n                request.Headers.Accept.ToString().Contains(\u0022text/html\u0022, StringComparison.OrdinalIgnoreCase) \u0026\u0026\r\n                request.Headers.XRequestedWith != \u0022XMLHttpRequest\u0022;\r\n\r\n            if (isPageNavigation)\r\n                context.Response.Redirect(\u0022/Home/Index\u0022);\r\n            else\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n\r\n            return Task.CompletedTask;\r\n        };\r\n    })\r\n    .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =\u003E\r\n    {\r\n        var signingKey = PrsApiJwtSettings.GetOptionalSigningKey(builder.Configuration);\r\n        options.TokenValidationParameters = new TokenValidationParameters\r\n        {\r\n            ValidateIssuer = true,\r\n            ValidIssuer = PrsApiJwtSettings.Issuer,\r\n            ValidateAudience = true,\r\n            ValidAudience = PrsApiJwtSettings.Audience,\r\n            ValidateLifetime = true,\r\n            ValidateIssuerSigningKey = true,\r\n            IssuerSigningKey = signingKey,\r\n            ClockSkew = TimeSpan.FromSeconds(30)\r\n        };\r\n        options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };\r\n    });",
+              "protected": "T:Microsoft.Extensions.DependencyInjection.JwtBearerExtensions"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)\r\n    .AddCookie(options =\u003E\r\n    {\r\n        options.Cookie.Name = \u0022.Gamabel.Auth\u0022;\r\n        options.Cookie.HttpOnly = true;\r\n        options.Cookie.SecurePolicy = CookieSecurePolicy.Always;\r\n        options.Cookie.SameSite = SameSiteMode.Lax;\r\n        options.ExpireTimeSpan = TimeSpan.FromMinutes(15);\r\n        options.SlidingExpiration = true;\r\n        options.LoginPath = \u0022/Account/Login\u0022;\r\n        options.AccessDeniedPath = \u0022/Account/AccessDenied\u0022;\r\n        options.Events.OnValidatePrincipal = context =\u003E\r\n        {\r\n            var issuedAt = context.Principal?.FindFirst(\u0022auth_time\u0022)?.Value;\r\n            if (!long.TryParse(issuedAt, out var issuedAtUnix)\r\n                || DateTimeOffset.UtcNow - DateTimeOffset.FromUnixTimeSeconds(issuedAtUnix) \u003E TimeSpan.FromHours(8))\r\n            {\r\n                context.RejectPrincipal();\r\n                return context.HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);\r\n            }\r\n\r\n            return Task.CompletedTask;\r\n        };\r\n        options.Events.OnRedirectToLogin = context =\u003E\r\n        {\r\n            var isStsRequest = context.HttpContext.Session.GetString(\u0022ActiveModule\u0022) == \u0022STS\u0022\r\n                || new[] { \u0022Eksik\u0022, \u0022Sevkiyat\u0022, \u0022Siparis\u0022, \u0022RaporSts\u0022, \u0022Admin\u0022 }\r\n                    .Contains(context.Request.Path.Value?.Split(\u0027/\u0027, StringSplitOptions.RemoveEmptyEntries).FirstOrDefault(), StringComparer.OrdinalIgnoreCase);\r\n\r\n            if (context.Request.Headers.XRequestedWith == \u0022XMLHttpRequest\u0022)\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                return Task.CompletedTask;\r\n            }\r\n\r\n            var loginPath = isStsRequest ? \u0022/Account/StsLogin\u0022 : options.LoginPath.Value ?? \u0022/Account/Login\u0022;\r\n            context.Response.Redirect(QueryHelpers.AddQueryString(loginPath, \u0022ReturnUrl\u0022, context.Request.Path \u002B context.Request.QueryString));\r\n            return Task.CompletedTask;\r\n        };\r\n        options.Events.OnRedirectToAccessDenied = context =\u003E\r\n        {\r\n            var request = context.Request;\r\n            var isPageNavigation =\r\n                (HttpMethods.IsGet(request.Method) || HttpMethods.IsHead(request.Method)) \u0026\u0026\r\n                request.Headers.Accept.ToString().Contains(\u0022text/html\u0022, StringComparison.OrdinalIgnoreCase) \u0026\u0026\r\n                request.Headers.XRequestedWith != \u0022XMLHttpRequest\u0022;\r\n\r\n            if (isPageNavigation)\r\n                context.Response.Redirect(\u0022/Home/Index\u0022);\r\n            else\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n\r\n            return Task.CompletedTask;\r\n        };\r\n    })\r\n    .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =\u003E\r\n    {\r\n        var signingKey = PrsApiJwtSettings.GetOptionalSigningKey(builder.Configuration);\r\n        options.TokenValidationParameters = new TokenValidationParameters\r\n        {\r\n            ValidateIssuer = true,\r\n            ValidIssuer = PrsApiJwtSettings.Issuer,\r\n            ValidateAudience = true,\r\n            ValidAudience = PrsApiJwtSettings.Audience,\r\n            ValidateLifetime = true,\r\n            ValidateIssuerSigningKey = true,\r\n            IssuerSigningKey = signingKey,\r\n            ClockSkew = TimeSpan.FromSeconds(30)\r\n        };\r\n        options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };\r\n    });",
+            "protectedSnippet": "T:Microsoft.Extensions.DependencyInjection.JwtBearerExtensions",
+            "label": "T:Microsoft.Extensions.DependencyInjection.JwtBearerExtensions",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "15880"
+            },
+            "line": 102,
+            "column": 0
+          }
+        },
+        {
+          "incidentId": "16a6f375-f8cf-4b8c-8f95-5e23fb05a426",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)\r\n    .AddCookie(options =\u003E\r\n    {\r\n        options.Cookie.Name = \u0022.Gamabel.Auth\u0022;\r\n        options.Cookie.HttpOnly = true;\r\n        options.Cookie.SecurePolicy = CookieSecurePolicy.Always;\r\n        options.Cookie.SameSite = SameSiteMode.Lax;\r\n        options.ExpireTimeSpan = TimeSpan.FromMinutes(15);\r\n        options.SlidingExpiration = true;\r\n        options.LoginPath = \u0022/Account/Login\u0022;\r\n        options.AccessDeniedPath = \u0022/Account/AccessDenied\u0022;\r\n        options.Events.OnValidatePrincipal = context =\u003E\r\n        {\r\n            var issuedAt = context.Principal?.FindFirst(\u0022auth_time\u0022)?.Value;\r\n            if (!long.TryParse(issuedAt, out var issuedAtUnix)\r\n                || DateTimeOffset.UtcNow - DateTimeOffset.FromUnixTimeSeconds(issuedAtUnix) \u003E TimeSpan.FromHours(8))\r\n            {\r\n                context.RejectPrincipal();\r\n                return context.HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);\r\n            }\r\n\r\n            return Task.CompletedTask;\r\n        };\r\n        options.Events.OnRedirectToLogin = context =\u003E\r\n        {\r\n            var isStsRequest = context.HttpContext.Session.GetString(\u0022ActiveModule\u0022) == \u0022STS\u0022\r\n                || new[] { \u0022Eksik\u0022, \u0022Sevkiyat\u0022, \u0022Siparis\u0022, \u0022RaporSts\u0022, \u0022Admin\u0022 }\r\n                    .Contains(context.Request.Path.Value?.Split(\u0027/\u0027, StringSplitOptions.RemoveEmptyEntries).FirstOrDefault(), StringComparer.OrdinalIgnoreCase);\r\n\r\n            if (context.Request.Headers.XRequestedWith == \u0022XMLHttpRequest\u0022)\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                return Task.CompletedTask;\r\n            }\r\n\r\n            var loginPath = isStsRequest ? \u0022/Account/StsLogin\u0022 : options.LoginPath.Value ?? \u0022/Account/Login\u0022;\r\n            context.Response.Redirect(QueryHelpers.AddQueryString(loginPath, \u0022ReturnUrl\u0022, context.Request.Path \u002B context.Request.QueryString));\r\n            return Task.CompletedTask;\r\n        };\r\n        options.Events.OnRedirectToAccessDenied = context =\u003E\r\n        {\r\n            var request = context.Request;\r\n            var isPageNavigation =\r\n                (HttpMethods.IsGet(request.Method) || HttpMethods.IsHead(request.Method)) \u0026\u0026\r\n                request.Headers.Accept.ToString().Contains(\u0022text/html\u0022, StringComparison.OrdinalIgnoreCase) \u0026\u0026\r\n                request.Headers.XRequestedWith != \u0022XMLHttpRequest\u0022;\r\n\r\n            if (isPageNavigation)\r\n                context.Response.Redirect(\u0022/Home/Index\u0022);\r\n            else\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n\r\n            return Task.CompletedTask;\r\n        };\r\n    })\r\n    .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =\u003E\r\n    {\r\n        var signingKey = PrsApiJwtSettings.GetOptionalSigningKey(builder.Configuration);\r\n        options.TokenValidationParameters = new TokenValidationParameters\r\n        {\r\n            ValidateIssuer = true,\r\n            ValidIssuer = PrsApiJwtSettings.Issuer,\r\n            ValidateAudience = true,\r\n            ValidAudience = PrsApiJwtSettings.Audience,\r\n            ValidateLifetime = true,\r\n            ValidateIssuerSigningKey = true,\r\n            IssuerSigningKey = signingKey,\r\n            ClockSkew = TimeSpan.FromSeconds(30)\r\n        };\r\n        options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };\r\n    });",
+              "protected": "M:Microsoft.Extensions.DependencyInjection.JwtBearerExtensions.AddJwtBearer(Microsoft.AspNetCore.Authentication.AuthenticationBuilder,System.String,System.Action{Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions})"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)\r\n    .AddCookie(options =\u003E\r\n    {\r\n        options.Cookie.Name = \u0022.Gamabel.Auth\u0022;\r\n        options.Cookie.HttpOnly = true;\r\n        options.Cookie.SecurePolicy = CookieSecurePolicy.Always;\r\n        options.Cookie.SameSite = SameSiteMode.Lax;\r\n        options.ExpireTimeSpan = TimeSpan.FromMinutes(15);\r\n        options.SlidingExpiration = true;\r\n        options.LoginPath = \u0022/Account/Login\u0022;\r\n        options.AccessDeniedPath = \u0022/Account/AccessDenied\u0022;\r\n        options.Events.OnValidatePrincipal = context =\u003E\r\n        {\r\n            var issuedAt = context.Principal?.FindFirst(\u0022auth_time\u0022)?.Value;\r\n            if (!long.TryParse(issuedAt, out var issuedAtUnix)\r\n                || DateTimeOffset.UtcNow - DateTimeOffset.FromUnixTimeSeconds(issuedAtUnix) \u003E TimeSpan.FromHours(8))\r\n            {\r\n                context.RejectPrincipal();\r\n                return context.HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);\r\n            }\r\n\r\n            return Task.CompletedTask;\r\n        };\r\n        options.Events.OnRedirectToLogin = context =\u003E\r\n        {\r\n            var isStsRequest = context.HttpContext.Session.GetString(\u0022ActiveModule\u0022) == \u0022STS\u0022\r\n                || new[] { \u0022Eksik\u0022, \u0022Sevkiyat\u0022, \u0022Siparis\u0022, \u0022RaporSts\u0022, \u0022Admin\u0022 }\r\n                    .Contains(context.Request.Path.Value?.Split(\u0027/\u0027, StringSplitOptions.RemoveEmptyEntries).FirstOrDefault(), StringComparer.OrdinalIgnoreCase);\r\n\r\n            if (context.Request.Headers.XRequestedWith == \u0022XMLHttpRequest\u0022)\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                return Task.CompletedTask;\r\n            }\r\n\r\n            var loginPath = isStsRequest ? \u0022/Account/StsLogin\u0022 : options.LoginPath.Value ?? \u0022/Account/Login\u0022;\r\n            context.Response.Redirect(QueryHelpers.AddQueryString(loginPath, \u0022ReturnUrl\u0022, context.Request.Path \u002B context.Request.QueryString));\r\n            return Task.CompletedTask;\r\n        };\r\n        options.Events.OnRedirectToAccessDenied = context =\u003E\r\n        {\r\n            var request = context.Request;\r\n            var isPageNavigation =\r\n                (HttpMethods.IsGet(request.Method) || HttpMethods.IsHead(request.Method)) \u0026\u0026\r\n                request.Headers.Accept.ToString().Contains(\u0022text/html\u0022, StringComparison.OrdinalIgnoreCase) \u0026\u0026\r\n                request.Headers.XRequestedWith != \u0022XMLHttpRequest\u0022;\r\n\r\n            if (isPageNavigation)\r\n                context.Response.Redirect(\u0022/Home/Index\u0022);\r\n            else\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n\r\n            return Task.CompletedTask;\r\n        };\r\n    })\r\n    .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =\u003E\r\n    {\r\n        var signingKey = PrsApiJwtSettings.GetOptionalSigningKey(builder.Configuration);\r\n        options.TokenValidationParameters = new TokenValidationParameters\r\n        {\r\n            ValidateIssuer = true,\r\n            ValidIssuer = PrsApiJwtSettings.Issuer,\r\n            ValidateAudience = true,\r\n            ValidAudience = PrsApiJwtSettings.Audience,\r\n            ValidateLifetime = true,\r\n            ValidateIssuerSigningKey = true,\r\n            IssuerSigningKey = signingKey,\r\n            ClockSkew = TimeSpan.FromSeconds(30)\r\n        };\r\n        options.Events = new JwtBearerEvents\r\n        {\r\n            OnChallenge = async context =\u003E\r\n            {\r\n                context.HandleResponse();\r\n                context.Response.StatusCode = StatusCodes.Status401Unauthorized;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status401Unauthorized,\r\n                        Title = \u0022Unauthorized\u0022,\r\n                        Detail = \u0022A valid bearer token is required.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            },\r\n            OnForbidden = async context =\u003E\r\n            {\r\n                context.Response.StatusCode = StatusCodes.Status403Forbidden;\r\n                context.Response.ContentType = \u0022application/problem\u002Bjson\u0022;\r\n                await JsonSerializer.SerializeAsync(\r\n                    context.Response.Body,\r\n                    new Microsoft.AspNetCore.Mvc.ProblemDetails\r\n                    {\r\n                        Status = StatusCodes.Status403Forbidden,\r\n                        Title = \u0022Forbidden\u0022,\r\n                        Detail = \u0022You are not allowed to perform this operation.\u0022\r\n                    },\r\n                    new JsonSerializerOptions(JsonSerializerDefaults.Web),\r\n                    context.HttpContext.RequestAborted);\r\n            }\r\n        };\r\n    });",
+            "protectedSnippet": "M:Microsoft.Extensions.DependencyInjection.JwtBearerExtensions.AddJwtBearer(Microsoft.AspNetCore.Authentication.AuthenticationBuilder,System.String,System.Action{Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions})",
+            "label": "M:Microsoft.Extensions.DependencyInjection.JwtBearerExtensions.AddJwtBearer(Microsoft.AspNetCore.Authentication.AuthenticationBuilder,System.String,System.Action{Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions})",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "15880"
+            },
+            "line": 102,
+            "column": 0
+          }
+        },
+        {
+          "incidentId": "8f10dc36-2610-41bf-a0f5-8dd3e338a4a3",
+          "ruleId": "Api.0001",
+          "description": "Breaking change: DynamicallyAccessedMembers annotation removed from trim-unsafe configuration APIs ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var trustedProxies = builder.Configuration.GetSection(\u0022PrsApi:TrustedProxies\u0022).Get\u003Cstring[]\u003E()\r\n        ?? builder.Configuration.GetSection(\u0022MobileApi:TrustedProxies\u0022).Get\u003Cstring[]\u003E()\r\n        ?? [];",
+              "protected": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "var trustedProxies = builder.Configuration.GetSection(\u0022PrsApi:TrustedProxies\u0022).Get\u003Cstring[]\u003E()\r\n        ?? builder.Configuration.GetSection(\u0022MobileApi:TrustedProxies\u0022).Get\u003Cstring[]\u003E()\r\n        ?? [];",
+            "protectedSnippet": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)",
+            "label": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)",
+            "properties": {
+              "CharCount": "15880"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/10.0/dynamically-accessed-members-configuration.md",
+                "isCustom": false
+              }
+            ],
+            "line": 37,
+            "column": 4
+          }
+        },
+        {
+          "incidentId": "1ad57387-8c04-4136-a677-3592500fac81",
+          "ruleId": "Api.0001",
+          "description": "Breaking change: DynamicallyAccessedMembers annotation removed from trim-unsafe configuration APIs ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var trustedProxies = builder.Configuration.GetSection(\u0022PrsApi:TrustedProxies\u0022).Get\u003Cstring[]\u003E()\r\n        ?? builder.Configuration.GetSection(\u0022MobileApi:TrustedProxies\u0022).Get\u003Cstring[]\u003E()\r\n        ?? [];",
+              "protected": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "var trustedProxies = builder.Configuration.GetSection(\u0022PrsApi:TrustedProxies\u0022).Get\u003Cstring[]\u003E()\r\n        ?? builder.Configuration.GetSection(\u0022MobileApi:TrustedProxies\u0022).Get\u003Cstring[]\u003E()\r\n        ?? [];",
+            "protectedSnippet": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)",
+            "label": "M:Microsoft.Extensions.Configuration.ConfigurationBinder.Get\u0060\u00601(Microsoft.Extensions.Configuration.IConfiguration)",
+            "properties": {
+              "CharCount": "15880"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/10.0/dynamically-accessed-members-configuration.md",
+                "isCustom": false
+              }
+            ],
+            "line": 37,
+            "column": 4
+          }
+        },
+        {
+          "incidentId": "731141f0-6d7e-463f-a4dc-c4a2b17b3612",
+          "ruleId": "Api.0001",
+          "description": "Breaking change: DynamicallyAccessedMembers annotation removed from trim-unsafe configuration APIs ",
+          "projectPath": "gamabelmvc.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "builder.Services.Configure\u003COpenRouterOptions\u003E(\r\n    builder.Configuration.GetSection(OpenRouterOptions.SectionName));",
+              "protected": "M:Microsoft.Extensions.DependencyInjection.OptionsConfigurationServiceCollectionExtensions.Configure\u0060\u00601(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.Extensions.Configuration.IConfiguration)"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "builder.Services.Configure\u003COpenRouterOptions\u003E(\r\n    builder.Configuration.GetSection(OpenRouterOptions.SectionName));",
+            "protectedSnippet": "M:Microsoft.Extensions.DependencyInjection.OptionsConfigurationServiceCollectionExtensions.Configure\u0060\u00601(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.Extensions.Configuration.IConfiguration)",
+            "label": "M:Microsoft.Extensions.DependencyInjection.OptionsConfigurationServiceCollectionExtensions.Configure\u0060\u00601(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.Extensions.Configuration.IConfiguration)",
+            "properties": {
+              "CharCount": "15880"
+            },
+            "links": [
+              {
+                "title": "API belgeleri",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/extensions/10.0/dynamically-accessed-members-configuration.md",
+                "isCustom": false
+              }
+            ],
+            "line": 27,
+            "column": 0
+          }
+        }
+      ],
+      "features": [
+        {
+          "featureId": "IdentityModel",
+          "incidents": [
+            "bd12736e-aec7-4088-9225-753e2a2c16fe",
+            "b33dca27-5596-4536-ad5f-91180febb0a9",
+            "963bb9c2-9135-4865-999b-8e80be6dfdb7",
+            "704ab2b2-027d-48b6-b0be-fd3c20747264",
+            "c764d53c-1d47-4384-9a78-150c9b464186",
+            "84966f06-d4cd-4248-bf97-d5f0c2747323",
+            "5dbd830c-281e-4cec-905a-15f97ebbf60e"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "gamabelmvc.PrsApi.Tests\\gamabelmvc.PrsApi.Tests.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 2,
+      "properties": {
+        "appName": "gamabelmvc.PrsApi.Tests",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net9.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": true,
+        "numberOfFiles": 5,
+        "numberOfCodeFiles": 3,
+        "linesTotal": 1939,
+        "linesOfCode": 151,
+        "totalApiScanned": 195,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "c3ae8a15-ed67-42e8-ace9-e3ee4ceaadd8",
+          "ruleId": "NuGet.0005",
+          "projectPath": "gamabelmvc.PrsApi.Tests\\gamabelmvc.PrsApi.Tests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "xunit, 2.9.2\n\n\u00D6neri:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+              "protected": "xunit, 2.9.2\n\n\u00D6neri:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3"
+            },
+            "kind": "File",
+            "path": "gamabelmvc.PrsApi.Tests\\gamabelmvc.PrsApi.Tests.csproj",
+            "snippet": "xunit, 2.9.2\n\n\u00D6neri:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+            "protectedSnippet": "xunit, 2.9.2\n\n\u00D6neri:\n\nThis package will only be updated for security issues. All future feature work has moved onto v3.\n\nGuide for migrating from xUnit.net v2 to v3: https://xunit.net/docs/getting-started/v3/migration\nRemove xunit, and replace with new package xunit, 2.9.3",
+            "label": "xunit 2.9.2",
+            "properties": {
+              "PackageId": "xunit",
+              "PackageVersion": "2.9.2",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "30750724-e6e8-468d-ba08-f542353dc226",
+          "ruleId": "Project.0002",
+          "projectPath": "gamabelmvc.PrsApi.Tests\\gamabelmvc.PrsApi.Tests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Ge\u00E7erli hedef \u00E7er\u00E7eve: net9.0\n\u00D6nerilen hedef \u00E7er\u00E7eve: net10.0",
+              "protected": "Ge\u00E7erli hedef \u00E7er\u00E7eve: net9.0\n\u00D6nerilen hedef \u00E7er\u00E7eve: net10.0"
+            },
+            "kind": "File",
+            "path": "gamabelmvc.PrsApi.Tests\\gamabelmvc.PrsApi.Tests.csproj",
+            "snippet": "Ge\u00E7erli hedef \u00E7er\u00E7eve: net9.0\n\u00D6nerilen hedef \u00E7er\u00E7eve: net10.0",
+            "protectedSnippet": "Ge\u00E7erli hedef \u00E7er\u00E7eve: net9.0\n\u00D6nerilen hedef \u00E7er\u00E7eve: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net9.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    }
+  ],
+  "rules": {
+    "NuGet.0002": {
+      "id": "NuGet.0002",
+      "isFeature": false,
+      "description": "Se\u00E7ili hedef \u00E7er\u00E7eve i\u00E7in NuGet paketi y\u00FCkseltmesi \u00F6nerilir.\n\nStandart .NET paketlerinin, projenin hedefledi\u011Fi .NET s\u00FCr\u00FCm\u00FCyle e\u015Fle\u015Fen s\u00FCr\u00FCmlere sahip olmas\u0131 \u00F6nerilir.\n\nBaz\u0131 di\u011Fer paketlerin se\u00E7ili hedef \u00E7er\u00E7eveler i\u00E7in daha iyi \u00E7al\u0131\u015Ft\u0131\u011F\u0131 da bilinir.",
+      "label": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262530",
+          "isCustom": false
+        }
+      ]
+    },
+    "Project.0002": {
+      "id": "Project.0002",
+      "isFeature": false,
+      "description": "Projenin hedef \u00E7er\u00E7evelerinin, bu y\u00FCkseltme i\u00E7in se\u00E7ti\u011Finiz yeni hedef \u00E7er\u00E7eve olarak de\u011Fi\u015Ftirilmesi gerekir.\n\nY\u00FCkseltme s\u0131ras\u0131nda hedef \u00E7er\u00E7eve uygun oldu\u011Funda ilgili platforma ayarlan\u0131r. Baz\u0131 durumlarda proje, modern .NET \u00E7er\u00E7evelerinde (Windows, iOS, Android vb.) art\u0131k kendi platformlar\u0131na sahip \u00F6zellikler kullan\u0131yorsa y\u00FCkseltmeden sonra birden \u00E7ok hedef \u00E7er\u00E7eve ortaya \u00E7\u0131kar.",
+      "label": "Projenin hedef \u00E7er\u00E7evelerinin de\u011Fi\u015Ftirilmesi gerekiyor",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": ".NET Framework\u2019ten .NET\u0027e ta\u015F\u0131maya genel bak\u0131\u015F",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET proje SDK\u0027lar\u0131",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0001": {
+      "id": "Api.0001",
+      "isFeature": false,
+      "description": "API, se\u00E7ili .NET s\u00FCr\u00FCm\u00FC i\u00E7in ikili uyumsuz: API, eski ikililerin y\u00FCklenmesini veya y\u00FCr\u00FCt\u00FClmesini engelleyecek \u015Fekilde de\u011Fi\u015Ftirildi\u011Finden mevcut ikilileri etkiler ve genellikle yeniden derleme gerektirir.",
+      "label": "Se\u00E7ili .NET s\u00FCr\u00FCm\u00FC i\u00E7in ikili uyumsuz",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": ".NET\u0027te \u00E7\u0131\u011F\u0131r a\u00E7an de\u011Fi\u015Fiklikler",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0003": {
+      "id": "Api.0003",
+      "isFeature": false,
+      "description": "API\u0027nin se\u00E7ili .NET s\u00FCr\u00FCm\u00FCnde davran\u0131\u015F de\u011Fi\u015Fikli\u011Fi var: Kod ve ikili dosyalar \u00E7al\u0131\u015Fma zaman\u0131nda yeniden derlemeye gerek kalmadan farkl\u0131 davranabilir, ancak yeni davran\u0131\u015F istenmeyebilir ve g\u00FCncellemeler gerektirebilir.",
+      "label": "Se\u00E7ili .NET s\u00FCr\u00FCm\u00FCnde davran\u0131\u015F de\u011Fi\u015Fikli\u011Fi",
+      "severity": "Potential",
+      "effort": 1
+    },
+    "Api.0002": {
+      "id": "Api.0002",
+      "isFeature": false,
+      "description": "API, se\u00E7ili .NET s\u00FCr\u00FCm\u00FC i\u00E7in kaynak uyumsuz: Yeni s\u00FCr\u00FCm\u00FC hedeflerken eski API\u0027lerin kald\u0131r\u0131lmas\u0131 veya y\u00F6ntem imzalar\u0131n\u0131n de\u011Fi\u015Ftirilmesi gibi kod de\u011Fi\u015Fikliklerinin ba\u015Far\u0131yla derlenmesini gerektirir.",
+      "label": "Se\u00E7ili .NET s\u00FCr\u00FCm\u00FC i\u00E7in kaynak uyumsuz",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "title": ".NET\u0027te \u00E7\u0131\u011F\u0131r a\u00E7an de\u011Fi\u015Fiklikler",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "IdentityModel": {
+      "id": "IdentityModel",
+      "isFeature": false,
+      "description": "Windows Identity Foundation (WIF), SAML, and claims-based authentication APIs that have been replaced by modern identity libraries. WIF was the original identity framework for .NET Framework. Migrate to Microsoft.IdentityModel.* packages (modern identity stack).",
+      "label": "IdentityModel \u0026 Claims-based Security",
+      "severity": "Mandatory",
+      "effort": 4,
+      "links": [
+        {
+          "title": "Microsoft.IdentityModel packages",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2341614",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0005": {
+      "id": "NuGet.0005",
+      "isFeature": false,
+      "description": "NuGet paketi kullan\u0131m d\u0131\u015F\u0131.\n\nBu paket taraf\u0131ndan sa\u011Flanan i\u015Flevlerin yerine konacak bir rehber varsa belgelerine gidin.",
+      "label": "NuGet paketi kullan\u0131m d\u0131\u015F\u0131",
+      "severity": "Optional",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262531",
+          "isCustom": false
+        }
+      ]
+    }
+  }
+}

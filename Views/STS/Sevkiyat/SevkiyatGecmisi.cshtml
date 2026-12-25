@@ -156,6 +156,7 @@
                                 <th>Miktar</th>
                                 <th>Durum</th>
                                 <th>Sevk Tarihi</th>
+                                <th>Sevk Onayını Veren</th>
                                 <th>Onay Tarihi</th>
                                 <th>Teslim Süresi</th>
                                 <th>İşlem</th>
@@ -180,6 +181,7 @@
                                         </span>
                                     </td>
                                     <td data-label="Sevk Tarihi">@sev.SevkTarihi.ToString("dd.MM.yyyy")</td>
+                                    <td data-label="Sevk Onayını Veren">@((string?)sev.SevkiyatiOnaylayan ?? "-")</td>
                                     <td data-label="Onay Tarihi">@(sev.SubeOnayTarihi?.ToString("dd.MM.yyyy") ?? "-")</td>
                                     <td data-label="Teslim Süresi">
                                         @(sev.TeslimSuresiGun == null ? "-" : $"{sev.TeslimSuresiGun} gün")

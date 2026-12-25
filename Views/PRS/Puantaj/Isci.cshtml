@@ -1,0 +1,346 @@
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Puantaj İşçi";
+    var birimler = (ViewBag.Birimler as List<string>) ?? new List<string>();
+    var secilenBirim = (string?)ViewBag.SecilenBirim ?? "";
+    var secilenYil = (int?)ViewBag.SecilenYil ?? DateTime.Now.Year;
+    var secilenAy = (int?)ViewBag.SecilenAy ?? DateTime.Now.Month;
+    var gunSayisi = (int?)ViewBag.GunSayisi ?? DateTime.DaysInMonth(secilenYil, secilenAy);
+    var ayKilitli = (bool?)ViewBag.AyKilitli ?? true;
+    var ayAdlari = new[] { "", "Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık" };
+}
+
+<style>
+    .pi-page { min-width: 0; }
+    .pi-card { border: 1px solid #e2e8f0; border-radius: 14px; background: #fff; box-shadow: 0 2px 10px rgba(15,23,42,.05); margin-bottom: 14px; }
+    .pi-table-wrap { overflow:auto; max-height:72vh; border-radius:14px; }
+    .pi-table { border-collapse:separate; border-spacing:0; width:100%; font-size:11px; }
+    .pi-table th, .pi-table td { border-right:1px solid #e8edf4; border-bottom:1px solid #e8edf4; text-align:center; }
+    .pi-table thead th { position:sticky; top:0; z-index:10; min-width:40px; height:48px; padding:2px; background:#f8fafc; color:#334155; }
+    .pi-personel { position:sticky; left:0; z-index:12; min-width:150px !important; width:150px; text-align:left !important; padding:8px 10px; background:#fff; }
+    .pi-table thead .pi-personel { z-index:20; background:#f1f5f9; }
+    .pi-toplam { position:sticky; right:90px; z-index:12; min-width:90px !important; width:90px; background:#fff; color:#1e293b; font-weight:800; }
+    .pi-table thead .pi-toplam { z-index:20; background:#eff6ff; }
+    .pi-calisma-gunu { position:sticky; right:0; z-index:12; min-width:90px !important; width:90px; background:#fff; color:#065f46; font-weight:800; }
+    .pi-table thead .pi-calisma-gunu { z-index:20; background:#ecfdf5; }
+    .pi-table th.weekend, .pi-table td.weekend { background:#fff1f2; }
+    .pi-table td { height:52px; min-width:40px; padding:2px; background:#fff; }
+    .pi-cell { width:100%; min-height:44px; border:0; border-radius:7px; background:#eef2ff; color:#3730a3; cursor:pointer; display:flex; flex-direction:column; align-items:center; justify-content:center; font-weight:700; line-height:1.15; }
+    .pi-cell.empty { background:#f8fafc; color:#94a3b8; font-weight:500; }
+    .pi-cell.locked { cursor:not-allowed; opacity:.75; }
+    .pi-hours { display:block; font-size:8px; font-weight:700; margin-top:3px; color:#1d4ed8; white-space:nowrap; }
+    .pi-export { display:flex; flex:0 0 auto; gap:8px; }
+    .pi-modal { display:none; position:fixed; inset:0; z-index:5000; background:rgba(15,23,42,.48); align-items:center; justify-content:center; }
+    .pi-modal.active { display:flex; }
+    .pi-modal-box { width:min(440px, calc(100vw - 24px)); border-radius:14px; background:#fff; padding:20px; box-shadow:0 18px 48px rgba(15,23,42,.25); }
+    .pi-actions { display:flex; justify-content:flex-end; gap:8px; margin-top:16px; }
+    .pi-toast { position:fixed; right:18px; bottom:18px; z-index:6000; min-width:260px; padding:12px 16px; border-radius:10px; background:#1e293b; color:#fff; display:none; }
+    @@media (max-width:1600px) {
+        .pi-table { font-size:10px; }
+        .pi-table thead th:not(.pi-personel):not(.pi-toplam):not(.pi-calisma-gunu), .pi-table td:not(.pi-personel):not(.pi-toplam):not(.pi-calisma-gunu) { min-width:28px; padding:1px; }
+        .pi-personel { min-width:135px !important; width:135px; }
+        .pi-toplam { right:80px; min-width:80px !important; width:80px; }
+        .pi-calisma-gunu { min-width:80px !important; width:80px; }
+        .pi-hours { display:none; }
+        .pi-cell { min-height:40px; font-size:9px; }
+    }
+</style>
+
+<div class="pi-page">
+    <section class="sayfa-karti filtre-cubugu" aria-label="Filtreler">
+        <select id="piBirim" class="form-select filtre-alan" aria-label="Birim">
+            @if (ViewBag.Rol == "admin")
+            {
+                <option value="all" selected="@(secilenBirim == "all")">Tüm Birimler</option>
+            }
+            @foreach (var birim in birimler)
+            {
+                <option value="@birim" selected="@(birim == secilenBirim)">@birim</option>
+            }
+        </select>
+        <input id="piArama" class="form-control filtre-alan-genis" type="search" placeholder="Ad veya soyad yazın..." autocomplete="off" aria-label="Personel ara">
+        <div class="takvim-gezinme" role="group" aria-label="Ay ve yıl">
+            <button type="button" class="takvim-ok" onclick="ayDegistir(-1)" aria-label="Önceki ay" title="Önceki ay"><span aria-hidden="true">←</span></button>
+            <span class="takvim-ay" id="piAyBaslik">@ayAdlari[secilenAy] @secilenYil</span>
+            <button type="button" class="takvim-ok" onclick="ayDegistir(1)" aria-label="Sonraki ay" title="Sonraki ay"><span aria-hidden="true">→</span></button>
+        </div>
+        <div class="pi-export">
+            <a id="piPdf" class="btn btn-outline-danger" href="#">PDF</a>
+            <a id="piExcel" class="btn btn-outline-success" href="#">Excel</a>
+            <span class="align-self-center fw-semibold text-muted">Toplu Rapor:</span>
+            <a id="piTopluPdf" class="btn btn-outline-danger" href="#">PDF</a>
+            <a id="piTopluExcel" class="btn btn-outline-success" href="#">Excel</a>
+        </div>
+    </section>
+
+    @if (ayKilitli)
+    {
+        <div class="alert alert-warning">Seçili ay kilitlidir veya kilit durumu doğrulanamadı. Giriş, değişiklik ve silme yapılamaz.</div>
+    }
+
+    <div class="pi-card pi-table-wrap">
+        <table class="pi-table" id="piTable">
+            <thead id="piHead"></thead>
+            <tbody id="piBody">
+                <tr><td class="text-muted p-3">Veriler yükleniyor...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div id="piModal" class="pi-modal" role="dialog" aria-modal="true" aria-labelledby="piModalBaslik">
+    <div class="pi-modal-box">
+        <h5 id="piModalBaslik">İşçi Çalışma Saati</h5>
+        <div id="piPersonelTarih" class="text-primary fw-semibold mb-3"></div>
+        <div class="row g-2">
+            <div class="col-6">
+                <label for="piBaslangic" class="form-label">Başlangıç</label>
+                <input id="piBaslangic" type="time" class="form-control" step="60" value="08:00" oninput="guncelleSure()">
+            </div>
+            <div class="col-6">
+                <label for="piBitis" class="form-label">Bitiş</label>
+                <input id="piBitis" type="time" class="form-control" step="60" value="17:00" oninput="guncelleSure()">
+            </div>
+        </div>
+        <div id="piSure" class="small text-primary fw-semibold mt-2">Süre: 9 saat</div>
+        <div class="mt-3">
+            <label for="piAciklama" class="form-label">Açıklama</label>
+            <textarea id="piAciklama" class="form-control" rows="2"></textarea>
+        </div>
+        <div class="pi-actions">
+            <button id="piSil" type="button" class="btn btn-outline-danger me-auto d-none" onclick="kayitSil()">Sil</button>
+            <button type="button" class="btn btn-light" onclick="modalKapat()">İptal</button>
+            <button type="button" class="btn btn-primary" onclick="kayitKaydet()">Kaydet</button>
+        </div>
+    </div>
+</div>
+<div id="piToast" class="pi-toast" role="status"></div>
+
+<script>
+    var piYil = @secilenYil;
+    var piAy = @secilenAy;
+    var piBirim = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(secilenBirim));
+    var piKilitli = @ayKilitli.ToString().ToLowerInvariant();
+    var piPersoneller = [];
+    var piKayitlar = {};
+    var piArama = '';
+    var piSeciliPersonel = '';
+    var piSeciliGun = 0;
+
+    document.getElementById('piBirim').value = piBirim || (document.getElementById('piBirim').value || '');
+    document.getElementById('piBirim').addEventListener('change', function () {
+        piBirim = this.value;
+        yukle();
+    });
+    document.getElementById('piArama').addEventListener('input', function () {
+        piArama = this.value.trim().toLocaleLowerCase('tr-TR');
+        tabloOlustur();
+    });
+
+    function ayDegistir(adim) {
+        piAy += adim;
+        if (piAy < 1) { piAy = 12; piYil--; }
+        if (piAy > 12) { piAy = 1; piYil++; }
+        window.location.href = '/PuantajIsci/Index?yil=' + piYil + '&ay=' + piAy + '&birim=' + encodeURIComponent(piBirim);
+    }
+
+    function toast(mesaj) {
+        var el = document.getElementById('piToast');
+        el.textContent = mesaj;
+        el.style.display = 'block';
+        clearTimeout(toast.timer);
+        toast.timer = setTimeout(function () { el.style.display = 'none'; }, 2600);
+    }
+
+    function weekend(yil, ay, gun) {
+        var gunDegeri = new Date(yil, ay - 1, gun).getDay();
+        return gunDegeri === 0 || gunDegeri === 6;
+    }
+
+    async function yukle() {
+        try {
+            var kilitYaniti = await fetch('/PuantajIsci/AyKilitliMi?yil=' + piYil + '&ay=' + piAy);
+            var kilit = await kilitYaniti.json();
+            piKilitli = !!kilit.kilitli;
+
+            var personelYaniti = await fetch('/PuantajIsci/GetPersoneller?birim=' + encodeURIComponent(piBirim));
+            piPersoneller = await personelYaniti.json();
+
+            var kayitYaniti = await fetch('/PuantajIsci/GetKayitlar?yil=' + piYil + '&ay=' + piAy + '&birim=' + encodeURIComponent(piBirim));
+            var kayitlar = await kayitYaniti.json();
+            piKayitlar = {};
+            kayitlar.forEach(function (kayit) {
+                var anahtar = kayit.personelId + '_' + kayit.gun;
+                piKayitlar[anahtar] = kayit;
+            });
+            tabloOlustur();
+        } catch (error) {
+            toast('Veriler yüklenemedi.');
+        }
+    }
+
+    function tabloOlustur() {
+        var gunSayisi = new Date(piYil, piAy, 0).getDate();
+        var aylar = ['', 'Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+        document.getElementById('piAyBaslik').textContent = aylar[piAy] + ' ' + piYil;
+        var raporSorgusu = '?yil=' + piYil + '&ay=' + piAy + '&birim=' + encodeURIComponent(piBirim) +
+            '&arama=' + encodeURIComponent(document.getElementById('piArama').value.trim());
+        document.getElementById('piPdf').href = '/PuantajIsci/RaporPdf' + raporSorgusu;
+        document.getElementById('piExcel').href = '/PuantajIsci/RaporExcel' + raporSorgusu;
+        document.getElementById('piTopluPdf').href = '/PuantajIsci/TopluRaporPdf' + raporSorgusu;
+        document.getElementById('piTopluExcel').href = '/PuantajIsci/TopluRaporExcel' + raporSorgusu;
+
+        var head = '<tr><th class="pi-personel">Personel</th>';
+        for (var gun = 1; gun <= gunSayisi; gun++) {
+            head += '<th class="' + (weekend(piYil, piAy, gun) ? 'weekend' : '') + '">' + gun + '</th>';
+        }
+        head += '<th class="pi-toplam">Toplam Saat</th>';
+        head += '<th class="pi-calisma-gunu">Çalışma Günü</th>';
+        head += '</tr>';
+        document.getElementById('piHead').innerHTML = head;
+
+        var filtreli = piPersoneller.filter(function (p) {
+            return !piArama || (p.ad + ' ' + p.soyad).toLocaleLowerCase('tr-TR').indexOf(piArama) >= 0;
+        });
+
+        var body = '';
+        filtreli.forEach(function (p) {
+            body += '<tr><td class="pi-personel">' + escapeHtml(p.ad + ' ' + p.soyad) +
+                '<div class="text-muted small">' + escapeHtml(p.birim) +
+                (p.statu ? ' · ' + escapeHtml(p.statu) : '') + '</div></td>';
+            var toplamDakika = 0;
+            for (var gun = 1; gun <= gunSayisi; gun++) {
+                var kayit = piKayitlar[p.personelId + '_' + gun];
+                var sinif = weekend(piYil, piAy, gun) ? 'weekend' : '';
+                var buttonSinif = kayit ? 'pi-cell' : 'pi-cell empty';
+                if (piKilitli) buttonSinif += ' locked';
+                var icerik = '—';
+                if (kayit) {
+                    var dakikalar = saatAraligiDakika(kayit.baslangic, kayit.bitis);
+                    toplamDakika += dakikalar || 0;
+                    icerik = '<span>' + formatHucreSuresi(dakikalar) + '</span><span class="pi-hours">' + kayit.baslangic + '-' + kayit.bitis + '</span>';
+                }
+                var tiklama = piKilitli ? '' : ' onclick="modalAc(\'' + p.personelId + '\',' + gun + ')"';
+                body += '<td class="' + sinif + '"><button type="button" class="' + buttonSinif + '"' + tiklama + '>' + icerik + '</button></td>';
+            }
+            body += '<td class="pi-toplam">' + formatSure(toplamDakika) + '</td>';
+            body += '<td class="pi-calisma-gunu">' + formatCalismaGunu(toplamDakika) + '</td>';
+            body += '</tr>';
+        });
+        document.getElementById('piBody').innerHTML = body || '<tr><td class="text-muted p-3">İşçi personel bulunamadı.</td></tr>';
+    }
+
+    function saatAraligiDakika(baslangic, bitis) {
+        if (!baslangic || !bitis) return 0;
+        var bas = baslangic.split(':').map(Number);
+        var bit = bitis.split(':').map(Number);
+        if (bas.length < 2 || bit.length < 2) return 0;
+        return (bit[0] * 60 + bit[1]) - (bas[0] * 60 + bas[1]);
+    }
+
+    function formatSure(dakika) {
+        if (!dakika || dakika < 0) return '0 sa';
+        var saat = Math.floor(dakika / 60);
+        var dk = dakika % 60;
+        return saat + ' sa' + (dk ? ' ' + dk + ' dk' : '');
+    }
+
+    function formatHucreSuresi(dakika) {
+        if (!dakika || dakika < 0) return '0:00';
+        var saat = Math.floor(dakika / 60);
+        var dk = dakika % 60;
+        return saat + ':' + (dk < 10 ? '0' : '') + dk;
+    }
+
+    function formatCalismaGunu(dakika) {
+        if (!dakika || dakika < 0) return '0,00';
+        return (dakika / 450).toLocaleString('tr-TR', {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2
+        });
+    }
+
+    function escapeHtml(value) {
+        var div = document.createElement('div');
+        div.textContent = value;
+        return div.innerHTML;
+    }
+
+    function modalAc(personelId, gun) {
+        if (piKilitli) { toast('Seçili ay kilitli.'); return; }
+        piSeciliPersonel = personelId;
+        piSeciliGun = gun;
+        var personel = piPersoneller.find(function (p) { return p.personelId === personelId; });
+        var kayit = piKayitlar[personelId + '_' + gun];
+        document.getElementById('piPersonelTarih').textContent =
+            '👤 ' + (personel ? personel.ad + ' ' + personel.soyad : '') + ' — ' + gun + ' ' + document.getElementById('piAyBaslik').textContent;
+        document.getElementById('piBaslangic').value = kayit ? kayit.baslangic : '08:00';
+        document.getElementById('piBitis').value = kayit ? kayit.bitis : '17:00';
+        document.getElementById('piAciklama').value = kayit ? kayit.aciklama || '' : '';
+        document.getElementById('piSil').classList.toggle('d-none', !kayit);
+        guncelleSure();
+        document.getElementById('piModal').classList.add('active');
+    }
+
+    function modalKapat() {
+        document.getElementById('piModal').classList.remove('active');
+    }
+
+    function guncelleSure() {
+        var bas = document.getElementById('piBaslangic').value;
+        var bit = document.getElementById('piBitis').value;
+        var sureEl = document.getElementById('piSure');
+        if (!bas || !bit) { sureEl.textContent = 'Süre: —'; return null; }
+        var b = bas.split(':').map(Number);
+        var e = bit.split(':').map(Number);
+        var dakika = e[0] * 60 + e[1] - (b[0] * 60 + b[1]);
+        if (dakika <= 0) { sureEl.textContent = 'Süre: Geçersiz saat aralığı'; return null; }
+        var saat = Math.floor(dakika / 60);
+        var dk = dakika % 60;
+        sureEl.textContent = 'Süre: ' + saat + ' saat' + (dk ? ' ' + dk + ' dakika' : '');
+        return dakika;
+    }
+
+    async function kayitKaydet() {
+        if (!guncelleSure()) { toast('Bitiş saati başlangıç saatinden sonra olmalıdır.'); return; }
+        var payload = {
+            PersonelId: piSeciliPersonel,
+            Yil: piYil,
+            Ay: piAy,
+            Gun: piSeciliGun,
+            BaslangicSaati: document.getElementById('piBaslangic').value,
+            BitisSaati: document.getElementById('piBitis').value,
+            Aciklama: document.getElementById('piAciklama').value
+        };
+        var yanit = await fetch('/PuantajIsci/Kaydet', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'X-Requested-With': 'XMLHttpRequest' },
+            body: JSON.stringify(payload)
+        });
+        var veri = await yanit.json();
+        if (!yanit.ok || !veri.basarili) { toast(veri.mesaj || 'Kayıt yapılamadı.'); return; }
+        modalKapat();
+        toast(veri.mesaj);
+        yukle();
+    }
+
+    async function kayitSil() {
+        var payload = { PersonelId: piSeciliPersonel, Yil: piYil, Ay: piAy, Gun: piSeciliGun };
+        var yanit = await fetch('/PuantajIsci/Sil', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'X-Requested-With': 'XMLHttpRequest' },
+            body: JSON.stringify(payload)
+        });
+        var veri = await yanit.json();
+        if (!yanit.ok || !veri.basarili) { toast(veri.mesaj || 'Kayıt silinemedi.'); return; }
+        modalKapat();
+        toast(veri.mesaj);
+        yukle();
+    }
+
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') modalKapat();
+    });
+
+    yukle();
+</script>

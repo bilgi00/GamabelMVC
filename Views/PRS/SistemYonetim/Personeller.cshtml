@@ -113,7 +113,6 @@
                             <form method="post" asp-controller="SistemYonetim" asp-action="PersonelDurumGuncelle" class="d-inline">
                                 @Html.AntiForgeryToken()
                                 <input type="hidden" name="perNo" value="@personel.PerNo" />
-                                <input type="hidden" name="aktifMi" value="@(!personel.AktifMi)" />
                                 <input type="hidden" name="arama" value="@Model.Arama" />
                                 <button type="submit" class="btn btn-sm @(personel.AktifMi ? "btn-outline-danger" : "btn-outline-success")">
                                     @(personel.AktifMi ? "Pasife Al" : "Aktifleştir")

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" DoublePass="false"
+        ReportInfo.Created="12/09/2026 00:00:00" ReportInfo.Modified="12/09/2026 00:00:00"
+        ReportInfo.CreatorVersion="2026.2.3" ReportInfo.Version="1.0.0" ReportInfo.Description="İşçi puantaj kayıtları - FastReport A4 Standardı v3.2, A4 yatay">
+  <Dictionary>
+    <TableDataSource Name="Kayitlar" ReferenceName="Data.Kayitlar" DataType="System.Int32" Enabled="true">
+      <Column Name="Personel" DataType="System.String"/>
+      <Column Name="Birim" DataType="System.String"/>
+      <Column Name="Tarih" DataType="System.DateTime"/>
+      <Column Name="Baslangic" DataType="System.String"/>
+      <Column Name="Bitis" DataType="System.String"/>
+      <Column Name="SureSaat" DataType="System.Decimal"/>
+      <Column Name="CalismaGunu" DataType="System.Decimal"/>
+      <Column Name="Aciklama" DataType="System.String"/>
+    </TableDataSource>
+    <Parameter Name="BaslikAdi" DataType="System.String" AsString=""/>
+    <Parameter Name="OlusturanAd" DataType="System.String" AsString=""/>
+    <Parameter Name="TarihUretim" DataType="System.String" AsString=""/>
+    <Parameter Name="Donem" DataType="System.String" AsString=""/>
+    <Parameter Name="BirimAdi" DataType="System.String" AsString=""/>
+    <Parameter Name="KayitSayisi" DataType="System.Int32" AsString=""/>
+    <Parameter Name="SablonSurum" DataType="System.String" AsString=""/>
+    <Parameter Name="Filigran" DataType="System.String" AsString=""/>
+    <Parameter Name="ImzaBirimSorumlusu" DataType="System.String" AsString=""/>
+    <Parameter Name="ImzaBelediyeBaskani" DataType="System.String" AsString=""/>
+    <Total Name="ToplamSaat" Expression="[Kayitlar.SureSaat]" Evaluator="Data1" PrintOn="ReportSummary1"/>
+    <Total Name="ToplamCalismaGunu" Expression="[Kayitlar.CalismaGunu]" Evaluator="Data1" PrintOn="ReportSummary1"/>
+  </Dictionary>
+  <ReportPage Name="Page1" Landscape="true" PaperWidth="297" PaperHeight="210"
+              LeftMargin="10" TopMargin="10" RightMargin="10" BottomMargin="10"
+              Watermark.Font="Arial, 60pt">
+    <PageHeaderBand Name="PageHeader1" Width="1047.06" Height="66.15">
+      <TextObject Name="TxtKurum" Width="500" Height="18.9" Text="GAMABEL YATIRIM LTD"
+                  VertAlign="Center" Font="Arial, 9pt, style=Bold" TextFill.Color="30, 58, 138"/>
+      <TextObject Name="TxtTarih" Left="847.26" Width="199.8" Height="18.9" Text="[TarihUretim]"
+                  HorzAlign="Right" VertAlign="Center" Font="Arial, 7pt"/>
+      <TextObject Name="TxtBaslik" Top="18.9" Width="1047.06" Height="28.35" Text="[BaslikAdi]"
+                  HorzAlign="Center" VertAlign="Center" Font="Arial, 13pt, style=Bold" TextFill.Color="30, 58, 138"/>
+      <TextObject Name="TxtRaporBilgi" Top="47.25" Width="1047.06" Height="18.9" Fill.Color="248, 250, 252"
+                  Text="Dönem: [Donem]    |    Birim: [BirimAdi]    |    Kayıt: [KayitSayisi]"
+                  HorzAlign="Center" VertAlign="Center" Font="Arial, 7.75pt" TextFill.Color="51, 65, 85"/>
+    </PageHeaderBand>
+    <DataBand Name="Data1" Width="1047.06" Height="22.68" CanGrow="true" DataSource="Kayitlar">
+      <DataHeaderBand Name="DataHeader1" Width="1047.06" Height="28.35" RepeatOnEveryPage="true">
+        <TextObject Name="HdrPersonel" Width="150" Height="28.35" Border.Lines="All" Fill.Color="30, 58, 138"
+                    Text="PERSONEL" HorzAlign="Center" VertAlign="Center" Font="Arial, 7pt, style=Bold" TextFill.Color="White"/>
+        <TextObject Name="HdrBirim" Left="150" Width="110" Height="28.35" Border.Lines="All" Fill.Color="30, 58, 138"
+                    Text="BİRİM" HorzAlign="Center" VertAlign="Center" Font="Arial, 7pt, style=Bold" TextFill.Color="White"/>
+        <TextObject Name="HdrTarih" Left="260" Width="85" Height="28.35" Border.Lines="All" Fill.Color="30, 58, 138"
+                    Text="TARİH" HorzAlign="Center" VertAlign="Center" Font="Arial, 7pt, style=Bold" TextFill.Color="White"/>
+        <TextObject Name="HdrBaslangic" Left="345" Width="70" Height="28.35" Border.Lines="All" Fill.Color="30, 58, 138"
+                    Text="BAŞLANGIÇ" HorzAlign="Center" VertAlign="Center" Font="Arial, 7pt, style=Bold" TextFill.Color="White"/>
+        <TextObject Name="HdrBitis" Left="415" Width="70" Height="28.35" Border.Lines="All" Fill.Color="30, 58, 138"
+                    Text="BİTİŞ" HorzAlign="Center" VertAlign="Center" Font="Arial, 7pt, style=Bold" TextFill.Color="White"/>
+        <TextObject Name="HdrSure" Left="485" Width="70" Height="28.35" Border.Lines="All" Fill.Color="30, 58, 138"
+                    Text="SAAT" HorzAlign="Center" VertAlign="Center" Font="Arial, 7pt, style=Bold" TextFill.Color="White"/>
+        <TextObject Name="HdrCalismaGunu" Left="555" Width="75" Height="28.35" Border.Lines="All" Fill.Color="30, 58, 138"
+                    Text="ÇALIŞMA GÜNÜ" HorzAlign="Center" VertAlign="Center" Font="Arial, 7pt, style=Bold" TextFill.Color="White"/>
+        <TextObject Name="HdrAciklama" Left="630" Width="417.06" Height="28.35" Border.Lines="All" Fill.Color="30, 58, 138"
+                    Text="AÇIKLAMA" HorzAlign="Center" VertAlign="Center" Font="Arial, 7pt, style=Bold" TextFill.Color="White"/>
+      </DataHeaderBand>
+      <TextObject Name="ColPersonel" Width="150" Height="22.68" Border.Lines="All" Fill.Color="248, 250, 252"
+                  GrowToBottom="true" Text="[Kayitlar.Personel]" VertAlign="Center" Font="Arial, 7.5pt, style=Bold"/>
+      <TextObject Name="ColBirim" Left="150" Width="110" Height="22.68" Border.Lines="All" GrowToBottom="true"
+                  Text="[Kayitlar.Birim]" VertAlign="Center" Font="Arial, 7.5pt"/>
+      <TextObject Name="ColTarih" Left="260" Width="85" Height="22.68" Border.Lines="All" GrowToBottom="true"
+                  Text="[Kayitlar.Tarih]" Format="Date" Format.Format="dd.MM.yyyy"
+                  HorzAlign="Center" VertAlign="Center" Font="Arial, 7.5pt"/>
+      <TextObject Name="ColBaslangic" Left="345" Width="70" Height="22.68" Border.Lines="All" GrowToBottom="true"
+                  Text="[Kayitlar.Baslangic]" HorzAlign="Center" VertAlign="Center" Font="Arial, 7.5pt"/>
+      <TextObject Name="ColBitis" Left="415" Width="70" Height="22.68" Border.Lines="All" GrowToBottom="true"
+                  Text="[Kayitlar.Bitis]" HorzAlign="Center" VertAlign="Center" Font="Arial, 7.5pt"/>
+      <TextObject Name="ColSure" Left="485" Width="70" Height="22.68" Border.Lines="All" GrowToBottom="true"
+                  Text="[Kayitlar.SureSaat]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="2"
+                  Format.DecimalSeparator="," Format.GroupSeparator="." Format.NegativePattern="1"
+                  HorzAlign="Right" VertAlign="Center" Font="Arial, 7.5pt"/>
+      <TextObject Name="ColCalismaGunu" Left="555" Width="75" Height="22.68" Border.Lines="All" GrowToBottom="true"
+                  Text="[Kayitlar.CalismaGunu]" Format="Number" Format.UseLocale="false" Format.DecimalDigits="2"
+                  Format.DecimalSeparator="," Format.GroupSeparator="." Format.NegativePattern="1"
+                  HorzAlign="Right" VertAlign="Center" Font="Arial, 7.5pt"/>
+      <TextObject Name="ColAciklama" Left="630" Width="417.06" Height="22.68" Border.Lines="All" CanGrow="true"
+                  GrowToBottom="true" Text="[Kayitlar.Aciklama]" VertAlign="Center" WordWrap="true" Font="Arial, 7.5pt"/>
+    </DataBand>
+    <ReportSummaryBand Name="ReportSummary1" Width="1047.06" Height="122" KeepWithData="true">
+      <TextObject Name="TxtToplamArkaPlan" Width="1047.06" Height="22" Border.Lines="All" Fill.Color="233, 238, 248"/>
+      <TextObject Name="TxtToplamSaatEtiket" Left="20" Width="200" Height="22"
+                  Text="TOPLAM SAAT" HorzAlign="Right" VertAlign="Center"
+                  Font="Arial, 8.5pt, style=Bold" TextFill.Color="30, 58, 114"/>
+      <TextObject Name="TxtToplamSaat" Left="220" Width="150" Height="22" Text="[ToplamSaat]"
+                  Format="Number" Format.UseLocale="false" Format.DecimalDigits="2"
+                  Format.DecimalSeparator="," Format.GroupSeparator="." Format.NegativePattern="1"
+                  HorzAlign="Right" VertAlign="Center" Font="Arial, 8.5pt, style=Bold" TextFill.Color="30, 58, 114"/>
+      <TextObject Name="TxtToplamCalismaGunuEtiket" Left="550" Width="250" Height="22"
+                  Text="TOPLAM ÇALIŞMA GÜNÜ" HorzAlign="Right" VertAlign="Center"
+                  Font="Arial, 8.5pt, style=Bold" TextFill.Color="30, 58, 114"/>
+      <TextObject Name="TxtToplamCalismaGunu" Left="800" Width="227.06" Height="22" Text="[ToplamCalismaGunu]"
+                  Format="Number" Format.UseLocale="false" Format.DecimalDigits="2"
+                  Format.DecimalSeparator="," Format.GroupSeparator="." Format.NegativePattern="1"
+                  HorzAlign="Right" VertAlign="Center" Font="Arial, 8.5pt, style=Bold" TextFill.Color="30, 58, 114"/>
+      <TextObject Name="TxtImzaBirimUnvan" Left="60" Top="42" Width="400" Height="14"
+                  Text="BİRİM SORUMLUSU" HorzAlign="Center" Font="Arial, 8.5pt, style=Bold" TextFill.Color="30, 58, 114"/>
+      <TextObject Name="TxtImzaBirimCizgi" Left="60" Top="78" Width="400" Height="19" Border.Lines="Top"
+                  Text="[ImzaBirimSorumlusu]" HorzAlign="Center" VertAlign="Center" Font="Arial, 8pt" TextFill.Color="51, 65, 85"/>
+      <TextObject Name="TxtImzaBasUnvan" Left="587.06" Top="42" Width="400" Height="14"
+                  Text="BELEDİYE BAŞKANI" HorzAlign="Center" Font="Arial, 8.5pt, style=Bold" TextFill.Color="30, 58, 114"/>
+      <TextObject Name="TxtImzaBasCizgi" Left="587.06" Top="78" Width="400" Height="19" Border.Lines="Top"
+                  Text="[ImzaBelediyeBaskani]" HorzAlign="Center" VertAlign="Center" Font="Arial, 8pt" TextFill.Color="51, 65, 85"/>
+    </ReportSummaryBand>
+    <PageFooterBand Name="PageFooter1" Width="1047.06" Height="18.9">
+      <TextObject Name="TxtAltSol" Width="800" Height="18.9" Text="[OlusturanAd] · Şablon v[SablonSurum]"
+                  VertAlign="Center" Font="Arial, 7.75pt" TextFill.Color="100, 116, 139"/>
+      <TextObject Name="TxtSayfa" Left="847.26" Width="199.8" Height="18.9" Text="Sayfa [Page#] / [TotalPages#]"
+                  HorzAlign="Right" VertAlign="Center" Font="Arial, 7.75pt" TextFill.Color="100, 116, 139"/>
+    </PageFooterBand>
+  </ReportPage>
+</Report>

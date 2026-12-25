@@ -209,7 +209,7 @@ public class StokSayimController(
     }
 
             // EXCEL DIŞA AKTAR — Stok sayım raporu .xlsx olarak indirilir.
-            // Excel .frx'ten üretilmez; düzen C#'ta yaşar (FASTREPORT_A4_STANDART.md Bölüm 12).
+            // Excel .frx'ten üretilmez; düzen C#'ta yaşar (docs/fastreport/STANDART.md Bölüm 12).
             // Yetki/kapsam Rapor ile aynıdır: StsAdmin politikası.
             [HttpGet]
             [ResponseCache(NoStore = true, Location = ResponseCacheLocation.None)]

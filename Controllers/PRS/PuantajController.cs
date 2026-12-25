@@ -231,7 +231,10 @@ public class PuantajController : Controller
                 var aktifPersonelIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
                 await using var reader = await personelCmd.ExecuteReaderAsync();
                 while (await reader.ReadAsync())
-                    aktifPersonelIds.Add(Convert.ToString(reader.GetValue(0)) ?? string.Empty);
+                {
+                    var personelId = Convert.ToString(reader.GetValue(0)) ?? string.Empty;
+                    aktifPersonelIds.Add(personelId);
+                }
 
                 if (personelIds.Any(id => !aktifPersonelIds.Contains(id)))
                     return Json(new { basarili = false, mesaj = "Pasif veya bulunamayan personel için puantaj kaydı yapılamaz." });
@@ -240,8 +243,7 @@ public class PuantajController : Controller
             foreach (var izin in izinler)
             {
                 izin.IzinTipi = NormalizePuantajDurumu(izin.IzinTipi);
-                // İzin tipi X ise (çalıştı) kaydı sil — sadece izin günleri DB'de tutulur
-                if (izin.IzinTipi == "X" || string.IsNullOrEmpty(izin.IzinTipi))
+                if (izin.IzinTipi == "X")
                 {
                     await using var delCmd = new MySqlCommand(
                         "DELETE FROM puantaj_izin WHERE personel_id = @pid AND yil = @yil AND ay = @ay AND gun = @gun",
@@ -255,7 +257,6 @@ public class PuantajController : Controller
                 }
                 else
                 {
-                    // UPSERT: varsa güncelle, yoksa ekle
                     await using var upsertCmd = new MySqlCommand(
                         @"INSERT INTO puantaj_izin (personel_id, yil, ay, gun, izin_tipi, aciklama)
                           VALUES (@pid, @yil, @ay, @gun, @tip, @aciklama)

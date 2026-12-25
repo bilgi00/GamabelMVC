@@ -31,11 +31,19 @@ public static class RaporKaydi
 {
     /// <summary>EK MESAİ ÇİZELGESİ — 10 kolon; dikey kullanılabilir alana sığmaz, yalnızca yatay şablon üretilir.</summary>
     public static readonly RaporTanimi Mesai =
-        new("Mesai", "Mesai", new[] { "Mesai" }, "PrsAdmin", null, RaporYonu.Yatay, new[] { RaporYonu.Yatay });
+        new("Mesai", "Mesai", new[] { "Mesai" }, "PrsMenuMesai", null, RaporYonu.Yatay, new[] { RaporYonu.Yatay });
 
     /// <summary>PUANTAJ TAKVİMİ — 36 kolon (AdSoyad, Birim, 30 gün, X/İ/H/Hakediş); yalnızca yatay şablon üretilir.</summary>
     public static readonly RaporTanimi Puantaj =
         new("Puantaj", "Puantaj", new[] { "Puantaj" }, "PrsMenuPuantaj", null, RaporYonu.Yatay, new[] { RaporYonu.Yatay });
+
+    /// <summary>PUANTAJ İŞÇİ — kayıt bazlı liste; yalnızca yatay A4 şablonu kullanır.</summary>
+    public static readonly RaporTanimi PuantajIsci =
+        new("PuantajIsci", "PuantajIsci", new[] { "Kayitlar" }, "PrsMenuPuantaj", null, RaporYonu.Yatay, new[] { RaporYonu.Yatay });
+
+    /// <summary>PUANTAJ İŞÇİ TOPLU — personel bazında saat ve çalışma günü toplamları.</summary>
+    public static readonly RaporTanimi PuantajIsciToplu =
+        new("PuantajIsci", "PuantajIsciToplu", new[] { "PersonelToplamlari" }, "PrsMenuPuantaj", null, RaporYonu.Yatay, new[] { RaporYonu.Yatay });
 
     public static readonly RaporTanimi StokSayim =
         new("StokSayim", "StokSayim", new[] { "Satirlar" }, "StsAdmin", null, RaporYonu.Yatay, new[] { RaporYonu.Yatay });

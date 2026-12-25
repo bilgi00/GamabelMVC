@@ -15,7 +15,7 @@ namespace gamabelmvc.TagHelpers;
 /// </sayfa-baslik>
 ///
 /// - Aksiyon alanı otomatik olarak "no-print" olur (yazdırılan çıktıda görünmez).
-/// - Butonlar Bootstrap btn btn-sm ... sınıflarıyla verilir (bkz. CSS_DESIGN_SYSTEM.md).
+/// - Butonlar Bootstrap btn btn-sm ... sınıflarıyla verilir (bkz. docs/arayuz/CSS_DESIGN_SYSTEM.md).
 /// - İçerik verilmezse sağ blok hiç render edilmez.
 /// </summary>
 [HtmlTargetElement("sayfa-baslik")]

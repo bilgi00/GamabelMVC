@@ -7,7 +7,7 @@ using gamabelmvc.Services.Raporlama;
 
 namespace gamabelmvc.Controllers.PRS;
 
-[Authorize(Policy = "PrsAdmin")]
+[Authorize(Policy = "PrsMenuMesai")]
 public class MesaiController : Controller
 {
     private readonly string _connectionString;
@@ -691,6 +691,7 @@ public class MesaiController : Controller
         return (ds, prm);
     }
 
+    [Authorize(Policy = "PrsAdmin")]
     public async Task<IActionResult> MesaiOdemesi()
     {
         if (string.IsNullOrEmpty(HttpContext.Session.GetString("KullaniciAdi")))
@@ -733,6 +734,7 @@ public class MesaiController : Controller
     }
 
     [HttpGet]
+    [Authorize(Policy = "PrsAdmin")]
     public async Task<IActionResult> GetMesaiOdemeleri(int yil, int ay, string birim, bool hesapla = true)
     {
         if (string.IsNullOrEmpty(HttpContext.Session.GetString("KullaniciAdi")))

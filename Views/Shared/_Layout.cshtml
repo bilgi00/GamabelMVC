@@ -190,7 +190,7 @@
                         var canAccessPersonel = isAdmin || isBirimAmiri || Context.Session.GetString("Menu_Personel") == "1";
                         var canAccessPuantaj = isAdmin || isBirimAmiri || Context.Session.GetString("Menu_Puantaj") == "1";
                         var canAccessRapor = isAdmin || isBirimAmiri || Context.Session.GetString("Menu_Rapor") == "1";
-                        var canAccessMesai = isAdmin;
+                        var canAccessMesai = isAdmin || isBirimAmiri || Context.Session.GetString("Menu_Mesai") == "1";
                         var canAccessTatiller = isAdmin || isBirimAmiri || Context.Session.GetString("Menu_Tatiller") == "1";
                         var canAccessOdemeTalimat = isAdmin || isBirimAmiri || Context.Session.GetString("Menu_OdemeTalimat") == "1";
                         var canAccessFirmaYonetimi = isAdmin || Context.Session.GetString("Menu_FirmaYonetimi") == "1";
@@ -288,6 +288,7 @@
                                             
                                             
                                                 <li><a class="dropdown-item" href="/Puantaj/Index">📊 Puantaj</a></li>
+                                                <li><a class="dropdown-item" href="/PuantajIsci/Index">🛠️ Puantaj İşçi</a></li>
                                             
                                             @if (canAccessMesai || canAccessRapor)
                                             {
@@ -296,6 +297,9 @@
                                                 @if (canAccessMesai)
                                                 {
                                                     <li><a class="dropdown-item" href="/Mesai/Index">📊 Ek Mesai Çizelgesi</a></li>
+                                                }
+                                                @if (isAdmin)
+                                                {
                                                     <li><a class="dropdown-item" href="/Mesai/MesaiOdemesi">💰 Mesai Ödeme</a></li>
                                                 }
                                                 @if (canAccessRapor)

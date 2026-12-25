@@ -315,7 +315,7 @@ public sealed class SistemYonetimController : Controller
 
     [HttpPost]
     [ValidateAntiForgeryToken]
-    public async Task<IActionResult> PersonelDurumGuncelle(string? perNo, bool aktifMi, string? arama)
+    public async Task<IActionResult> PersonelDurumGuncelle(string? perNo, string? arama)
     {
         perNo = perNo?.Trim();
         if (string.IsNullOrWhiteSpace(perNo) || perNo.Length > 50)
@@ -328,26 +328,37 @@ public sealed class SistemYonetimController : Controller
         {
             await using var connection = new MySqlConnection(_connectionString);
             await connection.OpenAsync();
-            await using var command = new MySqlCommand(
-                "UPDATE personeller SET aktif_mi = @aktifMi WHERE per_no = @perNo",
-                connection);
-            command.Parameters.Add("@aktifMi", MySqlDbType.Byte).Value = aktifMi ? (byte)1 : (byte)0;
-            command.Parameters.Add("@perNo", MySqlDbType.VarChar, 50).Value = perNo;
-            var affectedRows = await command.ExecuteNonQueryAsync();
+            await using var transaction = await connection.BeginTransactionAsync();
+            bool aktifMi;
 
-            if (affectedRows == 0)
+            await using (var currentCommand = new MySqlCommand(
+                "SELECT aktif_mi FROM personeller WHERE per_no = @perNo FOR UPDATE",
+                connection,
+                transaction))
             {
-                await using var existsCommand = new MySqlCommand(
-                    "SELECT COUNT(*) FROM personeller WHERE per_no = @perNo",
-                    connection);
-                existsCommand.Parameters.Add("@perNo", MySqlDbType.VarChar, 50).Value = perNo;
-                if (Convert.ToInt32(await existsCommand.ExecuteScalarAsync()) == 0)
+                currentCommand.Parameters.Add("@perNo", MySqlDbType.VarChar, 50).Value = perNo;
+                var currentValue = await currentCommand.ExecuteScalarAsync();
+                if (currentValue is null)
                 {
+                    await transaction.RollbackAsync();
                     TempData["Hata"] = "Durumu güncellenecek personel bulunamadı.";
                     return RedirectToAction(nameof(Personeller), new { arama });
                 }
+
+                aktifMi = currentValue == DBNull.Value || !Convert.ToBoolean(currentValue);
             }
 
+            await using (var updateCommand = new MySqlCommand(
+                "UPDATE personeller SET aktif_mi = @aktifMi WHERE per_no = @perNo",
+                connection,
+                transaction))
+            {
+                updateCommand.Parameters.Add("@aktifMi", MySqlDbType.Byte).Value = aktifMi ? (byte)1 : (byte)0;
+                updateCommand.Parameters.Add("@perNo", MySqlDbType.VarChar, 50).Value = perNo;
+                await updateCommand.ExecuteNonQueryAsync();
+            }
+
+            await transaction.CommitAsync();
             TempData["Basari"] = $"{perNo} numaralı personel {(aktifMi ? "aktif" : "pasif")} duruma alındı.";
         }
         catch (Exception ex)

@@ -303,7 +303,7 @@ mysql -u root -p gamabel_mvc < backup_20260525.sql
 ## 🌐 Üretim Deployment
 
 Birleşik PRS API'sinin rota ve JSON sözleşmesi ile JWT yapılandırması için
-[PRS_API.md](./PRS_API.md) dosyasına bakın. Salt-okunur API kurulumu veritabanı
+[PRS_API.md./PRS_API.mdPRS_API.md dosyasına bakın. Salt-okunur API kurulumu veritabanı
 migrasyonu çalıştırmaz.
 
 ### Linux Server (Önerilir)

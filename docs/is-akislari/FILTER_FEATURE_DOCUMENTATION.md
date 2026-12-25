@@ -2,11 +2,11 @@
 
 **Kapsam:** STS → Sevkiyat → Sevk Bekleyen Eksikler listesindeki Bölüm / Firma / Grup filtreleri
 **Durum:** Güncel (12 Ekim 2026 itibarıyla kodla doğrulandı)
-**İlgili CSS sistemi:** [CSS_DESIGN_SYSTEM.md](CSS_DESIGN_SYSTEM.md)
+**İlgili CSS sistemi:** [CSS_DESIGN_SYSTEM.md](../arayuz/CSS_DESIGN_SYSTEM.md)
 
 > Bu dosya yalnızca filtre sistemini anlatır. Genel değişiklik geçmişi için
-> [IMPLEMENTATION_SUMMARY_TR.md](IMPLEMENTATION_SUMMARY_TR.md), teknik yapı için
-> [TECHNICAL_DOCUMENTATION.md](TECHNICAL_DOCUMENTATION.md) dosyalarına bakın.
+> [IMPLEMENTATION_SUMMARY_TR.md](../arsiv/IMPLEMENTATION_SUMMARY_TR.md), teknik yapı için
+> [TECHNICAL_DOCUMENTATION.md](../TECHNICAL_DOCUMENTATION.md) dosyalarına bakın.
 
 ---
 

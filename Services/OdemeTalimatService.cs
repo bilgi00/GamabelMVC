@@ -1,4 +1,5 @@
 using System.Text.Json;
+using System.Globalization;
 using MySqlConnector;
 using gamabelmvc.Models.PRS;
 
@@ -49,7 +50,7 @@ public class OdemeTalimatService
                      t.toplam_tutar, t.toplam_adet, t.hazirlayan_kullanici
               FROM prs_ot_talimatlar t
               LEFT JOIN prs_ot_bankalar b ON b.id = t.banka_id
-              ORDER BY t.tarih DESC LIMIT @limit",
+              ORDER BY t.id DESC LIMIT @limit",
             connection);
         cmd.Parameters.AddWithValue("@limit", limit);
         await using var reader = await cmd.ExecuteReaderAsync();
@@ -681,7 +682,8 @@ public async Task<List<OtFaturaViewModel>> GetTumAcikFaturalarWithFirmaAsync()
         OtTalimat geciciTalimat,
         List<int> secilenFaturaIdleri,
         int batchId = 0,
-        int? taslakId = null)
+        int? taslakId = null,
+        ManuelTalimatModel? manuelTalimat = null)
     {
         if (geciciTalimat == null)
             throw new InvalidOperationException("Geçersiz talimat verisi.");
@@ -777,6 +779,19 @@ public async Task<List<OtFaturaViewModel>> GetTumAcikFaturalarWithFirmaAsync()
             await talimatEkleCmd.ExecuteNonQueryAsync();
             var talimatId = (int)talimatEkleCmd.LastInsertedId;
 
+            int? manuelBatchId = null;
+            if (manuelTalimat?.Satirlar?.Count > 0)
+            {
+                var manuelBatchCmd = new MySqlCommand(
+                    @"INSERT INTO prs_ot_import_batchlari (dosya_adi, yukleme_tarihi, satir_sayisi)
+                      VALUES (@dosyaAdi, NOW(), @satirSayisi)",
+                    connection, tx);
+                manuelBatchCmd.Parameters.AddWithValue("@dosyaAdi", $"Manuel Talimat - {talimatNo}");
+                manuelBatchCmd.Parameters.AddWithValue("@satirSayisi", manuelTalimat.Satirlar.Count);
+                await manuelBatchCmd.ExecuteNonQueryAsync();
+                manuelBatchId = (int)manuelBatchCmd.LastInsertedId;
+            }
+
             foreach (var satir in geciciTalimat.Satirlar)
             {
                 var satirEkleCmd = new MySqlCommand(
@@ -790,22 +805,62 @@ public async Task<List<OtFaturaViewModel>> GetTumAcikFaturalarWithFirmaAsync()
                 await satirEkleCmd.ExecuteNonQueryAsync();
                 var satirId = (int)satirEkleCmd.LastInsertedId;
 
-                var ilgiliFaturaIds = satir.AcikFaturaIdleri?.Any() == true
-                    ? satir.AcikFaturaIdleri
-                    : faturalar.Where(f => f.CariKart == satir.FirmaOdemeIsmi).Select(f => f.Id).ToList();
+                var ilgiliFaturaIds = new List<int>();
+                if (manuelBatchId.HasValue)
+                {
+                    var manuelSatirlar = manuelTalimat!.Satirlar
+                        .Where(s => s.FirmaId == satir.FirmaId)
+                        .ToList();
+
+                    var cariIsmiCmd = new MySqlCommand(
+                        "SELECT cari_ismi FROM prs_ot_firmalar WHERE id = @firmaId",
+                        connection, tx);
+                    cariIsmiCmd.Parameters.AddWithValue("@firmaId", satir.FirmaId);
+                    var cariIsmi = Convert.ToString(await cariIsmiCmd.ExecuteScalarAsync());
+                    if (string.IsNullOrWhiteSpace(cariIsmi))
+                        throw new InvalidOperationException("Manuel talimat firması bulunamadı.");
+
+                    foreach (var manuelSatir in manuelSatirlar)
+                    {
+                        var tutarText = (manuelSatir.Tutar ?? string.Empty).Replace(',', '.');
+                        if (!decimal.TryParse(tutarText, NumberStyles.AllowDecimalPoint, CultureInfo.InvariantCulture, out var tutar))
+                            throw new InvalidOperationException("Manuel talimat tutarı geçersiz.");
+
+                        var faturaEkleCmd = new MySqlCommand(
+                            @"INSERT INTO prs_ot_acik_faturalar
+                              (cari_kart, fatura_no, bakiye, odemeye_dahil_edildi, odeme_durumu, import_batch_id)
+                              VALUES (@cariKart, @faturaNo, @bakiye, 1, 'odendi', @batchId)",
+                            connection, tx);
+                        faturaEkleCmd.Parameters.AddWithValue("@cariKart", cariIsmi);
+                        faturaEkleCmd.Parameters.AddWithValue("@faturaNo", manuelSatir.FaturaAdi.Trim());
+                        faturaEkleCmd.Parameters.AddWithValue("@bakiye", tutar);
+                        faturaEkleCmd.Parameters.AddWithValue("@batchId", manuelBatchId.Value);
+                        await faturaEkleCmd.ExecuteNonQueryAsync();
+                        ilgiliFaturaIds.Add((int)faturaEkleCmd.LastInsertedId);
+                    }
+                }
+                else
+                {
+                    ilgiliFaturaIds = satir.AcikFaturaIdleri?.Any() == true
+                        ? satir.AcikFaturaIdleri
+                        : faturalar.Where(f => f.CariKart == satir.FirmaOdemeIsmi).Select(f => f.Id).ToList();
+                }
 
                 foreach (var faturaId in ilgiliFaturaIds)
                 {
-                    var fatura = faturalar.FirstOrDefault(f => f.Id == faturaId);
-                    if (fatura == null)
-                        continue;
-
                     var iliskiCmd = new MySqlCommand(
                         "INSERT INTO prs_ot_talimat_satiri_faturalari (talimat_satiri_id, acik_fatura_id) VALUES (@sid, @afid)",
                         connection, tx);
                     iliskiCmd.Parameters.AddWithValue("@sid", satirId);
-                    iliskiCmd.Parameters.AddWithValue("@afid", fatura.Id);
+                    iliskiCmd.Parameters.AddWithValue("@afid", faturaId);
                     await iliskiCmd.ExecuteNonQueryAsync();
+
+                    if (manuelBatchId.HasValue)
+                        continue;
+
+                    var fatura = faturalar.FirstOrDefault(f => f.Id == faturaId);
+                    if (fatura == null)
+                        continue;
 
                     string updateSql;
                     if (batchId > 0)

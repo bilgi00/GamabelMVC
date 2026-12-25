@@ -412,7 +412,8 @@ public class OdemeTalimatController : Controller
             var kaydedilenTalimat = await _talimatService.TalimatKaydetAsync(
                 geciciTalimat,
                 new List<int>(),
-                taslakId: model.TaslakId);
+                taslakId: model.TaslakId,
+                manuelTalimat: model);
             if (kaydedilenTalimat == null)
                 throw new InvalidOperationException("Talimat kaydedilemedi.");
 

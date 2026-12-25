@@ -9,7 +9,7 @@
 
 ### 1️⃣ **RaporStsController - Güvenlik Kontrol Ekleme**
 
-**Dosya:** [`Controllers/STS/RaporStsController.cs`](Controllers/STS/RaporStsController.cs)
+**Dosya:** [`Controllers/STS/RaporStsController.cs`](../../Controllers/STS/RaporStsController.cs)
 
 #### Değişiklik Detayları:
 
@@ -38,7 +38,7 @@ if (rol != "DepoSorumlusu" && rol != "Admin")
 
 ### 2️⃣ **SQL Migration - Veritabanı Şeması Güncelleme**
 
-**Dosya:** [`sql/migration_add_ara_rol_yetkileri.sql`](sql/migration_add_ara_rol_yetkileri.sql)
+**Dosya:** [`sql/migration_add_ara_rol_yetkileri.sql`](../../sql/migration_add_ara_rol_yetkileri.sql)
 
 #### Yeni Alan:
 ```sql
@@ -143,7 +143,7 @@ dotnet publish -c Release
 
 ### 3️⃣ **SevkiyatGecmisi.cshtml - Onaylama Fonksiyonu**
 
-**Dosya:** [`Views/STS/Sevkiyat/SevkiyatGecmisi.cshtml`](Views/STS/Sevkiyat/SevkiyatGecmisi.cshtml)
+**Dosya:** [`Views/STS/Sevkiyat/SevkiyatGecmisi.cshtml`](../../Views/STS/Sevkiyat/SevkiyatGecmisi.cshtml)
 
 **Yapılan İşlem:**
 - DepoSorumlusu'na sevkiyat geçmişinden doğrudan onaylama/reddetme yetkisi eklendi
@@ -157,7 +157,7 @@ dotnet publish -c Release
 
 ### 4️⃣ **SubeOnay.cshtml - Sayfa Yeniden Tasarımı**
 
-**Dosya:** [`Views/STS/Sevkiyat/SubeOnay.cshtml`](Views/STS/Sevkiyat/SubeOnay.cshtml)
+**Dosya:** [`Views/STS/Sevkiyat/SubeOnay.cshtml`](../../Views/STS/Sevkiyat/SubeOnay.cshtml)
 
 **Yapılan Değişiklikler:**
 
@@ -181,7 +181,7 @@ dotnet publish -c Release
 
 ### 5️⃣ **SevkiyatController.SubeOnay() - Erişim ve Filtreleme Kontrol**
 
-**Dosya:** [`Controllers/STS/SevkiyatController.cs`](Controllers/STS/SevkiyatController.cs) (Satır 610-700)
+**Dosya:** [`Controllers/STS/SevkiyatController.cs`](../../Controllers/STS/SevkiyatController.cs) (Satır 610-700)
 
 **Yapılan Değişiklikler:**
 
@@ -215,7 +215,7 @@ dotnet publish -c Release
 
 ### 6️⃣ **_Layout.cshtml - Menü Güncellemesi**
 
-**Dosya:** [`Views/Shared/_Layout.cshtml`](Views/Shared/_Layout.cshtml) (Satır 44-50)
+**Dosya:** [`Views/Shared/_Layout.cshtml`](../../Views/Shared/_Layout.cshtml) (Satır 44-50)
 
 **Yapılan Değişiklik:**
 - DepoSorumlusu menü bloğuna "✓ Şube Onay" linki eklendi

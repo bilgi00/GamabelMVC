@@ -64,7 +64,7 @@ Program.cs                # Servis kayıtları ve HTTP pipeline
 - `SubePersoneli`: kendi şubesinin eksik kayıtları ve şube onay akışı
 - `DepoSorumlusu`: merkezi sevkiyat, sipariş ve onay işlemleri
 - `Admin`: tüm STS işlemleri, sistem yönetimi ve veritabanı araçları
-Yetkilendirme ayrıntıları için [ROL_VE_YETKILENDIRME_RAPORU.md](ROL_VE_YETKILENDIRME_RAPORU.md) ve [DEPO_SORUMLUSU_ROL_DEGISIKLIK_OZETI.md](DEPO_SORUMLUSU_ROL_DEGISIKLIK_OZETI.md) dosyalarına bakın.
+Yetkilendirme ayrıntıları için [ROL_VE_YETKILENDIRME_RAPORU.md](docs/guvenlik/ROL_VE_YETKILENDIRME_RAPORU.md) ve [DEPO_SORUMLUSU_ROL_DEGISIKLIK_OZETI.md](docs/guvenlik/DEPO_SORUMLUSU_ROL_DEGISIKLIK_OZETI.md) dosyalarına bakın.
 
 ## Gereksinimler
 - .NET SDK 9.0+
@@ -80,7 +80,7 @@ mysql -u root -p < sql/sqltasarim.sql
 mysql -u root -p < sql/sqltasarim_sts.sql
 ```
 
-2. İhtiyaca göre migration betiklerini tarihsel sırayla uygulayın. Güncel migration listesi için [sql](sql) klasörünü ve [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) dosyasını kontrol edin.
+2. İhtiyaca göre migration betiklerini tarihsel sırayla uygulayın. Güncel migration listesi için [sql](sql) klasörünü ve [DEPLOYMENT_GUIDE.md](docs/DEPLOYMENT_GUIDE.md) dosyasını kontrol edin.
 3. Bağlantı ve SMTP bilgilerini `appsettings.Development.json`, User Secrets veya ortam değişkenleriyle sağlayın. Gerçek parola ve SMTP sırlarını kaynak koda yazmayın.
 
 4. Paketleri yükleyip uygulamayı başlatın:
@@ -141,7 +141,7 @@ Get-Process gamabelmvc -ErrorAction SilentlyContinue | Stop-Process -Force
 .\source-backup.ps1
 ```
 
-Üretim dağıtımı, migration sırası, IIS/Linux seçenekleri ve geri dönüş prosedürü için [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) dosyasını kullanın.
+Üretim dağıtımı, migration sırası, IIS/Linux seçenekleri ve geri dönüş prosedürü için [DEPLOYMENT_GUIDE.md](docs/DEPLOYMENT_GUIDE.md) dosyasını kullanın.
 ## Güvenlik ve Üretim Öncesi Kontrol
 
 Bu uygulamada parametrik SQL sorguları, rol kontrolleri, BCrypt desteği, soft-delete ve hareket logları bulunmaktadır. Buna rağmen üretim öncesi aşağıdaki konular kapatılmalıdır:
@@ -151,7 +151,7 @@ Bu uygulamada parametrik SQL sorguları, rol kontrolleri, BCrypt desteği, soft-
 - `Html.Raw` kullanımları ve hata mesajlarının dışarı sızması denetlenmelidir.
 - Session tabanlı yetkilendirme zaman içinde `[Authorize]` ve merkezi policy yapısına taşınmalıdır.
 
-Detaylı bulgular için [PROJECT_ANALYSIS_TR.md](PROJECT_ANALYSIS_TR.md), açık teknik borçlar için [sorunlar.md](sorunlar.md) dosyasına bakın.
+Detaylı bulgular için [PROJECT_ANALYSIS_TR.md](docs/arsiv/PROJECT_ANALYSIS_TR.md), açık teknik borçlar için [sorunlar.md](docs/sorunlar.md) dosyasına bakın.
 ## Test Durumu
 
 Projede otomatik unit, integration ve E2E test paketi bulunmamaktadır. `package.json` içindeki test komutu yalnızca placeholder'dır. Bu nedenle release doğrulaması şu an build ve manuel senaryolara dayanır.
@@ -161,20 +161,20 @@ Minimum doğrulama:
 dotnet build
 ```
 
-Hızlı mesai senaryosu için [HIZLI_MESAI_GIRISI_KILAVUZ.md](HIZLI_MESAI_GIRISI_KILAVUZ.md), sevkiyat senaryosu için [FASE_2_SEVKIYAT_YONETIMI_TR.md](FASE_2_SEVKIYAT_YONETIMI_TR.md) kullanılmalıdır.
+Hızlı mesai senaryosu için [HIZLI_MESAI_GIRISI_KILAVUZ.md](docs/is-akislari/HIZLI_MESAI_GIRISI_KILAVUZ.md), sevkiyat senaryosu için [FASE_2_SEVKIYAT_YONETIMI_TR.md](docs/is-akislari/FASE_2_SEVKIYAT_YONETIMI_TR.md) kullanılmalıdır.
 
 ## Dokümantasyon Haritası
 | Dosya | İçerik |
 |---|---|
-| [CHANGELOG_TR.md](CHANGELOG_TR.md) | Sürümler ve son değişiklikler |
-| [TECHNICAL_DOCUMENTATION.md](TECHNICAL_DOCUMENTATION.md) | Mimari, modüller ve veritabanı |
-| [IMPLEMENTATION_SUMMARY_TR.md](IMPLEMENTATION_SUMMARY_TR.md) | Uygulama değişikliklerinin ayrıntıları |
-| [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) | Kurulum, migration, yayınlama ve rollback |
-| [CSS_DESIGN_SYSTEM.md](CSS_DESIGN_SYSTEM.md) | CSS dosyaları ve arayüz standartları |
-| [FILTER_FEATURE_DOCUMENTATION.md](FILTER_FEATURE_DOCUMENTATION.md) | Sevkiyat filtreleri ve session davranışı |
-| [fastreport.md](fastreport.md) | FastReport entegrasyonu ve sorun giderme |
-| [ödememail.md](%C3%B6dememail.md) | Ödeme talimatı e-posta kuyruğu notları |
-| [sorunlar.md](sorunlar.md) | Açık uyarılar ve teknik borçlar |
+| [CHANGELOG_TR.md](docs/CHANGELOG_TR.md) | Sürümler ve son değişiklikler |
+| [TECHNICAL_DOCUMENTATION.md](docs/TECHNICAL_DOCUMENTATION.md) | Mimari, modüller ve veritabanı |
+| [IMPLEMENTATION_SUMMARY_TR.md](docs/arsiv/IMPLEMENTATION_SUMMARY_TR.md) | Uygulama değişikliklerinin ayrıntıları |
+| [DEPLOYMENT_GUIDE.md](docs/DEPLOYMENT_GUIDE.md) | Kurulum, migration, yayınlama ve rollback |
+| [CSS_DESIGN_SYSTEM.md](docs/arayuz/CSS_DESIGN_SYSTEM.md) | CSS dosyaları ve arayüz standartları |
+| [FILTER_FEATURE_DOCUMENTATION.md](docs/is-akislari/FILTER_FEATURE_DOCUMENTATION.md) | Sevkiyat filtreleri ve session davranışı |
+| [fastreport.md](docs/fastreport/CALISMA_NOTLARI.md) | FastReport entegrasyonu ve sorun giderme |
+| [ödememail.md](docs/is-akislari/ödememail.md) | Ödeme talimatı e-posta kuyruğu notları |
+| [sorunlar.md](docs/sorunlar.md) | Açık uyarılar ve teknik borçlar |
 ## Öncelikli 5 Öneri
 
 1. **Sırlar ve kimlik bilgileri:** Bağlantı/SMTP sırlarını derhal döndürün; User Secrets, ortam değişkeni veya secret manager kullanın.
@@ -250,7 +250,7 @@ Gamabel MVC, iki ana alan içeren ASP.NET Core 9.0 uygulamasıdır:
 - ✅ Excel/PDF export: Çalışıyor
 - ✅ Üretimde aktif: 38 dosya FTP ile dağıtıldı
 
-**Kapsamlı Dokümantasyon**: [MESAI_ODEME_FEATURE_DOCUMENTATION.md](MESAI_ODEME_FEATURE_DOCUMENTATION.md)
+**Özellik özeti**: [CHANGELOG_TR.md](docs/CHANGELOG_TR.md) içinde Mesai Ödeme modülü bölümüne bakın.
 
 ## 🆕 7 Temmuz 2026 Güncellemesi - Admin Veri Operasyonları
 
@@ -379,14 +379,21 @@ gamabelmvc/
 │   └── DbConnectionFactory.cs
 ├── wwwroot/
 ├── sql/
-└── 📄 Dokümantasyon Dosyaları:
-    ├── README.md (bu dosya)
-    ├── TECHNICAL_DOCUMENTATION.md ✨ YENİ
-    ├── IMPLEMENTATION_SUMMARY_TR.md
-    ├── FILTER_FEATURE_DOCUMENTATION.md
-    ├── PROJECT_ANALYSIS_TR.md
-    ├── HIZLI_MESAI_GIRISI_KILAVUZ.md
-    └── DEPLOYMENT_GUIDE.md
+├── AGENTS.md                 # Repository instructions and documentation map
+├── README.md                 # This file
+├── FASTREPORT_A4_STANDART.md # FastReport standardı için giriş noktası
+└── docs/
+    ├── TECHNICAL_DOCUMENTATION.md
+    ├── DEPLOYMENT_GUIDE.md
+    ├── PRS_API.md
+    ├── CHANGELOG_TR.md
+    ├── sorunlar.md
+    ├── iyilestirme.md
+    ├── guvenlik/
+    ├── arayuz/
+    ├── is-akislari/
+    ├── fastreport/
+    └── arsiv/
 ```
 
 ## ⚙️ Canlı Çalıştırma

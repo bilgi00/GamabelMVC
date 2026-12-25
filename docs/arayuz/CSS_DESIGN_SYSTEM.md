@@ -223,4 +223,4 @@ Hâlâ yoğun inline stil / karmaşık JS içeren 4 büyük view:
 
 ---
 **Sürüm:** 1.1 (tek dosya yapısı gerçeğiyle güncellendi)
-**İlgili:** [FILTER_FEATURE_DOCUMENTATION.md](FILTER_FEATURE_DOCUMENTATION.md) · [IMPLEMENTATION_SUMMARY_TR.md](IMPLEMENTATION_SUMMARY_TR.md)
+**İlgili:** [FILTER_FEATURE_DOCUMENTATION.md](../is-akislari/FILTER_FEATURE_DOCUMENTATION.md) · [IMPLEMENTATION_SUMMARY_TR.md](../arsiv/IMPLEMENTATION_SUMMARY_TR.md)

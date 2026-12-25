@@ -79,7 +79,7 @@ Services/
 | **Timestamp eksikliği** | Çoğu tablo | 🟡 Orta | CreatedAt, UpdatedAt kolonları yok |
 | **Default değer yok** | `AktifMi` columns | 🟡 Orta | `DEFAULT TRUE` konulmalı |
 
-**Dosya:** [sqltasarim.sql](sql/sqltasarim.sql), [sqltasarim_sts.sql](sql/sqltasarim_sts.sql)
+**Dosya:** [sqltasarim.sql](../../sql/sqltasarim.sql), [sqltasarim_sts.sql](../../sql/sqltasarim_sts.sql)
 
 **Risk Seviyesi:** 🔴 YÜKSEK
 - **Tavsiye:** Migration script ile:
@@ -405,7 +405,7 @@ var query = @"
     WHERE ...";
 ```
 
-**Dosyalar:** [SevkiyatController.cs](Controllers/STS/SevkiyatController.cs):60-90
+**Dosyalar:** [SevkiyatController.cs](../../Controllers/STS/SevkiyatController.cs):60-90
 
 **Risk Seviyesi:** 🟡 ORTA
 - **İmpact:** ~300ms → ~50ms (6x hızlanma)
@@ -431,7 +431,7 @@ CREATE INDEX idx_person_date ON mesai_kayitlari(personel_id, tarih);
 ```
 
 **Risk Seviyesi:** 🟡 ORTA
-- **Tavsiye:** [mesai_kayitlari_setup.sql](sql/mesai_kayitlari_setup.sql) güncelle
+- **Tavsiye:** [mesai_kayitlari_setup.sql](../../sql/mesai_kayitlari_setup.sql) güncelle
 
 ### 5.3 Large Data Transfers
 
@@ -461,7 +461,7 @@ cmd.Parameters.AddWithValue("@Take", PageSize);
 ```
 
 **Risk Seviyesi:** 🟡 ORTA
-- **Dosya:** [RaporController.cs](Controllers/STS/RaporController.cs)
+- **Dosya:** [RaporController.cs](../../Controllers/STS/RaporController.cs)
 
 ### 5.4 Inefficient LINQ/SQL
 
@@ -641,7 +641,7 @@ while (await reader.ReadAsync())
 return View(kayitlar);
 ```
 
-**Bulundu:** [RaporController.cs](Controllers/STS/RaporController.cs), [MesaiController.cs](Controllers/PRS/MesaiController.cs)
+**Bulundu:** [RaporController.cs](../../Controllers/STS/RaporController.cs), [MesaiController.cs](../../Controllers/PRS/MesaiController.cs)
 
 **Risk Seviyesi:** 🔴 YÜKSEK
 - **İmpact:** Timeout, bellek tükenmesi, yavaş loading
@@ -1239,7 +1239,7 @@ string connString = builder.Configuration.GetConnectionString("MyConnection");
 
 **Mevcut:** ✅ PowerShell script var
 
-[deploy.ps1](deploy.ps1) - Otomatik deployment
+[deploy.ps1](../../deploy.ps1) - Otomatik deployment
 
 Ama:
 - ⚠️ Database migration script çalışmıyor

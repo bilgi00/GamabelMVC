@@ -67,7 +67,7 @@ Do not use the test password in production.
 
 ## Request examples
 
-The [HTTP request collection](./prs-api.http) contains examples for the routes.
+The [HTTP request collection](../prs-api.http) contains examples for the routes.
 Set `PRS_API_USERNAME` and `PRS_API_PASSWORD` in the local process environment
 to try login without saving credentials in the repository. The protected
 examples use a token copied from a successful login.

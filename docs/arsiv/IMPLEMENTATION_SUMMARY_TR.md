@@ -6,8 +6,8 @@
 
 > **Not (12 Ekim 2026):** Eski sürümdeki kronolojik uzun anlatılar (aynı özelliğin
 > farklı tarihlerde tekrar anlatımı, kod satır numarası özetleri) kısaltıldı;
-> yinelenen Sevkiyat filtre anlatımı [FILTER_FEATURE_DOCUMENTATION.md](FILTER_FEATURE_DOCUMENTATION.md)'e,
-> CSS mimarisi [CSS_DESIGN_SYSTEM.md](CSS_DESIGN_SYSTEM.md)'e taşındı.
+> yinelenen Sevkiyat filtre anlatımı [FILTER_FEATURE_DOCUMENTATION.md](../is-akislari/FILTER_FEATURE_DOCUMENTATION.md)'e,
+> CSS mimarisi [CSS_DESIGN_SYSTEM.md](../arayuz/CSS_DESIGN_SYSTEM.md)'e taşındı.
 
 ---
 
@@ -21,12 +21,12 @@
 - PDF raporunda “Hastalık” sayacı “Ö (ödeneksiz izin)” olarak değiştirilmiş ve imza alanı Birim Sorumlusu ile sınırlandırılmıştır.
 - **PT - Part Time**, günlük durum seçeneklerine eklenmiştir; günleri `İ` sayacına dahil edilir ve hakedişten düşülür.
 - Tasarım zamanı derlemesinde Git commit bilgisi komutu çalıştırılmaz; `System.Security.Cryptography.Pkcs` proje bağımlılıklarına eklenmiştir.
-- Ayrıntılar: [SAYFA_GUVENLIK_KURALLARI.md](SAYFA_GUVENLIK_KURALLARI.md) ve uygulama içi Dokümantasyon sayfası.
+- Ayrıntılar: [SAYFA_GUVENLIK_KURALLARI.md](../guvenlik/SAYFA_GUVENLIK_KURALLARI.md) ve uygulama içi Dokümantasyon sayfası.
 
 ### PRS Mesai → FastReport A4 Rapor Standardı (v3)
 
 **Değişen yaklaşım:** Sayfadan serbest kaydetme/excel/pdf üretimi kaldırıldı;
-tüm çıktılar tek standarta bağlandı ([FASTREPORT_A4_STANDART.md](FASTREPORT_A4_STANDART.md)).
+tüm çıktılar tek standarta bağlandı ([FASTREPORT_A4_STANDART.md](../fastreport/STANDART.md).
 
 - **Yeni uçlar:** `GET /Mesai/Rapor` (önizleme) ve `GET /Mesai/RaporPdf` (PDF indir)
 - **Yeni şablon:** `Reports/Mesai/Mesai.Yatay.frx` — DoublePass, sürüm parametresi,
@@ -50,12 +50,12 @@ tüm çıktılar tek standarta bağlandı ([FASTREPORT_A4_STANDART.md](FASTREPOR
 
 | Tarih | Başlık | Özet | Ayrıntı |
 |---|---|---|---|
-| 23 Eki 2026 | Oturum + Puantaj güncellemeleri | Modüle uygun oturum süresi dolum yönlendirmesi; Puantaj durum kodu normalizasyonu, `İ`/`Ö` sayaçları, hakediş ve rapor imza güncellemesi; PT durumu | Yukarıdaki güncel durum; [SAYFA_GUVENLIK_KURALLARI.md](SAYFA_GUVENLIK_KURALLARI.md) |
+| 23 Eki 2026 | Oturum + Puantaj güncellemeleri | Modüle uygun oturum süresi dolum yönlendirmesi; Puantaj durum kodu normalizasyonu, `İ`/`Ö` sayaçları, hakediş ve rapor imza güncellemesi; PT durumu | Yukarıdaki güncel durum; [SAYFA_GUVENLIK_KURALLARI.md](../guvenlik/SAYFA_GUVENLIK_KURALLARI.md) |
 | 10 Tem 2026 | Mesai PDF akışı + kayıt/giriş düzeltmeleri | `printBirimPdf`/`printPersonelPdf` ile sayfa içi yazdırma; `aktif_mi=1` ile kayıt sonrası giriş sorunu çözüldü | Bu akış 12 Eki'de **kaldırıldı**; yerine FastReport standardı geldi (yukarıda). Giriş düzeltmesi hâlâ geçerli. |
-| 25 May 2026 | CSS standardizasyonu + yapı modülerleştirme | Controllers/Models/Views `PRS`/`STS` alt klasörlerine ayrıldı; `site.css` tek dosyada 7 bölüme organize edildi | [CSS_DESIGN_SYSTEM.md](CSS_DESIGN_SYSTEM.md) |
-| 25 May 2026 | Sevkiyat filtre formu taşınması | Filtreler `Index`'ten `SevkBekleyenEksikler`'e taşındı | [FILTER_FEATURE_DOCUMENTATION.md](FILTER_FEATURE_DOCUMENTATION.md) |
-| 14 May 2026 | Grup filtresi + Dashboard UI | Sevkiyata Grup filtresi (dropdown+sütun+session); dashboard butonları ortalandı, kartlar kompaktlaştı | [FILTER_FEATURE_DOCUMENTATION.md](FILTER_FEATURE_DOCUMENTATION.md) |
-| 12 May 2026 | Sevkiyat filtre revizyonu | "Listele" metni; dropdown varsayılan seçim; onaylı kayıtlar listeden çıkarıldı | [FILTER_FEATURE_DOCUMENTATION.md](FILTER_FEATURE_DOCUMENTATION.md) |
+| 25 May 2026 | CSS standardizasyonu + yapı modülerleştirme | Controllers/Models/Views `PRS`/`STS` alt klasörlerine ayrıldı; `site.css` tek dosyada 7 bölüme organize edildi | [CSS_DESIGN_SYSTEM.md](../arayuz/CSS_DESIGN_SYSTEM.md) |
+| 25 May 2026 | Sevkiyat filtre formu taşınması | Filtreler `Index`'ten `SevkBekleyenEksikler`'e taşındı | [FILTER_FEATURE_DOCUMENTATION.md](../is-akislari/FILTER_FEATURE_DOCUMENTATION.md) |
+| 14 May 2026 | Grup filtresi + Dashboard UI | Sevkiyata Grup filtresi (dropdown+sütun+session); dashboard butonları ortalandı, kartlar kompaktlaştı | [FILTER_FEATURE_DOCUMENTATION.md](../is-akislari/FILTER_FEATURE_DOCUMENTATION.md) |
+| 12 May 2026 | Sevkiyat filtre revizyonu | "Listele" metni; dropdown varsayılan seçim; onaylı kayıtlar listeden çıkarıldı | [FILTER_FEATURE_DOCUMENTATION.md](../is-akislari/FILTER_FEATURE_DOCUMENTATION.md) |
 | 5–6 Haz 2026 | Admin yedekleme/geri yükleme + ürün toplu yükleme | Tablo seçmeli yedekleme; Excel ön izleme + uygula akışı; barkod çakışmalarında yumuşak hata | (Bu dosyanın eski geniş sürümünden kısaltıldı; ayrıntı git geçmişinde) |
 
 ### 5–6 Haziran 2026 ayrıntı özeti
@@ -99,7 +99,7 @@ tüm çıktılar tek standarta bağlandı ([FASTREPORT_A4_STANDART.md](FASTREPOR
 ---
 
 **Sürüm:** 2.2 (23 Ekim 2026 — oturum ve Puantaj güncellemeleri)
-**İlgili dosyalar:** [FASTREPORT_A4_STANDART.md](FASTREPORT_A4_STANDART.md) ·
-[FILTER_FEATURE_DOCUMENTATION.md](FILTER_FEATURE_DOCUMENTATION.md) ·
-[CSS_DESIGN_SYSTEM.md](CSS_DESIGN_SYSTEM.md) · [TECHNICAL_DOCUMENTATION.md](TECHNICAL_DOCUMENTATION.md) ·
-[PROJE_INCELEME_RAPORU.md](PROJE_INCELEME_RAPORU.md)
+**İlgili dosyalar:** [FASTREPORT_A4_STANDART.md](../fastreport/STANDART.md) ·
+[FILTER_FEATURE_DOCUMENTATION.md](../is-akislari/FILTER_FEATURE_DOCUMENTATION.md) ·
+[CSS_DESIGN_SYSTEM.md](../arayuz/CSS_DESIGN_SYSTEM.md) · [TECHNICAL_DOCUMENTATION.md](../TECHNICAL_DOCUMENTATION.md) ·
+[PROJE_INCELEME_RAPORU.mdPROJE_INCELEME_RAPORU.mdPROJE_INCELEME_RAPORU.md

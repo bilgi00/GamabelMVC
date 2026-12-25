@@ -1,0 +1,4963 @@
+{
+  "packageGovernance": {
+    "totalDistinctPackages": 119,
+    "totalVersionDriftInstances": 6,
+    "targetFramework": "net10.0",
+    "packages": [
+      {
+        "name": "Microsoft.CodeAnalysis.Analyzers",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 2,
+        "recommendedVersion": "3.3.4",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.3.4",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          },
+          {
+            "version": "3.3.2",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": false
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.CodeAnalysis.Common",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 2,
+        "recommendedVersion": "4.8.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.8.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          },
+          {
+            "version": "4.0.1",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": false
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.CodeAnalysis.CSharp",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 2,
+        "recommendedVersion": "4.8.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.8.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          },
+          {
+            "version": "4.0.1",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": false
+          }
+        ]
+      },
+      {
+        "name": "System.Collections.Immutable",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 2,
+        "recommendedVersion": "7.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          },
+          {
+            "version": "5.0.0",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": false
+          }
+        ]
+      },
+      {
+        "name": "System.IO.Pipelines",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 2,
+        "recommendedVersion": "7.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          },
+          {
+            "version": "6.0.3",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": false
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection.Metadata",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 2,
+        "recommendedVersion": "7.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          },
+          {
+            "version": "5.0.0",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": false
+          }
+        ]
+      },
+      {
+        "name": "BCrypt.Net-Next",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.0.3",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "BouncyCastle.Cryptography",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.3.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.3.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "ClosedXML",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "0.104.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "0.104.2",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "ClosedXML.Parser",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.2.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "coverlet.collector",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.0.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.0.2",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "DocumentFormat.OpenXml",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "3.1.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.1.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "DocumentFormat.OpenXml.Framework",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "3.1.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.1.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "EPPlus",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.0.7",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.7",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "EPPlus.Interfaces",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.1.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.1.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "EPPlus.System.Drawing",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.1.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.1.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "ExcelNumberFormat",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.1.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "FastReport.Compat",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2026.2.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2026.2.3",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "FastReport.OpenSource",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2026.2.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2026.2.3",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "FastReport.OpenSource.Export.PdfSimple",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2026.2.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2026.2.3",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "FastReport.OpenSource.Web",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2026.2.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2026.2.3",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Google.Protobuf",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "3.26.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.26.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Humanizer.Core",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.14.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.14.1",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "K4os.Compression.LZ4",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.3.8",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.3.8",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "K4os.Compression.LZ4.Streams",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.3.8",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.3.8",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "K4os.Hash.xxHash",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.0.8",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.0.8",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.16",
+        "isCompatible": true,
+        "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": false
+          }
+        ],
+        "upgrade": {
+          "newVersion": "10.0.16"
+        }
+      },
+      {
+        "name": "Microsoft.Bcl.AsyncInterfaces",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Build.Framework",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "17.8.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "17.8.3",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Build.Locator",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.7.8",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.7.8",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.CodeAnalysis.CSharp.Workspaces",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.8.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.8.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.CodeAnalysis.VisualBasic",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.0.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.CodeAnalysis.Workspaces.Common",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.8.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.8.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.CodeAnalysis.Workspaces.MSBuild",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.8.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.8.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.CodeCoverage",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "17.11.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "17.11.1",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.EntityFrameworkCore",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.23",
+        "isCompatible": true,
+        "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir. Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": false
+          }
+        ],
+        "upgrade": {
+          "newVersion": "9.0.23"
+        }
+      },
+      {
+        "name": "Microsoft.EntityFrameworkCore.Abstractions",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.EntityFrameworkCore.Analyzers",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.EntityFrameworkCore.Design",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.23",
+        "isCompatible": true,
+        "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir. Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": false
+          }
+        ],
+        "upgrade": {
+          "newVersion": "9.0.23"
+        }
+      },
+      {
+        "name": "Microsoft.EntityFrameworkCore.Relational",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.23",
+        "isCompatible": true,
+        "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir. Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": false
+          }
+        ],
+        "upgrade": {
+          "newVersion": "9.0.23"
+        }
+      },
+      {
+        "name": "Microsoft.Extensions.Caching.Abstractions",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Caching.Memory",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Configuration",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Configuration.Abstractions",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Configuration.FileExtensions",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Configuration.Json",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.DependencyInjection",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.DependencyModel",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.FileProviders.Abstractions",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.FileProviders.Physical",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.FileSystemGlobbing",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Logging",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Logging.Abstractions",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Options",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Primitives",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.Abstractions",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.JsonWebTokens",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.Logging",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.Protocols",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.Tokens",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IO.RecyclableMemoryStream",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "3.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.NET.Test.Sdk",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "17.11.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "17.11.1",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.NETCore.Platforms",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.1.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.NETCore.Targets",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.1.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.TestPlatform.ObjectModel",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "17.11.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "17.11.1",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.TestPlatform.TestHost",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "17.11.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "17.11.1",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Win32.SystemEvents",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Mono.TextTemplating",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "3.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.0.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "MySql.Data",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.2.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "MySql.EntityFrameworkCore",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "MySqlConnector",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.6.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.6.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Newtonsoft.Json",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "13.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "13.0.1",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Pomelo.EntityFrameworkCore.MySql",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.0",
+        "isCompatible": true,
+        "description": "Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "RBush",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "SixLabors.Fonts",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Buffers",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.CodeDom",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.0.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.ComponentModel.Annotations",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "5.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "5.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Composition",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Composition.AttributedModel",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Composition.Convention",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Composition.Hosting",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Composition.Runtime",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Composition.TypedParts",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Configuration.ConfigurationManager",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Diagnostics.DiagnosticSource",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Diagnostics.EventLog",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Drawing.Common",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Formats.Asn1",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.16",
+        "isCompatible": true,
+        "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir",
+        "versions": [
+          {
+            "version": "8.0.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": false
+          }
+        ],
+        "upgrade": {
+          "newVersion": "10.0.16"
+        }
+      },
+      {
+        "name": "System.IdentityModel.Tokens.Jwt",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IO",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IO.Packaging",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.1",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Memory",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.4",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.4",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection.Primitives",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime.CompilerServices.Unsafe",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime.Loader",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.Pkcs",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.16",
+        "isCompatible": true,
+        "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir",
+        "versions": [
+          {
+            "version": "8.0.2",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": false
+          }
+        ],
+        "upgrade": {
+          "newVersion": "10.0.16"
+        }
+      },
+      {
+        "name": "System.Security.Cryptography.ProtectedData",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Permissions",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Text.Encoding",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Text.Encoding.CodePages",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Text.Json",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.16",
+        "isCompatible": true,
+        "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir",
+        "versions": [
+          {
+            "version": "9.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": false
+          }
+        ],
+        "upgrade": {
+          "newVersion": "10.0.16"
+        }
+      },
+      {
+        "name": "System.Threading.Channels",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.0",
+            "projects": [
+              "gamabelmvc"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Threading.Tasks",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Threading.Tasks.Extensions",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.4",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.4",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Windows.Extensions",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "xunit",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.9.2",
+        "isCompatible": false,
+        "description": "NuGet paketi kullan\u0131m d\u0131\u015F\u0131",
+        "versions": [
+          {
+            "version": "2.9.2",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "xunit.abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.0.3",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "xunit.analyzers",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.16.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.16.0",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "xunit.assert",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.9.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.9.2",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "xunit.core",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.9.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.9.2",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "xunit.extensibility.core",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.9.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.9.2",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "xunit.extensibility.execution",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.9.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.9.2",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "xunit.runner.visualstudio",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.8.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.8.2",
+            "projects": [
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "ZstdSharp.Port",
+        "totalProjectCount": 2,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "0.8.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "0.8.0",
+            "projects": [
+              "gamabelmvc",
+              "gamabelmvc.PrsApi.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "name": "gamabelmvc",
+      "path": "gamabelmvc.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net9.0"
+      ],
+      "targetFramework": "net10.0",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "BCrypt.Net-Next",
+            "version": "4.0.3",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "BouncyCastle.Cryptography",
+            "version": "2.3.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E BouncyCastle.Cryptography"
+            ]
+          },
+          {
+            "name": "ClosedXML",
+            "version": "0.104.2",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "ClosedXML.Parser",
+            "version": "1.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "ClosedXML \u003E ClosedXML.Parser"
+            ]
+          },
+          {
+            "name": "DocumentFormat.OpenXml",
+            "version": "3.1.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "ClosedXML \u003E DocumentFormat.OpenXml"
+            ]
+          },
+          {
+            "name": "DocumentFormat.OpenXml.Framework",
+            "version": "3.1.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "ClosedXML \u003E DocumentFormat.OpenXml \u003E DocumentFormat.OpenXml.Framework"
+            ]
+          },
+          {
+            "name": "EPPlus",
+            "version": "7.0.7",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "EPPlus.Interfaces",
+            "version": "6.1.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EPPlus \u003E EPPlus.Interfaces"
+            ]
+          },
+          {
+            "name": "EPPlus.System.Drawing",
+            "version": "6.1.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EPPlus \u003E EPPlus.System.Drawing"
+            ]
+          },
+          {
+            "name": "ExcelNumberFormat",
+            "version": "1.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "ClosedXML \u003E ExcelNumberFormat"
+            ]
+          },
+          {
+            "name": "FastReport.Compat",
+            "version": "2026.2.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "FastReport.OpenSource.Export.PdfSimple \u003E FastReport.OpenSource \u003E FastReport.Compat"
+            ]
+          },
+          {
+            "name": "FastReport.OpenSource",
+            "version": "2026.2.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "FastReport.OpenSource.Export.PdfSimple \u003E FastReport.OpenSource"
+            ]
+          },
+          {
+            "name": "FastReport.OpenSource.Export.PdfSimple",
+            "version": "2026.2.3",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "FastReport.OpenSource.Web",
+            "version": "2026.2.3",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Google.Protobuf",
+            "version": "3.26.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E Google.Protobuf"
+            ]
+          },
+          {
+            "name": "Humanizer.Core",
+            "version": "2.14.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Humanizer.Core"
+            ]
+          },
+          {
+            "name": "K4os.Compression.LZ4",
+            "version": "1.3.8",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E K4os.Compression.LZ4.Streams \u003E K4os.Compression.LZ4"
+            ]
+          },
+          {
+            "name": "K4os.Compression.LZ4.Streams",
+            "version": "1.3.8",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E K4os.Compression.LZ4.Streams"
+            ]
+          },
+          {
+            "name": "K4os.Hash.xxHash",
+            "version": "1.0.8",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E K4os.Compression.LZ4.Streams \u003E K4os.Hash.xxHash"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+            "version": "9.0.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.csproj"
+              }
+            ],
+            "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir",
+            "compatibility": "valid",
+            "recommendedVersion": "10.0.16",
+            "upgrade": {
+              "newVersion": "10.0.16"
+            }
+          },
+          {
+            "name": "Microsoft.Bcl.AsyncInterfaces",
+            "version": "7.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces \u003E Microsoft.CodeAnalysis.Workspaces.Common \u003E Microsoft.Bcl.AsyncInterfaces"
+            ]
+          },
+          {
+            "name": "Microsoft.Build.Framework",
+            "version": "17.8.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.Build.Framework"
+            ]
+          },
+          {
+            "name": "Microsoft.Build.Locator",
+            "version": "1.7.8",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.Build.Locator"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeAnalysis.Analyzers",
+            "version": "3.3.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp \u003E Microsoft.CodeAnalysis.Common \u003E Microsoft.CodeAnalysis.Analyzers"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeAnalysis.Common",
+            "version": "4.8.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp \u003E Microsoft.CodeAnalysis.Common"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeAnalysis.CSharp",
+            "version": "4.8.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeAnalysis.CSharp.Workspaces",
+            "version": "4.8.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeAnalysis.VisualBasic",
+            "version": "4.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "FastReport.OpenSource.Export.PdfSimple \u003E FastReport.OpenSource \u003E FastReport.Compat \u003E Microsoft.CodeAnalysis.VisualBasic"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeAnalysis.Workspaces.Common",
+            "version": "4.8.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces \u003E Microsoft.CodeAnalysis.Workspaces.Common"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeAnalysis.Workspaces.MSBuild",
+            "version": "4.8.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.Workspaces.MSBuild"
+            ]
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore",
+            "version": "9.0.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.csproj"
+              }
+            ],
+            "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir. Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+            "compatibility": "valid",
+            "recommendedVersion": "9.0.23",
+            "upgrade": {
+              "newVersion": "9.0.23"
+            }
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore.Abstractions",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore \u003E Microsoft.EntityFrameworkCore.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore.Analyzers",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore \u003E Microsoft.EntityFrameworkCore.Analyzers"
+            ]
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore.Design",
+            "version": "9.0.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.csproj"
+              }
+            ],
+            "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir. Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+            "compatibility": "valid",
+            "recommendedVersion": "9.0.23",
+            "upgrade": {
+              "newVersion": "9.0.23"
+            }
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore.Relational",
+            "version": "9.0.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.csproj"
+              }
+            ],
+            "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir. Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+            "compatibility": "valid",
+            "recommendedVersion": "9.0.23",
+            "upgrade": {
+              "newVersion": "9.0.23"
+            }
+          },
+          {
+            "name": "Microsoft.Extensions.Caching.Abstractions",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore \u003E Microsoft.Extensions.Caching.Memory \u003E Microsoft.Extensions.Caching.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Caching.Memory",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore \u003E Microsoft.Extensions.Caching.Memory"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EPPlus \u003E Microsoft.Extensions.Configuration.Json \u003E Microsoft.Extensions.Configuration"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration.Abstractions",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.Extensions.Configuration.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration.FileExtensions",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EPPlus \u003E Microsoft.Extensions.Configuration.Json \u003E Microsoft.Extensions.Configuration.FileExtensions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration.Json",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EPPlus \u003E Microsoft.Extensions.Configuration.Json"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.DependencyInjection",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore \u003E Microsoft.Extensions.Logging \u003E Microsoft.Extensions.DependencyInjection"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySqlConnector \u003E Microsoft.Extensions.DependencyInjection.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.DependencyModel",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.Extensions.DependencyModel"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.FileProviders.Abstractions",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EPPlus \u003E Microsoft.Extensions.Configuration.Json \u003E Microsoft.Extensions.FileProviders.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.FileProviders.Physical",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EPPlus \u003E Microsoft.Extensions.Configuration.Json \u003E Microsoft.Extensions.Configuration.FileExtensions \u003E Microsoft.Extensions.FileProviders.Physical"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.FileSystemGlobbing",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EPPlus \u003E Microsoft.Extensions.Configuration.Json \u003E Microsoft.Extensions.Configuration.FileExtensions \u003E Microsoft.Extensions.FileProviders.Physical \u003E Microsoft.Extensions.FileSystemGlobbing"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Logging",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore \u003E Microsoft.Extensions.Logging"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Logging.Abstractions",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySqlConnector \u003E Microsoft.Extensions.Logging.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Options",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore \u003E Microsoft.Extensions.Caching.Memory \u003E Microsoft.Extensions.Options"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Primitives",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore \u003E Microsoft.Extensions.Caching.Memory \u003E Microsoft.Extensions.Primitives"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Abstractions",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect \u003E Microsoft.IdentityModel.Protocols \u003E Microsoft.IdentityModel.Tokens \u003E Microsoft.IdentityModel.Logging \u003E Microsoft.IdentityModel.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.JsonWebTokens",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect \u003E System.IdentityModel.Tokens.Jwt \u003E Microsoft.IdentityModel.JsonWebTokens"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Logging",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect \u003E Microsoft.IdentityModel.Protocols \u003E Microsoft.IdentityModel.Tokens \u003E Microsoft.IdentityModel.Logging"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Protocols",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect \u003E Microsoft.IdentityModel.Protocols"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Tokens",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect \u003E Microsoft.IdentityModel.Protocols \u003E Microsoft.IdentityModel.Tokens"
+            ]
+          },
+          {
+            "name": "Microsoft.IO.RecyclableMemoryStream",
+            "version": "3.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EPPlus \u003E Microsoft.IO.RecyclableMemoryStream"
+            ]
+          },
+          {
+            "name": "Microsoft.NETCore.Platforms",
+            "version": "1.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader \u003E System.IO \u003E Microsoft.NETCore.Platforms"
+            ]
+          },
+          {
+            "name": "Microsoft.NETCore.Targets",
+            "version": "1.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader \u003E System.IO \u003E Microsoft.NETCore.Targets"
+            ]
+          },
+          {
+            "name": "Microsoft.Win32.SystemEvents",
+            "version": "7.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EPPlus \u003E EPPlus.System.Drawing \u003E System.Drawing.Common \u003E Microsoft.Win32.SystemEvents"
+            ]
+          },
+          {
+            "name": "Mono.TextTemplating",
+            "version": "3.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Mono.TextTemplating"
+            ]
+          },
+          {
+            "name": "MySql.Data",
+            "version": "9.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data"
+            ]
+          },
+          {
+            "name": "MySql.EntityFrameworkCore",
+            "version": "9.0.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "MySqlConnector",
+            "version": "2.6.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Pomelo.EntityFrameworkCore.MySql",
+            "version": "9.0.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.csproj"
+              }
+            ],
+            "description": "Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "RBush",
+            "version": "4.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "ClosedXML \u003E RBush"
+            ]
+          },
+          {
+            "name": "SixLabors.Fonts",
+            "version": "1.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "ClosedXML \u003E SixLabors.Fonts"
+            ]
+          },
+          {
+            "name": "System.Buffers",
+            "version": "4.5.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Buffers"
+            ]
+          },
+          {
+            "name": "System.CodeDom",
+            "version": "6.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Mono.TextTemplating \u003E System.CodeDom"
+            ]
+          },
+          {
+            "name": "System.Collections.Immutable",
+            "version": "7.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp \u003E Microsoft.CodeAnalysis.Common \u003E System.Collections.Immutable"
+            ]
+          },
+          {
+            "name": "System.ComponentModel.Annotations",
+            "version": "5.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EPPlus \u003E System.ComponentModel.Annotations"
+            ]
+          },
+          {
+            "name": "System.Composition",
+            "version": "7.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces \u003E Microsoft.CodeAnalysis.Workspaces.Common \u003E System.Composition"
+            ]
+          },
+          {
+            "name": "System.Composition.AttributedModel",
+            "version": "7.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces \u003E Microsoft.CodeAnalysis.Workspaces.Common \u003E System.Composition \u003E System.Composition.AttributedModel"
+            ]
+          },
+          {
+            "name": "System.Composition.Convention",
+            "version": "7.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces \u003E Microsoft.CodeAnalysis.Workspaces.Common \u003E System.Composition \u003E System.Composition.Convention"
+            ]
+          },
+          {
+            "name": "System.Composition.Hosting",
+            "version": "7.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces \u003E Microsoft.CodeAnalysis.Workspaces.Common \u003E System.Composition \u003E System.Composition.Hosting"
+            ]
+          },
+          {
+            "name": "System.Composition.Runtime",
+            "version": "7.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces \u003E Microsoft.CodeAnalysis.Workspaces.Common \u003E System.Composition \u003E System.Composition.Runtime"
+            ]
+          },
+          {
+            "name": "System.Composition.TypedParts",
+            "version": "7.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces \u003E Microsoft.CodeAnalysis.Workspaces.Common \u003E System.Composition \u003E System.Composition.TypedParts"
+            ]
+          },
+          {
+            "name": "System.Configuration.ConfigurationManager",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Configuration.ConfigurationManager"
+            ]
+          },
+          {
+            "name": "System.Diagnostics.DiagnosticSource",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Diagnostics.DiagnosticSource"
+            ]
+          },
+          {
+            "name": "System.Diagnostics.EventLog",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Configuration.ConfigurationManager \u003E System.Diagnostics.EventLog"
+            ]
+          },
+          {
+            "name": "System.Drawing.Common",
+            "version": "7.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EPPlus \u003E EPPlus.System.Drawing \u003E System.Drawing.Common"
+            ]
+          },
+          {
+            "name": "System.Formats.Asn1",
+            "version": "8.0.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.csproj"
+              }
+            ],
+            "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir",
+            "compatibility": "valid",
+            "recommendedVersion": "10.0.16",
+            "upgrade": {
+              "newVersion": "10.0.16"
+            }
+          },
+          {
+            "name": "System.IdentityModel.Tokens.Jwt",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect \u003E System.IdentityModel.Tokens.Jwt"
+            ]
+          },
+          {
+            "name": "System.IO",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader \u003E System.IO"
+            ]
+          },
+          {
+            "name": "System.IO.Packaging",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "ClosedXML \u003E DocumentFormat.OpenXml \u003E DocumentFormat.OpenXml.Framework \u003E System.IO.Packaging"
+            ]
+          },
+          {
+            "name": "System.IO.Pipelines",
+            "version": "7.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces \u003E Microsoft.CodeAnalysis.Workspaces.Common \u003E System.IO.Pipelines"
+            ]
+          },
+          {
+            "name": "System.Reflection",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader \u003E System.Reflection"
+            ]
+          },
+          {
+            "name": "System.Reflection.Metadata",
+            "version": "7.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp \u003E Microsoft.CodeAnalysis.Common \u003E System.Reflection.Metadata"
+            ]
+          },
+          {
+            "name": "System.Reflection.Primitives",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader \u003E System.Reflection \u003E System.Reflection.Primitives"
+            ]
+          },
+          {
+            "name": "System.Runtime",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader \u003E System.Runtime"
+            ]
+          },
+          {
+            "name": "System.Runtime.CompilerServices.Unsafe",
+            "version": "6.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.CompilerServices.Unsafe"
+            ]
+          },
+          {
+            "name": "System.Runtime.Loader",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.Pkcs",
+            "version": "8.0.2",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.csproj"
+              }
+            ],
+            "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir",
+            "compatibility": "valid",
+            "recommendedVersion": "10.0.16",
+            "upgrade": {
+              "newVersion": "10.0.16"
+            }
+          },
+          {
+            "name": "System.Security.Cryptography.ProtectedData",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Configuration.ConfigurationManager \u003E System.Security.Cryptography.ProtectedData"
+            ]
+          },
+          {
+            "name": "System.Security.Permissions",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Security.Permissions"
+            ]
+          },
+          {
+            "name": "System.Text.Encoding",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader \u003E System.IO \u003E System.Text.Encoding"
+            ]
+          },
+          {
+            "name": "System.Text.Encoding.CodePages",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EPPlus \u003E System.Text.Encoding.CodePages"
+            ]
+          },
+          {
+            "name": "System.Text.Json",
+            "version": "9.0.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.csproj"
+              }
+            ],
+            "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir",
+            "compatibility": "valid",
+            "recommendedVersion": "10.0.16",
+            "upgrade": {
+              "newVersion": "10.0.16"
+            }
+          },
+          {
+            "name": "System.Threading.Channels",
+            "version": "7.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.Design \u003E Microsoft.CodeAnalysis.CSharp.Workspaces \u003E Microsoft.CodeAnalysis.Workspaces.Common \u003E System.Threading.Channels"
+            ]
+          },
+          {
+            "name": "System.Threading.Tasks",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader \u003E System.IO \u003E System.Threading.Tasks"
+            ]
+          },
+          {
+            "name": "System.Threading.Tasks.Extensions",
+            "version": "4.5.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Threading.Tasks.Extensions"
+            ]
+          },
+          {
+            "name": "System.Windows.Extensions",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Security.Permissions \u003E System.Windows.Extensions"
+            ]
+          },
+          {
+            "name": "ZstdSharp.Port",
+            "version": "0.8.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MySql.EntityFrameworkCore \u003E MySql.Data \u003E ZstdSharp.Port"
+            ]
+          }
+        ],
+        "assemblies": [],
+        "projectReferences": [],
+        "frameworkReferences": []
+      }
+    },
+    {
+      "name": "gamabelmvc.PrsApi.Tests",
+      "path": "gamabelmvc.PrsApi.Tests\\gamabelmvc.PrsApi.Tests.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net9.0"
+      ],
+      "targetFramework": "net10.0",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "BCrypt.Net-Next",
+            "version": "4.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E BCrypt.Net-Next"
+            ]
+          },
+          {
+            "name": "BouncyCastle.Cryptography",
+            "version": "2.3.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E BouncyCastle.Cryptography"
+            ]
+          },
+          {
+            "name": "ClosedXML",
+            "version": "0.104.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E ClosedXML"
+            ]
+          },
+          {
+            "name": "ClosedXML.Parser",
+            "version": "1.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E ClosedXML \u003E ClosedXML.Parser"
+            ]
+          },
+          {
+            "name": "coverlet.collector",
+            "version": "6.0.2",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.PrsApi.Tests\\gamabelmvc.PrsApi.Tests.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "DocumentFormat.OpenXml",
+            "version": "3.1.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E ClosedXML \u003E DocumentFormat.OpenXml"
+            ]
+          },
+          {
+            "name": "DocumentFormat.OpenXml.Framework",
+            "version": "3.1.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E ClosedXML \u003E DocumentFormat.OpenXml \u003E DocumentFormat.OpenXml.Framework"
+            ]
+          },
+          {
+            "name": "EPPlus",
+            "version": "7.0.7",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E EPPlus"
+            ]
+          },
+          {
+            "name": "EPPlus.Interfaces",
+            "version": "6.1.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E EPPlus \u003E EPPlus.Interfaces"
+            ]
+          },
+          {
+            "name": "EPPlus.System.Drawing",
+            "version": "6.1.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E EPPlus \u003E EPPlus.System.Drawing"
+            ]
+          },
+          {
+            "name": "ExcelNumberFormat",
+            "version": "1.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E ClosedXML \u003E ExcelNumberFormat"
+            ]
+          },
+          {
+            "name": "FastReport.Compat",
+            "version": "2026.2.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E FastReport.OpenSource.Export.PdfSimple \u003E FastReport.OpenSource \u003E FastReport.Compat"
+            ]
+          },
+          {
+            "name": "FastReport.OpenSource",
+            "version": "2026.2.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E FastReport.OpenSource.Export.PdfSimple \u003E FastReport.OpenSource"
+            ]
+          },
+          {
+            "name": "FastReport.OpenSource.Export.PdfSimple",
+            "version": "2026.2.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E FastReport.OpenSource.Export.PdfSimple"
+            ]
+          },
+          {
+            "name": "FastReport.OpenSource.Web",
+            "version": "2026.2.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E FastReport.OpenSource.Web"
+            ]
+          },
+          {
+            "name": "Google.Protobuf",
+            "version": "3.26.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E Google.Protobuf"
+            ]
+          },
+          {
+            "name": "K4os.Compression.LZ4",
+            "version": "1.3.8",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E K4os.Compression.LZ4.Streams \u003E K4os.Compression.LZ4"
+            ]
+          },
+          {
+            "name": "K4os.Compression.LZ4.Streams",
+            "version": "1.3.8",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E K4os.Compression.LZ4.Streams"
+            ]
+          },
+          {
+            "name": "K4os.Hash.xxHash",
+            "version": "1.0.8",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E K4os.Compression.LZ4.Streams \u003E K4os.Hash.xxHash"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir",
+            "compatibility": "valid",
+            "recommendedVersion": "10.0.16",
+            "upgrade": {
+              "newVersion": "10.0.16"
+            },
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.AspNetCore.Authentication.JwtBearer"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeAnalysis.Analyzers",
+            "version": "3.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E FastReport.OpenSource.Export.PdfSimple \u003E FastReport.OpenSource \u003E FastReport.Compat \u003E Microsoft.CodeAnalysis.CSharp \u003E Microsoft.CodeAnalysis.Common \u003E Microsoft.CodeAnalysis.Analyzers"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeAnalysis.Common",
+            "version": "4.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E FastReport.OpenSource.Export.PdfSimple \u003E FastReport.OpenSource \u003E FastReport.Compat \u003E Microsoft.CodeAnalysis.CSharp \u003E Microsoft.CodeAnalysis.Common"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeAnalysis.CSharp",
+            "version": "4.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E FastReport.OpenSource.Export.PdfSimple \u003E FastReport.OpenSource \u003E FastReport.Compat \u003E Microsoft.CodeAnalysis.CSharp"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeAnalysis.VisualBasic",
+            "version": "4.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E FastReport.OpenSource.Export.PdfSimple \u003E FastReport.OpenSource \u003E FastReport.Compat \u003E Microsoft.CodeAnalysis.VisualBasic"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeCoverage",
+            "version": "17.11.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Test.Sdk \u003E Microsoft.CodeCoverage"
+            ]
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir. Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+            "compatibility": "valid",
+            "recommendedVersion": "9.0.23",
+            "upgrade": {
+              "newVersion": "9.0.23"
+            },
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.EntityFrameworkCore"
+            ]
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore.Abstractions",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.EntityFrameworkCore \u003E Microsoft.EntityFrameworkCore.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore.Analyzers",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.EntityFrameworkCore \u003E Microsoft.EntityFrameworkCore.Analyzers"
+            ]
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore.Relational",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir. Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+            "compatibility": "valid",
+            "recommendedVersion": "9.0.23",
+            "upgrade": {
+              "newVersion": "9.0.23"
+            },
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.EntityFrameworkCore.Relational"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Caching.Abstractions",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.EntityFrameworkCore \u003E Microsoft.Extensions.Caching.Memory \u003E Microsoft.Extensions.Caching.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Caching.Memory",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.EntityFrameworkCore \u003E Microsoft.Extensions.Caching.Memory"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E EPPlus \u003E Microsoft.Extensions.Configuration.Json \u003E Microsoft.Extensions.Configuration"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration.Abstractions",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.EntityFrameworkCore.Relational \u003E Microsoft.Extensions.Configuration.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration.FileExtensions",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E EPPlus \u003E Microsoft.Extensions.Configuration.Json \u003E Microsoft.Extensions.Configuration.FileExtensions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration.Json",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E EPPlus \u003E Microsoft.Extensions.Configuration.Json"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.DependencyInjection",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.EntityFrameworkCore \u003E Microsoft.Extensions.Logging \u003E Microsoft.Extensions.DependencyInjection"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySqlConnector \u003E Microsoft.Extensions.DependencyInjection.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.FileProviders.Abstractions",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E EPPlus \u003E Microsoft.Extensions.Configuration.Json \u003E Microsoft.Extensions.FileProviders.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.FileProviders.Physical",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E EPPlus \u003E Microsoft.Extensions.Configuration.Json \u003E Microsoft.Extensions.Configuration.FileExtensions \u003E Microsoft.Extensions.FileProviders.Physical"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.FileSystemGlobbing",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E EPPlus \u003E Microsoft.Extensions.Configuration.Json \u003E Microsoft.Extensions.Configuration.FileExtensions \u003E Microsoft.Extensions.FileProviders.Physical \u003E Microsoft.Extensions.FileSystemGlobbing"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Logging",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.EntityFrameworkCore \u003E Microsoft.Extensions.Logging"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Logging.Abstractions",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySqlConnector \u003E Microsoft.Extensions.Logging.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Options",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.EntityFrameworkCore \u003E Microsoft.Extensions.Caching.Memory \u003E Microsoft.Extensions.Options"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Primitives",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.EntityFrameworkCore \u003E Microsoft.Extensions.Caching.Memory \u003E Microsoft.Extensions.Primitives"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Abstractions",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect \u003E Microsoft.IdentityModel.Protocols \u003E Microsoft.IdentityModel.Tokens \u003E Microsoft.IdentityModel.Logging \u003E Microsoft.IdentityModel.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.JsonWebTokens",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect \u003E System.IdentityModel.Tokens.Jwt \u003E Microsoft.IdentityModel.JsonWebTokens"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Logging",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect \u003E Microsoft.IdentityModel.Protocols \u003E Microsoft.IdentityModel.Tokens \u003E Microsoft.IdentityModel.Logging"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Protocols",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect \u003E Microsoft.IdentityModel.Protocols"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Tokens",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect \u003E Microsoft.IdentityModel.Protocols \u003E Microsoft.IdentityModel.Tokens"
+            ]
+          },
+          {
+            "name": "Microsoft.IO.RecyclableMemoryStream",
+            "version": "3.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E EPPlus \u003E Microsoft.IO.RecyclableMemoryStream"
+            ]
+          },
+          {
+            "name": "Microsoft.NET.Test.Sdk",
+            "version": "17.11.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.PrsApi.Tests\\gamabelmvc.PrsApi.Tests.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Microsoft.NETCore.Platforms",
+            "version": "1.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader \u003E System.IO \u003E Microsoft.NETCore.Platforms"
+            ]
+          },
+          {
+            "name": "Microsoft.NETCore.Targets",
+            "version": "1.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader \u003E System.IO \u003E Microsoft.NETCore.Targets"
+            ]
+          },
+          {
+            "name": "Microsoft.TestPlatform.ObjectModel",
+            "version": "17.11.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Test.Sdk \u003E Microsoft.TestPlatform.TestHost \u003E Microsoft.TestPlatform.ObjectModel"
+            ]
+          },
+          {
+            "name": "Microsoft.TestPlatform.TestHost",
+            "version": "17.11.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Test.Sdk \u003E Microsoft.TestPlatform.TestHost"
+            ]
+          },
+          {
+            "name": "Microsoft.Win32.SystemEvents",
+            "version": "7.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E EPPlus \u003E EPPlus.System.Drawing \u003E System.Drawing.Common \u003E Microsoft.Win32.SystemEvents"
+            ]
+          },
+          {
+            "name": "MySql.Data",
+            "version": "9.2.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data"
+            ]
+          },
+          {
+            "name": "MySql.EntityFrameworkCore",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore"
+            ]
+          },
+          {
+            "name": "MySqlConnector",
+            "version": "2.6.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySqlConnector"
+            ]
+          },
+          {
+            "name": "Newtonsoft.Json",
+            "version": "13.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Test.Sdk \u003E Microsoft.TestPlatform.TestHost \u003E Newtonsoft.Json"
+            ]
+          },
+          {
+            "name": "Pomelo.EntityFrameworkCore.MySql",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "Held at Microsoft.EntityFrameworkCore 9.x because no release of Pomelo.EntityFrameworkCore.MySql supports 10.x. 9.x has been out of support since 2026-11-10.",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E Pomelo.EntityFrameworkCore.MySql"
+            ]
+          },
+          {
+            "name": "RBush",
+            "version": "4.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E ClosedXML \u003E RBush"
+            ]
+          },
+          {
+            "name": "SixLabors.Fonts",
+            "version": "1.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E ClosedXML \u003E SixLabors.Fonts"
+            ]
+          },
+          {
+            "name": "System.Buffers",
+            "version": "4.5.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Buffers"
+            ]
+          },
+          {
+            "name": "System.Collections.Immutable",
+            "version": "5.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E FastReport.OpenSource.Export.PdfSimple \u003E FastReport.OpenSource \u003E FastReport.Compat \u003E Microsoft.CodeAnalysis.CSharp \u003E Microsoft.CodeAnalysis.Common \u003E System.Collections.Immutable"
+            ]
+          },
+          {
+            "name": "System.ComponentModel.Annotations",
+            "version": "5.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E EPPlus \u003E System.ComponentModel.Annotations"
+            ]
+          },
+          {
+            "name": "System.Configuration.ConfigurationManager",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Configuration.ConfigurationManager"
+            ]
+          },
+          {
+            "name": "System.Diagnostics.DiagnosticSource",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Diagnostics.DiagnosticSource"
+            ]
+          },
+          {
+            "name": "System.Diagnostics.EventLog",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Configuration.ConfigurationManager \u003E System.Diagnostics.EventLog"
+            ]
+          },
+          {
+            "name": "System.Drawing.Common",
+            "version": "7.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E EPPlus \u003E EPPlus.System.Drawing \u003E System.Drawing.Common"
+            ]
+          },
+          {
+            "name": "System.Formats.Asn1",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir",
+            "compatibility": "valid",
+            "recommendedVersion": "10.0.16",
+            "upgrade": {
+              "newVersion": "10.0.16"
+            },
+            "transitiveChain": [
+              "gamabelmvc \u003E System.Formats.Asn1"
+            ]
+          },
+          {
+            "name": "System.IdentityModel.Tokens.Jwt",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect \u003E System.IdentityModel.Tokens.Jwt"
+            ]
+          },
+          {
+            "name": "System.IO",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader \u003E System.IO"
+            ]
+          },
+          {
+            "name": "System.IO.Packaging",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E ClosedXML \u003E DocumentFormat.OpenXml \u003E DocumentFormat.OpenXml.Framework \u003E System.IO.Packaging"
+            ]
+          },
+          {
+            "name": "System.IO.Pipelines",
+            "version": "6.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E K4os.Compression.LZ4.Streams \u003E System.IO.Pipelines"
+            ]
+          },
+          {
+            "name": "System.Memory",
+            "version": "4.5.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E FastReport.OpenSource.Export.PdfSimple \u003E FastReport.OpenSource \u003E FastReport.Compat \u003E Microsoft.CodeAnalysis.CSharp \u003E Microsoft.CodeAnalysis.Common \u003E System.Memory"
+            ]
+          },
+          {
+            "name": "System.Reflection",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader \u003E System.Reflection"
+            ]
+          },
+          {
+            "name": "System.Reflection.Metadata",
+            "version": "5.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Test.Sdk \u003E Microsoft.TestPlatform.TestHost \u003E Microsoft.TestPlatform.ObjectModel \u003E System.Reflection.Metadata"
+            ]
+          },
+          {
+            "name": "System.Reflection.Primitives",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader \u003E System.Reflection \u003E System.Reflection.Primitives"
+            ]
+          },
+          {
+            "name": "System.Runtime",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader \u003E System.Runtime"
+            ]
+          },
+          {
+            "name": "System.Runtime.CompilerServices.Unsafe",
+            "version": "6.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.CompilerServices.Unsafe"
+            ]
+          },
+          {
+            "name": "System.Runtime.Loader",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.Pkcs",
+            "version": "8.0.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir",
+            "compatibility": "valid",
+            "recommendedVersion": "10.0.16",
+            "upgrade": {
+              "newVersion": "10.0.16"
+            },
+            "transitiveChain": [
+              "gamabelmvc \u003E System.Security.Cryptography.Pkcs"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.ProtectedData",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Configuration.ConfigurationManager \u003E System.Security.Cryptography.ProtectedData"
+            ]
+          },
+          {
+            "name": "System.Security.Permissions",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Security.Permissions"
+            ]
+          },
+          {
+            "name": "System.Text.Encoding",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader \u003E System.IO \u003E System.Text.Encoding"
+            ]
+          },
+          {
+            "name": "System.Text.Encoding.CodePages",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E EPPlus \u003E System.Text.Encoding.CodePages"
+            ]
+          },
+          {
+            "name": "System.Text.Json",
+            "version": "9.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "NuGet paketinin y\u00FCkseltilmesi \u00F6nerilir",
+            "compatibility": "valid",
+            "recommendedVersion": "10.0.16",
+            "upgrade": {
+              "newVersion": "10.0.16"
+            },
+            "transitiveChain": [
+              "gamabelmvc \u003E System.Text.Json"
+            ]
+          },
+          {
+            "name": "System.Threading.Tasks",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Runtime.Loader \u003E System.IO \u003E System.Threading.Tasks"
+            ]
+          },
+          {
+            "name": "System.Threading.Tasks.Extensions",
+            "version": "4.5.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Threading.Tasks.Extensions"
+            ]
+          },
+          {
+            "name": "System.Windows.Extensions",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E System.Security.Permissions \u003E System.Windows.Extensions"
+            ]
+          },
+          {
+            "name": "xunit",
+            "version": "2.9.2",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.PrsApi.Tests\\gamabelmvc.PrsApi.Tests.csproj"
+              }
+            ],
+            "description": "NuGet paketi kullan\u0131m d\u0131\u015F\u0131",
+            "compatibility": "newVersionNeeded",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "xunit.abstractions",
+            "version": "2.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "xunit \u003E xunit.core \u003E xunit.extensibility.core \u003E xunit.abstractions"
+            ]
+          },
+          {
+            "name": "xunit.analyzers",
+            "version": "1.16.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "xunit \u003E xunit.analyzers"
+            ]
+          },
+          {
+            "name": "xunit.assert",
+            "version": "2.9.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "xunit \u003E xunit.assert"
+            ]
+          },
+          {
+            "name": "xunit.core",
+            "version": "2.9.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "xunit \u003E xunit.core"
+            ]
+          },
+          {
+            "name": "xunit.extensibility.core",
+            "version": "2.9.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "xunit \u003E xunit.core \u003E xunit.extensibility.core"
+            ]
+          },
+          {
+            "name": "xunit.extensibility.execution",
+            "version": "2.9.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "xunit \u003E xunit.core \u003E xunit.extensibility.execution"
+            ]
+          },
+          {
+            "name": "xunit.runner.visualstudio",
+            "version": "2.8.2",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.PrsApi.Tests\\gamabelmvc.PrsApi.Tests.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "ZstdSharp.Port",
+            "version": "0.8.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "gamabelmvc \u003E MySql.EntityFrameworkCore \u003E MySql.Data \u003E ZstdSharp.Port"
+            ]
+          }
+        ],
+        "assemblies": [],
+        "projectReferences": [
+          {
+            "name": "gamabelmvc",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "gamabelmvc.PrsApi.Tests\\gamabelmvc.PrsApi.Tests.csproj"
+              }
+            ],
+            "referencedProjectPath": "gamabelmvc.csproj",
+            "compatibility": "valid"
+          }
+        ],
+        "frameworkReferences": []
+      }
+    }
+  ]
+}
